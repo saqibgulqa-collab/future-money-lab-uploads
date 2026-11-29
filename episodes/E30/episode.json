@@ -1,0 +1,550 @@
+{
+ "id": "E30",
+ "num": 27,
+ "status": "draft",
+ "pillar": "A",
+ "title": "AI Tools for Small Business Owners: The 2026 Starter Kit",
+ "music": "music_759.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "66% or 20%?",
+   "chapterTitle": "Intro: 66% or under 20%?",
+   "broll": [
+    "13218",
+    "41541"
+   ],
+   "badge": "U.S. Chamber of Commerce, 2026",
+   "numberValue": 66,
+   "unit": "%",
+   "sub": "of U.S. small businesses say they use AI",
+   "big": {
+    "at": "sixty"
+   },
+   "chips": [
+    {
+     "text": "Up from 23% in 2023",
+     "at": "twenty"
+    },
+    {
+     "text": "Census: under 20% of the smallest firms",
+     "at": "census"
+    }
+   ],
+   "text": "Two thirds of U.S. small businesses now say they use AI. That's sixty six percent, in a U.S. Chamber of Commerce survey of three thousand seven hundred thirty two small businesses this summer, up from just twenty three percent in twenty twenty three. But the Census Bureau says fewer than one in five of the smallest firms use AI. So who's right, and which tools are actually worth paying for? In this video, I'll build a complete AI starter kit for a small business, with real prices checked in November twenty twenty six, and a simple plan to roll it out."
+  },
+  {
+   "id": "s02",
+   "kind": "rows",
+   "chapter": "Two surveys",
+   "chapterTitle": "Why the two surveys disagree",
+   "broll": [
+    "42664",
+    "45923"
+   ],
+   "items": [
+    {
+     "name": "Chamber: 66%",
+     "desc": "Online survey, under 250 staff, any AI tool",
+     "at": "chamber"
+    },
+    {
+     "name": "Census: under 20%",
+     "desc": "Firms with 4 or fewer staff, Dec 2025 to May 2026",
+     "at": "census"
+    },
+    {
+     "name": "Fed: about 18%",
+     "desc": "All U.S. firms, end of 2025, Census data",
+     "at": "federal"
+    }
+   ],
+   "footer": {
+    "text": "Many small firms are still at the start",
+    "at": "start",
+    "tone": "accent"
+   },
+   "text": "Why do the numbers disagree so much? They ask different questions. The Chamber ran an online survey of firms with fewer than two hundred fifty employees and counted any AI tool, even a free chatbot. The Census Bureau's survey covers businesses of every size, and between December and May, less than twenty percent of firms with four or fewer employees said they use AI. A Federal Reserve note put adoption across all firms at about eighteen percent at the end of twenty twenty five. Either way, the lesson is the same. Many small businesses are still at the start."
+  },
+  {
+   "id": "s03",
+   "kind": "cards",
+   "chapter": "How they use it",
+   "chapterTitle": "How small businesses actually use AI",
+   "broll": [
+    "4907",
+    "42648"
+   ],
+   "items": [
+    {
+     "title": "Chatbots",
+     "value": "41%",
+     "sub": "writing, answers, ideas",
+     "at": "chatbots"
+    },
+    {
+     "title": "Predictive tools",
+     "value": "27%",
+     "sub": "forecasts, demand",
+     "at": "predictive"
+    },
+    {
+     "title": "Agentic tools",
+     "value": "24%",
+     "sub": "AI that takes actions",
+     "at": "agentic"
+    },
+    {
+     "title": "Image creation",
+     "value": "22%",
+     "sub": "ads, posts, product shots",
+     "at": "image"
+    }
+   ],
+   "chips": [
+    {
+     "text": "41% use free AI tools",
+     "at": "free"
+    },
+    {
+     "text": "Median paid spend: $250 a month",
+     "at": "median"
+    }
+   ],
+   "footer": {
+    "text": "Chamber survey, July to August 2026",
+    "at": "budget"
+   },
+   "text": "Here's how small businesses actually use AI, from the same Chamber survey. Forty one percent use a generative AI chatbot, for writing, answers and ideas. Twenty seven percent use predictive tools, like forecasting demand. Twenty four percent use agentic tools, AI that takes actions for you. And twenty two percent use image creation tools. Two more numbers matter for your budget. Forty one percent are using free AI tools. And among businesses that pay for AI, the median spend is two hundred fifty dollars a month. Let's see if you can do it for less."
+  },
+  {
+   "id": "s04",
+   "kind": "cards",
+   "chapter": "AI assistant",
+   "chapterTitle": "Tool 1: a business AI assistant",
+   "broll": [
+    "1730",
+    "4915"
+   ],
+   "items": [
+    {
+     "title": "Standard, yearly",
+     "value": "$20",
+     "sub": "per user per month",
+     "at": "yearly"
+    },
+    {
+     "title": "Standard, monthly",
+     "value": "$25",
+     "sub": "per user per month",
+     "at": "monthly"
+    },
+    {
+     "title": "Premium, yearly",
+     "value": "$100",
+     "sub": "per user per month",
+     "at": "premium"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Minimum 2 paid seats",
+     "at": "minimum"
+    },
+    {
+     "text": "Workspace data not used for training",
+     "at": "train"
+    }
+   ],
+   "footer": {
+    "text": "ChatGPT Business, checked November 2026",
+    "at": "checked",
+    "tone": "accent"
+   },
+   "text": "Tool one is a business AI assistant. Here's why the business plan matters. Free and personal plans are built for individuals, while business plans add admin controls and data promises. Take ChatGPT Business. A standard seat is twenty dollars per user per month billed yearly, or twenty five dollars monthly. Premium seats are one hundred dollars billed yearly. You need a minimum of two paid seats. And OpenAI says it does not train on your workspace data. Claude and Gemini also sell team plans, so compare them before you buy. Prices were checked in November twenty twenty six."
+  },
+  {
+   "id": "s05",
+   "kind": "cards",
+   "chapter": "Google Workspace",
+   "chapterTitle": "Tool 2: Google Workspace with Gemini",
+   "broll": [
+    "4908",
+    "221"
+   ],
+   "items": [
+    {
+     "title": "Business Starter",
+     "value": "$7",
+     "sub": "Gemini in Gmail and Vids only",
+     "at": "starter"
+    },
+    {
+     "title": "Business Standard",
+     "value": "$14",
+     "sub": "Gemini in Docs, Sheets, Meet",
+     "at": "standard"
+    },
+    {
+     "title": "Month to month",
+     "value": "+20%",
+     "sub": "$8.40 and $16.80",
+     "at": "about"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Per user, per month, billed yearly",
+     "at": "yearly"
+    },
+    {
+     "text": "Checked November 2026",
+     "at": "checked"
+    }
+   ],
+   "footer": {
+    "text": "Starter's AI is limited",
+    "at": "limited",
+    "tone": "bad"
+   },
+   "text": "Tool two is your office suite, because the AI now lives inside it. If your business runs on Gmail, Google Workspace Business Starter costs seven dollars per user per month on a yearly plan. But here's the catch. On Starter, Gemini only works in Gmail and the video app Vids. Gemini in Docs, Sheets and Meet needs Business Standard, at fourteen dollars per user. Month to month costs about twenty percent more, eight dollars forty and sixteen dollars eighty. So check which apps your team really uses before you pick a plan. Starter's AI is limited."
+  },
+  {
+   "id": "s06",
+   "kind": "stat",
+   "chapter": "Microsoft 365",
+   "chapterTitle": "Tool 2b: Microsoft 365 Copilot Business",
+   "broll": [
+    "42653",
+    "4907"
+   ],
+   "badge": "Microsoft pricing page, November 2026",
+   "numberValue": 18,
+   "prefix": "$",
+   "unit": "/user",
+   "sub": "a month for Copilot Business, paid yearly (was $21)",
+   "big": {
+    "at": "eighteen"
+   },
+   "chips": [
+    {
+     "text": "$25.20 month to month",
+     "at": "month",
+     "nth": 2
+    },
+    {
+     "text": "Add-on to a Microsoft 365 Business plan",
+     "at": "add"
+    },
+    {
+     "text": "Up to 300 users",
+     "at": "organizations"
+    }
+   ],
+   "text": "If your business runs on Outlook, Word and Excel instead, the Microsoft version is called Microsoft three sixty five Copilot Business. It launched in December twenty twenty five at twenty one dollars per user per month. When I checked Microsoft's pricing page in November twenty twenty six, it showed eighteen dollars per user per month, paid yearly, or twenty five dollars twenty month to month. It's an add on, so you also need a Microsoft three sixty five Business plan, and it's for organizations with up to three hundred users. The rule is simple. Pick the suite you already use, not both."
+  },
+  {
+   "id": "s07",
+   "kind": "compare",
+   "chapter": "Design",
+   "chapterTitle": "Tool 3: Canva for marketing",
+   "broll": [
+    "46768",
+    "4915"
+   ],
+   "cards": [
+    {
+     "title": "Canva Free",
+     "sub": "limited AI features",
+     "at": "free"
+    },
+    {
+     "title": "Canva Pro",
+     "sub": "20+ Magic Studio tools",
+     "at": "magic"
+    }
+   ],
+   "big": {
+    "value": "$144/yr",
+    "sub": "Canva Pro, about $12 a month",
+    "at": "hundred"
+   },
+   "bars": [
+    {
+     "label": "Pro, paid monthly",
+     "value": "$18",
+     "fill": 0.75,
+     "tone": "bad",
+     "at": "eighteen"
+    },
+    {
+     "label": "Pro, paid yearly",
+     "value": "$12/mo",
+     "fill": 0.5,
+     "tone": "good",
+     "at": "twelve"
+    }
+   ],
+   "footer": {
+    "text": "Prices: Style Factory review, July 2026"
+   },
+   "text": "Tool three is for marketing, the number one reason small businesses use AI, according to the Chamber. For social posts, flyers and ads, Canva is the common pick. The free plan includes limited access to some AI features. Canva Pro unlocks the full Magic Studio, more than twenty AI design tools. According to the review site Style Factory, updated in July twenty twenty six, Pro costs eighteen dollars a month, or one hundred forty four dollars a year, which works out to about twelve dollars a month. If you post every week, the yearly plan is the better deal."
+  },
+  {
+   "id": "s08",
+   "kind": "rows",
+   "chapter": "Customers",
+   "chapterTitle": "Tool 4: a free CRM with AI",
+   "broll": [
+    "42648",
+    "4806"
+   ],
+   "items": [
+    {
+     "name": "HubSpot free CRM",
+     "desc": "Up to 2 users and 1,000 contacts, no expiry",
+     "at": "hubspot"
+    },
+    {
+     "name": "Breeze Assistant",
+     "desc": "Free AI: research companies, summarize records",
+     "at": "breeze"
+    },
+    {
+     "name": "Starter",
+     "desc": "From $15 per seat a month (new customers)",
+     "at": "starter"
+    }
+   ],
+   "footer": {
+    "text": "Start free, no credit card",
+    "at": "credit",
+    "tone": "good"
+   },
+   "text": "Tool four keeps track of your customers. A CRM is simply one place for every contact, deal and email, so leads don't get lost in your inbox. HubSpot's free CRM covers up to two users and one thousand contacts, with no expiry date and no credit card needed. It also includes the Breeze Assistant, an AI that can research companies, prep you for sales calls and summarize customer records. More advanced AI, like an AI customer agent, needs a paid plan. Starter begins at fifteen dollars per seat a month, with a discount for new customers."
+  },
+  {
+   "id": "s09",
+   "kind": "pricelist",
+   "chapter": "The full kit",
+   "chapterTitle": "The complete starter kit: about $80 a month",
+   "broll": [
+    "18302",
+    "46990"
+   ],
+   "prefix": "$",
+   "items": [
+    {
+     "label": "ChatGPT Business, 2 seats",
+     "value": "$40",
+     "num": 40,
+     "at": "chatgpt"
+    },
+    {
+     "label": "Google Workspace Standard, 2 users",
+     "value": "$28",
+     "num": 28,
+     "at": "workspace"
+    },
+    {
+     "label": "Canva Pro, 1 person",
+     "value": "$12",
+     "num": 12,
+     "at": "canva"
+    },
+    {
+     "label": "HubSpot free CRM",
+     "value": "$0",
+     "num": 0,
+     "at": "hubspot"
+    }
+   ],
+   "total": {
+    "label": "Two-person kit, per month (billed yearly)",
+    "yearly": {
+     "text": "$960 a year",
+     "at": "nine",
+     "tone": "accent"
+    },
+    "callout": {
+     "text": "Median paid AI spend: $250 a month",
+     "at": "median"
+    }
+   },
+   "text": "Here's what a complete AI starter kit costs for a two person business, using yearly prices. ChatGPT Business for two seats is forty dollars a month. Google Workspace Business Standard for two users is twenty eight dollars. Canva Pro for one person is about twelve dollars. And the HubSpot CRM is free. That's about eighty dollars a month, or nine hundred sixty dollars a year. On Microsoft instead? Swap in your Microsoft plan plus Copilot. Compare that with the median of two hundred fifty dollars a month that paying businesses spend on AI. A small, smart kit can cost far less."
+  },
+  {
+   "id": "s10",
+   "kind": "steps",
+   "chapter": "Roll it out",
+   "chapterTitle": "A 5-step plan to roll it out",
+   "broll": [
+    "4806",
+    "42664"
+   ],
+   "items": [
+    {
+     "text": "Pick one job, like quotes or replies",
+     "at": "pick"
+    },
+    {
+     "text": "Use the free tier for two weeks",
+     "at": "free"
+    },
+    {
+     "text": "Write a one-page AI rule",
+     "at": "rule"
+    },
+    {
+     "text": "Track the hours you save",
+     "at": "track"
+    },
+    {
+     "text": "Pay only when you hit a limit",
+     "at": "limit"
+    }
+   ],
+   "footer": {
+    "text": "One job at a time",
+    "at": "remember",
+    "tone": "good"
+   },
+   "text": "Don't buy all four tools on day one. Roll them out in five steps. Step one, pick one job, like writing quotes, answering reviews or drafting social posts. Step two, use the free tier for two weeks. Step three, write a one page AI rule for your team. For example, no customer data in free tools, and a person checks everything before it goes out. Step four, track the hours you save each week. Step five, pay only when you keep hitting a limit. Then move on to the next job. Remember, one job at a time."
+  },
+  {
+   "id": "s11",
+   "kind": "verdict",
+   "chapter": "Verdict",
+   "chapterTitle": "The verdict",
+   "broll": [
+    "26923",
+    "50759"
+   ],
+   "badge": "The verdict",
+   "title": "One suite, one assistant",
+   "sub": "Start free, add tools only when a real job needs them.",
+   "text": "So, what's the best AI starter kit for a small business? My verdict after comparing the prices: one office suite you already use, with its AI turned on, plus one AI assistant on a business plan, so your data stays protected. Add a design tool if you market every week, and a free CRM once leads start slipping. Everything else can wait. The surveys show many small firms are still early, and that's fine. A business that uses three tools well beats one that pays for ten and uses none."
+  },
+  {
+   "id": "s12",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "42653",
+    "41541"
+   ],
+   "title": "Start with one tool",
+   "accent": [
+    2,
+    3
+   ],
+   "next": "401(k) Match Explained: The Free Money Most People Miss",
+   "text": "To recap. Pick one job, start free, write a simple AI rule, and pay only when a tool earns its place. Which job would you hand to AI first in your business? Tell me in the comments. I read them. If you want more honest guides to AI tools and money, subscribe to Future Money Lab. Next up: the four oh one k match, explained, and the free money most people miss."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "$80 AI KIT",
+   "line2": "FOR SMALL BUSINESS",
+   "tag": "Prices checked Nov 2026"
+  },
+  "b": {
+   "big": "AI STARTER KIT",
+   "line2": "SMALL BUSINESS 2026",
+   "tag": "Free tools first"
+  }
+ },
+ "youtube": {
+  "title": "AI Tools for Small Business Owners: The 2026 Starter Kit",
+  "summary": "Which AI tools does a small business actually need, and what do they cost? I compared two big surveys on small business AI use (U.S. Chamber of Commerce and the Census Bureau), how small firms really use AI, and the prices of a business AI assistant (ChatGPT Business), the AI inside Google Workspace and Microsoft 365 Copilot Business, Canva for marketing and HubSpot's free CRM (checked November 2026). Then I priced a complete two-person starter kit at about $80 a month and laid out a 5-step plan to roll it out without wasting money.",
+  "details": "Facts mentioned (checked November 2026; prices change often, always confirm on the official pricing pages):\n- U.S. Chamber of Commerce, Empowering Small Business 2026 (Teneo Research; 3,732 U.S. small businesses with fewer than 250 employees; fielded July 23 to August 6, 2026; online): 66% use AI, up from 58% in 2025 and 23% in 2023; 41% use a gen AI chatbot, 27% predictive AI tools, 24% agentic AI tools, 22% image creation tools; 41% use free AI tools; median monthly AI spend among businesses paying for AI: $250.\n- U.S. Census Bureau, Business Trends and Outlook Survey (story revised May 22, 2026; data Dec 14, 2025 to May 3, 2026): less than 20% of firms with four or fewer employees reported using AI; overall usage 17% to 20%.\n- Federal Reserve FEDS Note, Monitoring AI Adoption in the U.S. Economy (April 3, 2026): firm adoption about 18% at year-end 2025 (Census BTOS, 4-period moving average).\n- ChatGPT Business (OpenAI help center and blog, Aug 2026): standard seats $25 per user per month monthly or $20 billed annually; premium seats $125 monthly or $100 annually; a workspace requires at least two paid seats; 'OpenAI does not train on your workspace data.'\n- Google Workspace (Google Workspace knowledge center, updated Nov 10, 2026, and pricing page): Business Starter $7 per user per month annual / $8.40 flexible; Business Standard $14 / $16.80; on Starter, Gemini in Workspace apps is limited (Gmail and Vids), Docs, Sheets, Slides, Drive, Meet and Chat need Standard or higher.\n- Microsoft 365 Copilot Business: general availability Dec 2, 2025 at $21 per user per month (Microsoft 365 blog); pricing page in November 2026 shows 'originally starting from $21.00 now starting from $18.00' user/month paid yearly, $25.20 monthly; add-on for organizations with up to 300 users with an eligible Microsoft 365 Business plan (Microsoft Learn).\n- Canva (Style Factory pricing guide, updated July 21, 2026; Canva's own page could not be loaded): Free $0 with limited access to some AI features; Pro $18 a month or $144 a year; Pro includes full Magic Studio, 20+ AI design tools.\n- HubSpot free CRM (HubSpot page, checked November 2026): up to two users and 1,000 contacts, no expiration, no credit card; Breeze Assistant included free; Starter from $15 per seat per month (discount for new customers).\n- Our calculations: 2 x $20 + 2 x $14 + $12 + $0 = $80 a month, $960 a year (yearly billing). The 5-step plan is our own suggestion, not a measured result.\n- Other assistants (for example Claude and Gemini) also offer team plans; compare before you buy.",
+  "sources": [
+   {
+    "name": "U.S. Chamber of Commerce: Empowering Small Business 2026 (PDF)",
+    "url": "https://www.uschamber.com/assets/documents/Empowering-Small-Business-The-Impact-of-Technology-on-U.S.-Small-Business-Small-Business-Report-2026.pdf"
+   },
+   {
+    "name": "U.S. Census Bureau: Large firms with at least 20 employees biggest AI users (May 2026)",
+    "url": "https://census.gov/library/stories/2026/05/ai-use-businesses.html"
+   },
+   {
+    "name": "Federal Reserve: Monitoring AI Adoption in the U.S. Economy (Apr 2026)",
+    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/monitoring-ai-adoption-in-the-u-s-economy-accessible-20260403.htm"
+   },
+   {
+    "name": "OpenAI: Premium seats in ChatGPT Business (Aug 2026)",
+    "url": "https://openai.com/index/premium-seats-chatgpt-business"
+   },
+   {
+    "name": "OpenAI Help: ChatGPT Business general FAQ",
+    "url": "https://help-lb.openai.com/en/articles/8542115-chatgpt-business-general-faq"
+   },
+   {
+    "name": "Google Workspace: AI features and pricing for Business editions",
+    "url": "https://knowledge.workspace.google.com/admin/billing/ai-features-and-pricing-updates-for-google-workspace-business-editions"
+   },
+   {
+    "name": "Microsoft 365 blog: Copilot Business for small businesses (Dec 2025)",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/12/02/microsoft-365-copilot-business-the-future-of-work-for-small-businesses/"
+   },
+   {
+    "name": "Microsoft: Copilot for business pricing",
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing"
+   },
+   {
+    "name": "Microsoft Learn: Copilot license options",
+    "url": "https://learn.microsoft.com/microsoft-365/copilot/copilot-business-faq"
+   },
+   {
+    "name": "Style Factory: Canva pricing guide (Jul 2026)",
+    "url": "https://www.stylefactoryproductions.com/blog/canva-pricing"
+   },
+   {
+    "name": "HubSpot: Free CRM",
+    "url": "https://hubspot.com/products/crm/free"
+   }
+  ],
+  "tags": [
+   "ai tools for small business",
+   "small business ai",
+   "ai for business owners",
+   "chatgpt business",
+   "google workspace gemini",
+   "microsoft 365 copilot business",
+   "canva ai",
+   "hubspot free crm",
+   "ai starter kit",
+   "ai tools 2026",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#AItools",
+   "#SmallBusiness",
+   "#Productivity"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s03"
+   ],
+   "headline": "How small businesses really use AI",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s05"
+   ],
+   "headline": "The catch in Google Workspace's cheapest plan",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s09"
+   ],
+   "headline": "A full AI kit for $80 a month",
+   "cta": "Full video on our channel"
+  }
+ ]
+}
