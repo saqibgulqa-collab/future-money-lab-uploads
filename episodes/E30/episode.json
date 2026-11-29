@@ -1,7 +1,7 @@
 {
  "id": "E30",
  "num": 27,
- "status": "draft",
+ "status": "scheduled",
  "pillar": "A",
  "title": "AI Tools for Small Business Owners: The 2026 Starter Kit",
  "music": "music_759.mp3",
@@ -545,6 +545,27 @@
    ],
    "headline": "A full AI kit for $80 a month",
    "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 446149493,
+  "publishAt": "2026-12-08T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 446149654,
+   "publishAt": "2026-12-08T02:45:00+05:00",
+   "title": "How small businesses really use AI #Shorts"
+  },
+  {
+   "postId": 446149670,
+   "publishAt": "2026-12-08T06:45:00+05:00",
+   "title": "The catch in Google Workspace's cheapest plan #Shorts"
+  },
+  {
+   "postId": 446149685,
+   "publishAt": "2026-12-08T21:15:00+05:00",
+   "title": "A full AI kit for $80 a month #Shorts"
   }
  ]
 }
