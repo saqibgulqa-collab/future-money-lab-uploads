@@ -1,0 +1,558 @@
+{
+ "id": "E31",
+ "num": 41,
+ "status": "scheduled",
+ "pillar": "A",
+ "title": "NotebookLM Is Now Gemini Notebook: Beginner's Guide (2026)",
+ "music": "music_744.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "30 million users",
+   "chapterTitle": "Intro: the tool 30 million people use",
+   "broll": [
+    "4907",
+    "221"
+   ],
+   "badge": "Google, July 2026",
+   "numberValue": 30,
+   "unit": "M+",
+   "sub": "people use NotebookLM, now Gemini Notebook",
+   "big": {
+    "at": "thirty"
+   },
+   "chips": [
+    {
+     "text": "600,000+ organizations",
+     "at": "organizations"
+    },
+    {
+     "text": "Renamed July 16, 2026",
+     "at": "july"
+    }
+   ],
+   "text": "More than thirty million people, and over six hundred thousand organizations, now use a free Google tool that turns your PDFs into notes, quizzes and even a podcast. And in July twenty twenty six, Google gave it a new name. NotebookLM is now called Gemini Notebook. In this video, I'll explain what it does, what the free plan really includes, and a simple routine to turn any PDF into study notes, a quiz and an audio summary, with every limit checked on Google's own help pages in November twenty twenty six."
+  },
+  {
+   "id": "s02",
+   "kind": "rows",
+   "chapter": "New name",
+   "chapterTitle": "NotebookLM is now Gemini Notebook",
+   "broll": [
+    "4915",
+    "1730"
+   ],
+   "items": [
+    {
+     "name": "Renamed July 16, 2026",
+     "desc": "Same standalone product, new name and logo",
+     "at": "renamed"
+    },
+    {
+     "name": "Old links still work",
+     "desc": "Shared notebooks redirect automatically",
+     "at": "links"
+    },
+    {
+     "name": "Inside the Gemini app",
+     "desc": "Notebooks sync both ways",
+     "at": "gemini",
+     "nth": 1
+    },
+    {
+     "name": "Coming to Search",
+     "desc": "Google says AI Mode will get notebooks",
+     "at": "search"
+    }
+   ],
+   "text": "First, the name, because it confuses a lot of people. On July sixteenth, twenty twenty six, Google renamed NotebookLM to Gemini Notebook. Google says it's the same standalone product, with a new name and logo. Your old shared links keep working through automatic redirects. You can also open and create notebooks inside the Gemini app, and they sync both ways. Google says notebooks are coming to AI Mode in Search, too. So if a tutorial says NotebookLM, it's this same tool. In this video, I'll use both names."
+  },
+  {
+   "id": "s03",
+   "kind": "cards",
+   "chapter": "How it works",
+   "chapterTitle": "How it works: your sources, cited answers",
+   "broll": [
+    "45923",
+    "46768"
+   ],
+   "items": [
+    {
+     "title": "Per source",
+     "value": "500K",
+     "sub": "words maximum",
+     "at": "five"
+    },
+    {
+     "title": "Upload size",
+     "value": "200MB",
+     "sub": "per local file",
+     "at": "megabytes"
+    },
+    {
+     "title": "Answers",
+     "value": "Cited",
+     "sub": "links back to your files",
+     "at": "citations"
+    }
+   ],
+   "chips": [
+    {
+     "text": "PDFs",
+     "at": "pdfs"
+    },
+    {
+     "text": "Websites",
+     "at": "websites"
+    },
+    {
+     "text": "Google Docs and Slides",
+     "at": "docs"
+    },
+    {
+     "text": "YouTube transcripts",
+     "at": "youtube"
+    }
+   ],
+   "text": "Here's the big idea, and why it's different from a normal chatbot. You give it your own sources, and it answers from them. Google says answers come with inline citations that link back to the material you uploaded. And if the answer isn't in your sources, Google says it won't provide a response. The sources can be PDFs, websites, Google Docs, Google Slides, plain text, and even YouTube videos, through their transcripts. Each source can be up to five hundred thousand words, or two hundred megabytes for a file you upload, with no page limit."
+  },
+  {
+   "id": "s04",
+   "kind": "cards",
+   "chapter": "What it makes",
+   "chapterTitle": "What it can make from your sources",
+   "broll": [
+    "42664",
+    "4908"
+   ],
+   "items": [
+    {
+     "title": "Audio Overview",
+     "value": "2 hosts",
+     "sub": "podcast-style discussion",
+     "at": "audio"
+    },
+    {
+     "title": "Video Overview",
+     "value": "Explainer",
+     "sub": "narrated, with visuals",
+     "at": "video"
+    },
+    {
+     "title": "Mind map",
+     "value": "Diagram",
+     "sub": "branching topic map",
+     "at": "mind"
+    },
+    {
+     "title": "Study tools",
+     "value": "Quiz",
+     "sub": "flashcards and quizzes",
+     "at": "flashcards"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Infographics",
+     "at": "infographics"
+    },
+    {
+     "text": "Slide decks",
+     "at": "slide"
+    },
+    {
+     "text": "Data tables",
+     "at": "data"
+    },
+    {
+     "text": "80+ languages",
+     "at": "eighty"
+    }
+   ],
+   "text": "Now the fun part. Once your sources are in, it can turn them into different formats. An Audio Overview is a podcast style discussion between two AI hosts. A Video Overview is a short narrated explainer with visuals. A mind map is a branching diagram of the main topics. And for studying, it makes flashcards and practice quizzes, plus study guides and reports. Since late twenty twenty five, it can also build infographics, slide decks and data tables. And in twenty twenty five, Google expanded audio and video overviews to more than eighty languages."
+  },
+  {
+   "id": "s05",
+   "kind": "compare",
+   "chapter": "Free plan",
+   "chapterTitle": "What the free plan includes",
+   "broll": [
+    "4806",
+    "42653"
+   ],
+   "cards": [
+    {
+     "title": "No AI plan",
+     "sub": "100 notebooks, 50 sources each",
+     "at": "without"
+    },
+    {
+     "title": "Google AI Pro",
+     "sub": "500 notebooks, 300 sources each",
+     "at": "pro"
+    }
+   ],
+   "big": {
+    "value": "50",
+    "sub": "sources per notebook, free",
+    "at": "fifty"
+   },
+   "bars": [
+    {
+     "label": "Free",
+     "value": "50",
+     "fill": 0.09,
+     "tone": "bad",
+     "at": "fifty"
+    },
+    {
+     "label": "AI Plus",
+     "value": "100",
+     "fill": 0.17,
+     "at": "plus"
+    },
+    {
+     "label": "AI Pro",
+     "value": "300",
+     "fill": 0.5,
+     "at": "pro"
+    },
+    {
+     "label": "AI Ultra",
+     "value": "up to 600",
+     "fill": 1.0,
+     "tone": "good",
+     "at": "ultra"
+    }
+   ],
+   "footer": {
+    "text": "Google plans page, checked November 2026",
+    "at": "subject"
+   },
+   "text": "So what does the free plan include? Google's plans page, checked in November twenty twenty six, says that without an AI plan you get up to one hundred notebooks, and up to fifty sources in each notebook. Google AI Plus doubles that to one hundred sources. Google AI Pro allows five hundred notebooks with three hundred sources each, and Ultra goes up to six hundred. Google labels these limits subject to change, and daily quotas reset after twenty four hours. For most students and beginners, fifty sources per notebook is plenty. Start free."
+  },
+  {
+   "id": "s06",
+   "kind": "stat",
+   "chapter": "Daily limits",
+   "chapterTitle": "Daily limits: don't waste them",
+   "broll": [
+    "42897",
+    "4908"
+   ],
+   "badge": "Google for Education, 2026",
+   "numberValue": 3,
+   "unit": "/day",
+   "sub": "Audio Overviews on the free education tier",
+   "big": {
+    "at": "three"
+   },
+   "chips": [
+    {
+     "text": "50 chat questions a day",
+     "at": "fifty"
+    },
+    {
+     "text": "10 quizzes a day",
+     "at": "ten"
+    },
+    {
+     "text": "Deep Research: 10 a month",
+     "at": "deep"
+    }
+   ],
+   "text": "Daily limits are where you'll feel the free tier. Google's education one pager lists the free Education Fundamentals tier at fifty chat questions a day, three Audio Overviews and three Video Overviews a day, ten flashcard and ten quiz generations a day, and Deep Research ten times a month. That table is for school accounts. Google doesn't publish the same numbers for personal accounts, so treat it as a guide, not a promise. The lesson is simple. Don't waste your audio overviews. Pick your best sources first, then generate."
+  },
+  {
+   "id": "s07",
+   "kind": "steps",
+   "chapter": "5-step routine",
+   "chapterTitle": "The 5-step PDF to study kit routine",
+   "broll": [
+    "46768",
+    "4806"
+   ],
+   "items": [
+    {
+     "text": "Upload one clean PDF",
+     "at": "upload"
+    },
+    {
+     "text": "Ask for a summary, check citations",
+     "at": "summary"
+    },
+    {
+     "text": "Make a mind map",
+     "at": "map"
+    },
+    {
+     "text": "Generate flashcards and a quiz",
+     "at": "generate"
+    },
+    {
+     "text": "Listen to an Audio Overview",
+     "at": "listen"
+    }
+   ],
+   "footer": {
+    "text": "Our suggested routine, not a tested result",
+    "at": "steps",
+    "tone": "accent"
+   },
+   "text": "Here's a simple routine I put together from Google's help pages to turn one PDF into a full study kit. Step one, upload one clean PDF, not a copy protected one, because Google says protected PDFs fail to import. Step two, ask for a summary of the key ideas, and click the citations to check each claim. Step three, make a mind map to see how the topics connect. Step four, generate flashcards and a quiz, then answer without looking. Step five, listen to an Audio Overview on your commute to review. One PDF, five steps."
+  },
+  {
+   "id": "s08",
+   "kind": "rows",
+   "chapter": "Best uses",
+   "chapterTitle": "Who it's best for",
+   "broll": [
+    "42648",
+    "47214"
+   ],
+   "items": [
+    {
+     "name": "Students",
+     "desc": "Textbook chapters, lecture notes, self-quizzes",
+     "at": "students"
+    },
+    {
+     "name": "Work",
+     "desc": "Long reports and policies, with citations",
+     "at": "work"
+    },
+    {
+     "name": "Research",
+     "desc": "Dozens of sources in one notebook",
+     "at": "research"
+    },
+    {
+     "name": "YouTube learners",
+     "desc": "Ask questions about a lecture transcript",
+     "at": "youtube"
+    },
+    {
+     "name": "Data analysis",
+     "desc": "Code tools, rolling out to paid users",
+     "at": "code"
+    }
+   ],
+   "text": "Who is it best for? Students can load textbook chapters and lecture notes, then quiz themselves before an exam. At work, you can drop in long reports or policy documents and ask questions, with citations. For research, it keeps dozens of sources in one notebook, so you can compare what they say. And if you learn from YouTube, you can add a lecture and ask questions about its transcript. Google also added code tools in July twenty twenty six, so paid users can analyze data in their sources. It started with Ultra and is rolling out to Pro users on the web."
+  },
+  {
+   "id": "s09",
+   "kind": "cards",
+   "chapter": "Limits",
+   "chapterTitle": "The honest limits",
+   "broll": [
+    "221",
+    "45923"
+   ],
+   "items": [
+    {
+     "title": "Protected PDFs",
+     "value": "Fail",
+     "sub": "copy-protected files won't import",
+     "at": "copy"
+    },
+    {
+     "title": "Size cap",
+     "value": "500K",
+     "sub": "words or 200MB per source",
+     "at": "five"
+    },
+    {
+     "title": "AI hosts",
+     "value": "Review",
+     "sub": "not the final word",
+     "at": "hosts"
+    },
+    {
+     "title": "Some features",
+     "value": "18+",
+     "sub": "on school accounts",
+     "at": "eighteen"
+    }
+   ],
+   "footer": {
+    "text": "Always check the citations",
+    "at": "check",
+    "tone": "accent"
+   },
+   "text": "Now the honest part. It's only as good as your sources. If a PDF is copy protected, the import fails. Sources over five hundred thousand words or two hundred megabytes won't upload. Audio Overviews sound natural, but they are AI hosts summarizing your files, so treat them as a review, not the final word. Check the citations before you rely on anything. And on school accounts, Google says some features, like infographics, slide decks and Deep Research, are for users eighteen and older. It's a study helper, not a replacement for reading."
+  },
+  {
+   "id": "s10",
+   "kind": "rows",
+   "chapter": "Privacy",
+   "chapterTitle": "Privacy: what happens to your files",
+   "broll": [
+    "4907",
+    "13218"
+   ],
+   "items": [
+    {
+     "name": "Personal accounts",
+     "desc": "Not used for training unless you give feedback",
+     "at": "train"
+    },
+    {
+     "name": "If you give feedback",
+     "desc": "Google may review the full interaction",
+     "at": "review"
+    },
+    {
+     "name": "Work and school",
+     "desc": "No human review, not used to train AI",
+     "at": "work"
+    },
+    {
+     "name": "Your rule",
+     "desc": "Skip feedback on private notebooks",
+     "at": "twice"
+    }
+   ],
+   "footer": {
+    "text": "Google plans page and FAQ, November 2026",
+    "at": "company"
+   },
+   "text": "What about privacy? Google's plans page says your data is not used to train Gemini Notebook unless you give feedback, and if you do, Google may review that whole interaction, including your uploads. For work and school accounts, Google says uploads, questions and answers aren't reviewed by humans and aren't used to train AI models, even with thumbs up or down feedback. So on a personal account, think twice before clicking feedback on a notebook with private documents. And never upload something you're not allowed to share without checking your company's rules."
+  },
+  {
+   "id": "s11",
+   "kind": "verdict",
+   "chapter": "Verdict",
+   "chapterTitle": "Is it worth it?",
+   "broll": [
+    "26923",
+    "42653"
+   ],
+   "badge": "Our verdict",
+   "title": "Worth it: start free",
+   "sub": "Best for learning from your own documents, with citations",
+   "text": "So is it worth it? For most beginners, yes, and the free plan is enough to start. It's strongest when you have your own documents and want answers you can check, with citations. It's weaker as a general chatbot, because it's built to stay inside your sources. Upgrade only if you often hit the fifty source limit or the daily quotas. My suggestion: take one PDF you need to learn this week, run the five step routine, and see if it saves you time."
+  },
+  {
+   "id": "s12",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "42653",
+    "41541"
+   ],
+   "title": "Start with one PDF",
+   "accent": [
+    2,
+    3
+   ],
+   "next": "401(k) Match Explained: The Free Money Most People Miss",
+   "text": "To recap. Gemini Notebook, formerly NotebookLM, turns your own sources into cited answers, mind maps, flashcards, quizzes and audio overviews, and the free plan is enough to start. What would you upload first: a textbook, a work report, or a YouTube lecture? Tell me in the comments. I read them. If you want more honest guides to AI tools and money, subscribe to Future Money Lab. Next up: the four oh one k match, explained, and the free money most people miss."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "PDF TO PODCAST",
+   "line2": "FREE GOOGLE AI TOOL",
+   "tag": "Now called Gemini Notebook"
+  },
+  "b": {
+   "big": "NOTEBOOKLM RENAMED",
+   "line2": "BEGINNER GUIDE 2026",
+   "tag": "Free plan limits checked"
+  }
+ },
+ "youtube": {
+  "title": "NotebookLM Is Now Gemini Notebook: Beginner's Guide (2026)",
+  "summary": "NotebookLM is now called Gemini Notebook. I researched Google's own help pages and announcements to explain what changed with the rename (July 16, 2026), how it answers from your own sources with citations, which sources it accepts, what it can make (Audio and Video Overviews, mind maps, flashcards, quizzes, infographics, slide decks, data tables), what the free plan includes vs Google AI Plus, Pro and Ultra (checked November 2026), the daily limits, privacy, and a simple 5-step routine to turn one PDF into a full study kit.",
+  "details": "Facts mentioned (checked November 2026; limits are labelled 'subject to change' by Google, always confirm on the official pages):\n- Rename: on July 16, 2026 Google renamed NotebookLM to Gemini Notebook; 'the same standalone product'; notebooks can be created in the Gemini app with cross-app syncing; notebooks coming to AI Mode in Search; more than 30 million people and over 600,000 organizations use it; code execution ('a secure cloud computer') available for Google AI Ultra and some Workspace customers, rolling out to Pro users on the web (Google blog, Jul 16, 2026).\n- Existing shared notebooks and links keep working through automatic redirects; new name and logo roll out over several weeks (Google Workspace Updates, Jul 16, 2026).\n- Plans (Gemini Notebook Help, plans page): notebooks per user 100 (no AI plan) / 200 (Plus) / 500 (Pro, Ultra); sources per notebook 50 / 100 / 300 / 500-600 (Ultra); daily quotas reset after 24 hours, monthly after 30 days; data not used to train Gemini Notebook unless you provide feedback, in which case Google may review the full interaction.\n- Per source: up to 500,000 words or 200MB for local uploads, no page limit; copy-protected PDFs fail to import; answers come from your sources and if the answer isn't in them it won't provide a response (Gemini Notebook FAQ).\n- Education tiers (Google for Education one-pager, 2026): free Education Fundamentals 50 chat queries/day, 3 Audio Overviews and 3 Video Overviews/day, 10 flashcards and 10 quizzes/day, Deep Research 10/month; some features for users 18+; inline citations; work/school data not human reviewed or used to train AI models. Google does not publish the same daily table for personal accounts.\n- Source types (PDFs, websites, Google Docs, Google Slides, plain text, YouTube via transcripts), Audio Overviews with two AI hosts, Video Overviews (2025), infographics and slide decks (Nov 2025), data tables (Dec 2025), audio and video overviews in 80+ languages (2025): Wikipedia overview citing Google and press sources.\n- The 5-step routine is our own suggested workflow, not a measured result.",
+  "sources": [
+   {
+    "name": "Google blog: NotebookLM is now Gemini Notebook (Jul 2026)",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/"
+   },
+   {
+    "name": "Google Workspace Updates: NotebookLM is now Gemini Notebook (Jul 2026)",
+    "url": "https://workspaceupdates.googleblog.com/2026/07/notebooklm-now-gemini-notebook.html"
+   },
+   {
+    "name": "Gemini Notebook Help: Learn about Gemini Notebook's plans",
+    "url": "https://support.google.com/gemininotebook/answer/16213268"
+   },
+   {
+    "name": "Gemini Notebook Help: Frequently asked questions",
+    "url": "https://support.google.com/notebooklm/answer/16269187?hl=en"
+   },
+   {
+    "name": "Google for Education: Gemini Notebook one-pager (PDF)",
+    "url": "https://services.google.com/fh/files/misc/gemininotebook_gfe_one_pager.pdf"
+   },
+   {
+    "name": "Wikipedia: Gemini Notebook",
+    "url": "https://en.wikipedia.org/wiki/Gemini_Notebook"
+   }
+  ],
+  "tags": [
+   "notebooklm",
+   "gemini notebook",
+   "notebooklm tutorial",
+   "notebooklm for beginners",
+   "google ai tools",
+   "ai study tools",
+   "notebooklm audio overview",
+   "ai for students",
+   "pdf to podcast",
+   "ai tools 2026",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#AItools",
+   "#NotebookLM",
+   "#GeminiNotebook"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s02"
+   ],
+   "headline": "Google renamed NotebookLM. Here's what changed",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s05"
+   ],
+   "headline": "What NotebookLM's free plan really gives you",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s07"
+   ],
+   "headline": "Turn one PDF into a study kit in 5 steps",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 447257311,
+  "publishAt": "2026-12-09T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 447257440,
+   "publishAt": "2026-12-09T02:45:00+05:00",
+   "title": "Google renamed NotebookLM. Here's what changed #Shorts"
+  },
+  {
+   "postId": 447257448,
+   "publishAt": "2026-12-09T06:45:00+05:00",
+   "title": "What NotebookLM's free plan really gives you #Shorts"
+  },
+  {
+   "postId": 447257457,
+   "publishAt": "2026-12-09T21:15:00+05:00",
+   "title": "Turn one PDF into a study kit in 5 steps #Shorts"
+  }
+ ]
+}
