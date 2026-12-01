@@ -1,0 +1,519 @@
+{
+ "id": "E32",
+ "num": 32,
+ "status": "draft",
+ "pillar": "B",
+ "title": "401(k) Match Explained: The Free Money Most People Miss",
+ "music": "music_759.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "Free money?",
+   "chapterTitle": "Intro: the 4.7% most workers can claim",
+   "broll": [
+    "18296",
+    "4907"
+   ],
+   "badge": "Vanguard, How America Saves 2026",
+   "numberValue": 4.7,
+   "unit": "%",
+   "sub": "average employer match promised, as a share of pay",
+   "big": {
+    "at": "four"
+   },
+   "chips": [
+    {
+     "text": "Median: 4% of pay",
+     "at": "median"
+    },
+    {
+     "text": "About 85% of plans offer a match",
+     "at": "eighty"
+    }
+   ],
+   "text": "If your employer offers a 401(k) match, there may be a raise sitting in your benefits portal that you never claimed. In Vanguard's twenty twenty six How America Saves report, the average promised employer match was four point seven percent of pay. The median was four percent. And in Vanguard's plans, roughly eighty five percent offered some kind of matching contribution. But you only get that money if you put in enough yourself. In this video, I'll show you how a match works, the most common formulas, what missing it can cost over a career, and the fine print that decides whether you keep it."
+  },
+  {
+   "id": "s02",
+   "kind": "hero",
+   "chapter": "Ground rules",
+   "chapterTitle": "Ground rules and sources",
+   "broll": [
+    "45923",
+    "221"
+   ],
+   "badge": "Checked December 2026",
+   "title": "Your match, explained",
+   "sub": "IRS and Vanguard data, plain English, no hype",
+   "accent": [
+    1
+   ],
+   "text": "Quick ground rules before we start. The limits in this video come from the IRS, and the plan statistics come from Vanguard's twenty twenty six How America Saves report, which covers its own recordkeeping clients, checked in December twenty twenty six. The dollar examples are my own simple math, not predictions, and real returns can be negative. Every plan is different, so your summary plan description is the final word. And this is education, not financial advice."
+  },
+  {
+   "id": "s03",
+   "kind": "cards",
+   "chapter": "How it works",
+   "chapterTitle": "How a 401(k) match works",
+   "broll": [
+    "4907",
+    "42653"
+   ],
+   "items": [
+    {
+     "title": "You put in",
+     "value": "A % of your pay",
+     "sub": "taken from each paycheck",
+     "at": "you",
+     "nth": 0
+    },
+    {
+     "title": "Employer adds",
+     "value": "A match",
+     "sub": "a share of what you put in, up to a cap",
+     "at": "employer",
+     "nth": 0
+    }
+   ],
+   "chips": [
+    {
+     "text": "No contribution, no match",
+     "at": "nothing"
+    },
+    {
+     "text": "Your $24,500 limit is for your own money",
+     "at": "limit"
+    }
+   ],
+   "text": "Here's how a match works in one minute. You choose a percentage of your pay to put into the 401(k), and it comes out of each paycheck. Your employer then adds money based on what you put in, up to a cap. If you contribute nothing, you usually get nothing. The match is not a bonus you receive automatically; it's a reward for saving. One more detail: the IRS limit of twenty four thousand five hundred dollars for twenty twenty six applies to your own contributions, so the match doesn't use up your limit."
+  },
+  {
+   "id": "s04",
+   "kind": "rows",
+   "chapter": "Common formulas",
+   "chapterTitle": "The 5 most common match formulas",
+   "broll": [
+    "46990",
+    "42648"
+   ],
+   "items": [
+    {
+     "name": "50% up to 6%",
+     "desc": "Most common: 12% of plans with a match",
+     "at": "fifty",
+     "nth": 0
+    },
+    {
+     "name": "100% on 3%, 50% on 2%",
+     "desc": "9% of plans",
+     "at": "three",
+     "nth": 0
+    },
+    {
+     "name": "100% up to 6%",
+     "desc": "9% of plans",
+     "at": "six",
+     "nth": 1
+    },
+    {
+     "name": "100% up to 4% or 5%",
+     "desc": "7% of plans each",
+     "at": "five",
+     "nth": 0
+    }
+   ],
+   "footer": {
+    "text": "To get the full match, the average plan needed 6.4% from you",
+    "at": "average",
+    "tone": "accent"
+   },
+   "text": "Match formulas look confusing, but they follow a pattern. In Vanguard's data, the most common one was fifty percent on the first six percent of pay, used by twelve percent of plans with a match. Next came a dollar for dollar match on the first three percent plus fifty cents on the next two percent, and a full match on the first six percent, each at nine percent of plans. Then a full match on the first five, or first four percent. The key number for you: on average, employees had to put in six point four percent of pay to get the full match."
+  },
+  {
+   "id": "s05",
+   "kind": "compare",
+   "chapter": "The math",
+   "chapterTitle": "The math: 3% vs 6% on a $60,000 salary",
+   "broll": [
+    "18302",
+    "9607"
+   ],
+   "cards": [
+    {
+     "title": "You put in 3%",
+     "sub": "$1,800 a year, match $900",
+     "at": "three",
+     "nth": 1
+    },
+    {
+     "title": "You put in 6%",
+     "sub": "$3,600 a year, match $1,800",
+     "at": "six",
+     "nth": 1
+    }
+   ],
+   "big": {
+    "value": "$900",
+    "sub": "free money left behind every year",
+    "at": "nine",
+    "nth": 1
+   },
+   "bars": [
+    {
+     "label": "Match at 3%",
+     "value": "$900",
+     "fill": 0.5,
+     "tone": "bad",
+     "at": "half"
+    },
+    {
+     "label": "Match at 6%",
+     "value": "$1,800",
+     "fill": 1.0,
+     "tone": "good",
+     "at": "doubles"
+    }
+   ],
+   "footer": {
+    "text": "Example: 50% match on the first 6% of pay",
+    "at": "every"
+   },
+   "text": "Let's put real numbers on the most common formula. Say you earn sixty thousand dollars a year, and your employer matches fifty percent on the first six percent. If you put in three percent, that's one thousand eight hundred dollars, and the match is nine hundred dollars. If you put in six percent, that's three thousand six hundred dollars, and the match doubles to one thousand eight hundred. So at three percent, you only collect half of what's offered. The other nine hundred dollars is simply left behind, every single year."
+  },
+  {
+   "id": "s06",
+   "kind": "stat",
+   "chapter": "Over a career",
+   "chapterTitle": "What a missed match can cost over 30 years",
+   "broll": [
+    "47214",
+    "26758"
+   ],
+   "badge": "Illustration, not a promise",
+   "numberValue": 85000,
+   "prefix": "$",
+   "sub": "$900 a year for 30 years at 7%",
+   "big": {
+    "at": "eighty"
+   },
+   "chips": [
+    {
+     "text": "A 50% match = 50% instant return",
+     "at": "instant"
+    },
+    {
+     "text": "Real returns vary and can be negative",
+     "at": "vary"
+    }
+   ],
+   "text": "Nine hundred dollars a year sounds small. But money in a 401(k) is invested, so missed matches compound too. As a simple illustration, if that nine hundred dollars had been invested every year for thirty years at seven percent a year, it would grow to about eighty five thousand dollars. That's my own math with a flat salary, not a prediction. There's also a simpler way to see it. With a fifty percent match, every dollar you put in up to the cap gets fifty cents added right away. That's an instant fifty percent on those dollars before any market return. Real returns vary, but that part doesn't."
+  },
+  {
+   "id": "s07",
+   "kind": "pricelist",
+   "chapter": "2026 limits",
+   "chapterTitle": "The 2026 IRS limits you should know",
+   "broll": [
+    "42664",
+    "45923"
+   ],
+   "prefix": "$",
+   "items": [
+    {
+     "label": "401(k), your contributions",
+     "value": "24,500",
+     "num": 24500,
+     "at": "twenty",
+     "nth": 1
+    },
+    {
+     "label": "Catch-up, age 50+",
+     "value": "8,000",
+     "num": 8000,
+     "at": "eight"
+    },
+    {
+     "label": "Higher catch-up, ages 60-63",
+     "value": "11,250",
+     "num": 0,
+     "at": "eleven"
+    },
+    {
+     "label": "IRA limit",
+     "value": "7,500",
+     "num": 0,
+     "at": "ira",
+     "nth": 0
+    }
+   ],
+   "total": {
+    "label": "Age 50+ total",
+    "yearly": {
+     "text": "$24,500 + $8,000 catch-up",
+     "at": "thirty",
+     "tone": "good"
+    },
+    "callout": {
+     "text": "14% of Vanguard participants hit the limit",
+     "at": "fourteen"
+    }
+   },
+   "text": "Now the limits for twenty twenty six, straight from the IRS. You can put in up to twenty four thousand five hundred dollars of your own money. If you're fifty or older, you can add a catch-up of eight thousand dollars. And if you're sixty to sixty three, the higher catch-up is eleven thousand two hundred fifty dollars instead. The IRA limit rose to seven thousand five hundred dollars. For someone fifty or older, that's up to thirty two thousand five hundred a year in the 401(k). Most people never get close: only fourteen percent of Vanguard participants hit the limit."
+  },
+  {
+   "id": "s08",
+   "kind": "rows",
+   "chapter": "Vesting",
+   "chapterTitle": "Vesting: when the match is really yours",
+   "broll": [
+    "4806",
+    "13218"
+   ],
+   "items": [
+    {
+     "name": "Your own contributions",
+     "desc": "Always 100% yours",
+     "at": "own"
+    },
+    {
+     "name": "Immediate vesting",
+     "desc": "49% of plans: match is yours right away",
+     "at": "immediately"
+    },
+    {
+     "name": "5- or 6-year graded",
+     "desc": "22% of plans: you own more each year",
+     "at": "graded"
+    },
+    {
+     "name": "Leave early",
+     "desc": "Unvested match can stay behind",
+     "at": "leave"
+    }
+   ],
+   "footer": {
+    "text": "Check the vesting schedule before you change jobs",
+    "at": "before",
+    "tone": "accent"
+   },
+   "text": "Here's the fine print that surprises people: vesting. The money you contribute is always yours. But the match may come with a schedule. In Vanguard's data, nearly half of plans, forty nine percent, vested the match immediately, so it was yours from day one. But twenty two percent of plans with a match used a five or six year graded schedule, where you own a bit more of the match each year. If you leave before you're fully vested, the unvested part can stay behind. So if you're thinking about a new job, check your vesting date first."
+  },
+  {
+   "id": "s09",
+   "kind": "cards",
+   "chapter": "Auto-enrollment",
+   "chapterTitle": "Auto-enrollment: helpful, but check your rate",
+   "broll": [
+    "4915",
+    "221"
+   ],
+   "items": [
+    {
+     "title": "Plans with auto-enroll",
+     "value": "61%",
+     "sub": "Vanguard plans, year-end 2025",
+     "at": "sixty"
+    },
+    {
+     "title": "Participation",
+     "value": "94% vs 64%",
+     "sub": "auto-enroll vs voluntary plans",
+     "at": "ninety"
+    },
+    {
+     "title": "Default 4% or more",
+     "value": "62%",
+     "sub": "of auto-enroll plans in 2025",
+     "at": "four",
+     "nth": 1
+    }
+   ],
+   "chips": [
+    {
+     "text": "Default rate may be below the full match",
+     "at": "behind"
+    }
+   ],
+   "footer": {
+    "text": "Enrolled is not the same as maxing the match",
+    "at": "enrolled",
+    "nth": 1
+   },
+   "text": "Many people now get into a 401(k) without lifting a finger. By the end of twenty twenty five, sixty one percent of Vanguard plans used automatic enrollment, and participation was ninety four percent in those plans, versus sixty four percent where you have to sign up yourself. Most of those plans now start you at four percent or more. That's great progress. But here's the catch: if your plan needs six percent to get the full match and you were enrolled at four, you're still leaving money behind. Being enrolled is not the same as getting the full match."
+  },
+  {
+   "id": "s10",
+   "kind": "questions",
+   "chapter": "Common mistakes",
+   "chapterTitle": "4 match mistakes to avoid",
+   "broll": [
+    "4908",
+    "46768"
+   ],
+   "items": [
+    {
+     "text": "Never signing up, or waiting until later",
+     "at": "waiting"
+    },
+    {
+     "text": "Trusting the default rate without checking",
+     "at": "trusting"
+    },
+    {
+     "text": "Forgetting the formula after a new job",
+     "at": "forgetting"
+    },
+    {
+     "text": "Leaving just before you're vested",
+     "at": "leaving"
+    }
+   ],
+   "footer": {
+    "text": "One 10-minute check fixes most of these",
+    "at": "ten",
+    "tone": "good"
+   },
+   "text": "Let's turn this into four mistakes to avoid. Mistake one: waiting to sign up until you earn more, while the match goes unclaimed. Mistake two: trusting the default rate without checking it against your formula. Mistake three: forgetting that every employer is different, so the rate that got the full match at your old job may not work at the new one. And mistake four: leaving a job just before a vesting date without knowing it. The good news? One ten minute check of your plan fixes almost all of these."
+  },
+  {
+   "id": "s11",
+   "kind": "steps",
+   "chapter": "Your plan",
+   "chapterTitle": "A 5-step match checklist",
+   "broll": [
+    "4806",
+    "1730"
+   ],
+   "items": [
+    {
+     "text": "Find your match formula in the plan documents",
+     "at": "find"
+    },
+    {
+     "text": "Work out the % you need for the full match",
+     "at": "work"
+    },
+    {
+     "text": "Set your contribution to at least that %",
+     "at": "set"
+    },
+    {
+     "text": "Check your vesting schedule",
+     "at": "vesting"
+    },
+    {
+     "text": "Raise your rate 1% when you get a raise",
+     "at": "raise"
+    }
+   ],
+   "footer": {
+    "text": "Can't afford it yet? Start smaller and step up",
+    "at": "afford",
+    "tone": "accent"
+   },
+   "text": "Here's a simple five step checklist. One: find your match formula in your plan documents or benefits portal. Two: work out the percentage you need to put in for the full match. Three: set your contribution to at least that number. Four: check your vesting schedule, so you know when the match is fully yours. And five: whenever you get a raise, consider raising your rate by one percent. If you can't afford the full amount yet, that's okay. Start smaller and step up over time."
+  },
+  {
+   "id": "s12",
+   "kind": "verdict",
+   "chapterTitle": "The big idea",
+   "broll": [
+    "26923",
+    "41541"
+   ],
+   "badge": "The big idea",
+   "title": "Claim the full match",
+   "sub": "Know your formula, your rate and your vesting",
+   "text": "So here's the big idea. For many workers, the employer match is the easiest money in personal finance, because you don't have to pick a stock or time the market to earn it. You just have to put in enough. Know your formula, set your rate to reach the full match if you can, and know when it vests. Everything else in investing comes after that."
+  },
+  {
+   "id": "s13",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "42653",
+    "13218"
+   ],
+   "title": "What's your match formula?",
+   "accent": [
+    2,
+    3
+   ],
+   "next": "How Credit Scores Actually Work (and What Moves Them)",
+   "text": "What's your employer's match formula, and are you getting all of it? Tell me in the comments. Remember, this is education, not financial advice, so check your own plan documents before you decide. If you want clear, data backed explainers on money and AI, subscribe to Future Money Lab. Next up: how credit scores actually work, and what really moves them."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "FREE MONEY?",
+   "line2": "THE 401(K) MATCH",
+   "tag": "2026 data, plain English"
+  },
+  "b": {
+   "big": "DON'T MISS THIS",
+   "line2": "YOUR 401(K) MATCH",
+   "tag": "Avg match: 4.7% of pay"
+  }
+ },
+ "youtube": {
+  "title": "401(k) Match Explained: The Free Money Most People Miss",
+  "summary": "How does a 401(k) employer match work, and are you getting all of it? A plain-English beginner guide (checked December 2026): how matching works, the five most common match formulas, a $60,000 salary example that shows the cost of contributing too little, what a missed match can add up to over 30 years, the 2026 IRS limits, vesting schedules, the auto-enrollment trap, four common mistakes and a 5-step checklist. Education, not financial advice.",
+  "details": "Facts mentioned (checked December 2026):\n- Average promised employer match 4.7% of pay, median 4.0%; average deferral needed for the full match 6.4% of pay, median 6.0% (Vanguard, How America Saves 2026, pp. 23-24).\n- Employer contributions: matching only 48% of plans, matching plus nonmatching 37% (so about 85% of plans offer a match, our sum) (Vanguard HAS 2026, p. 22).\n- Most common formulas among plans with a match: 50% on first 6% (12%); 100% on first 3% + 50% on next 2% (9%); 100% on first 6% (9%); 100% on first 5% (7%); 100% on first 4% (7%) (Vanguard HAS 2026, p. 22).\n- Vesting: 49% of plans vested matching contributions immediately; 22% of plans with a match used a 5- or 6-year graded schedule (Vanguard HAS 2026, p. 21).\n- Automatic enrollment: 61% of Vanguard plans by year-end 2025; participation 94% in auto-enroll plans vs 64% in voluntary plans; 62% default at 4% or more (Vanguard HAS 2026, p. 10).\n- 14% of participants reached the 402(g) limit in 2025 (Vanguard HAS 2026, highlights).\n- 2026 IRS limits: 401(k) $24,500; catch-up age 50+ $8,000 (total $32,500); ages 60-63 higher catch-up $11,250; IRA $7,500 (IRS IR-2025-111, Nov 13, 2025).\n- Our own calculations (illustration, not a prediction): $60,000 salary with a 50% match on the first 6% of pay: contributing 3% ($1,800) earns a $900 match, contributing 6% ($3,600) earns $1,800. $900 a year invested for 30 years at 7% a year (end-of-year contributions, flat salary) grows to about $85,000. Real returns vary and can be negative.\n- Your own plan's summary plan description decides your match and vesting rules.\n- This video is general education, not tax, legal or investment advice.",
+  "sources": [
+   {
+    "name": "IRS: 401(k) limit increases to $24,500 for 2026, IRA limit increases to $7,500 (Nov 2025)",
+    "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+   },
+   {
+    "name": "Vanguard: How America Saves 2026 (report)",
+    "url": "https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf"
+   },
+   {
+    "name": "Vanguard press release: 25th How America Saves (June 2026)",
+    "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguards-twenty-fifth-how-america-saves-reveals-quiet-retirement-revolution-061626.html"
+   }
+  ],
+  "tags": [
+   "401k match",
+   "401k match explained",
+   "employer match",
+   "401k for beginners",
+   "401k contribution limit 2026",
+   "401k vesting",
+   "retirement savings",
+   "free money",
+   "personal finance",
+   "investing for beginners",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#401k",
+   "#PersonalFinance",
+   "#Retirement"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s04"
+   ],
+   "headline": "The 5 most common 401(k) match formulas",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s05"
+   ],
+   "headline": "How people leave $900 a year behind",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s08"
+   ],
+   "headline": "Your 401(k) match may not be yours yet",
+   "cta": "Full video on our channel"
+  }
+ ]
+}
