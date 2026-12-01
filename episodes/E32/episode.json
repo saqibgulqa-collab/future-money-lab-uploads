@@ -1,7 +1,7 @@
 {
  "id": "E32",
  "num": 32,
- "status": "draft",
+ "status": "scheduled",
  "pillar": "B",
  "title": "401(k) Match Explained: The Free Money Most People Miss",
  "music": "music_759.mp3",
@@ -514,6 +514,27 @@
    ],
    "headline": "Your 401(k) match may not be yours yet",
    "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 448947324,
+  "publishAt": "2026-12-10T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 448947498,
+   "publishAt": "2026-12-10T02:45:00+05:00",
+   "title": "The 5 most common 401(k) match formulas #Shorts"
+  },
+  {
+   "postId": 448947523,
+   "publishAt": "2026-12-10T06:45:00+05:00",
+   "title": "How people leave $900 a year behind #Shorts"
+  },
+  {
+   "postId": 448947542,
+   "publishAt": "2026-12-10T21:15:00+05:00",
+   "title": "Your 401(k) match may not be yours yet #Shorts"
   }
  ]
 }
