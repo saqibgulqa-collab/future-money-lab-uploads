@@ -1,0 +1,528 @@
+{
+ "id": "E33",
+ "num": 33,
+ "status": "scheduled",
+ "pillar": "B",
+ "title": "How Credit Scores Actually Work (and What Moves Them)",
+ "music": "music_744.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "Your number",
+   "chapterTitle": "Intro: the average score is 714",
+   "broll": [
+    "18296",
+    "4915"
+   ],
+   "badge": "FICO, August 2026",
+   "numberValue": 714,
+   "sub": "average FICO Score in the US",
+   "big": {
+    "at": "seven"
+   },
+   "chips": [
+    {
+     "text": "27% think checking your score lowers it",
+     "at": "twenty",
+     "nth": 2
+    },
+    {
+     "text": "65% wrong or unsure about income",
+     "at": "sixty"
+    }
+   ],
+   "text": "The average FICO score in America is seven hundred fourteen, according to FICO's latest report from August twenty twenty six. That number moves for one reason: what's in your credit report. Yet in FICO's own survey, twenty seven percent of adults believed that checking your score lowers it, and sixty five percent either thought income counts or weren't sure. Both ideas are wrong. In this video, I'll show you what a credit score actually measures, the five factors and their weights, what really moves your score, how long mistakes last, and a simple five step plan."
+  },
+  {
+   "id": "s02",
+   "kind": "hero",
+   "chapter": "Ground rules",
+   "chapterTitle": "Ground rules and sources",
+   "broll": [
+    "45923",
+    "221"
+   ],
+   "badge": "Checked December 2026",
+   "title": "Your score, decoded",
+   "sub": "FICO, Experian and CFPB data, plain English",
+   "accent": [
+    1
+   ],
+   "text": "Quick ground rules before we start. The numbers in this video come from FICO's credit insights reports, Experian's research, and the Consumer Financial Protection Bureau, all checked in December twenty twenty six. I'll focus on the FICO score, the one these reports track. Other scoring models exist too, so treat the weights as a guide, not an exact formula. The dollar examples are my own simple math. And this is education, not financial advice."
+  },
+  {
+   "id": "s03",
+   "kind": "cards",
+   "chapter": "Report vs score",
+   "chapterTitle": "Credit report vs credit score",
+   "broll": [
+    "4907",
+    "42664"
+   ],
+   "items": [
+    {
+     "title": "Credit report",
+     "value": "The record",
+     "sub": "kept by Equifax, Experian, TransUnion",
+     "at": "report"
+    },
+    {
+     "title": "FICO score",
+     "value": "300 to 850",
+     "sub": "a number calculated from the report",
+     "at": "score"
+    },
+    {
+     "title": "Good or better",
+     "value": "70%",
+     "sub": "of consumers scored 670+ (Experian, 2025)",
+     "at": "seventy",
+     "nth": 1
+    }
+   ],
+   "chips": [
+    {
+     "text": "Poor: under 580",
+     "at": "poor"
+    },
+    {
+     "text": "Exceptional: 800+",
+     "at": "exceptional"
+    }
+   ],
+   "text": "First, two things people mix up. Your credit report is the record: your accounts, balances, and payment history, kept by three nationwide companies, Equifax, Experian, and TransUnion. Your credit score is a number calculated from that report. FICO scores run from three hundred to eight hundred fifty. Experian groups them like this: below five eighty is poor, five eighty to six sixty nine is fair, six seventy to seven thirty nine is good, seven forty to seven ninety nine is very good, and eight hundred or more is exceptional. Seventy percent of consumers are good or better."
+  },
+  {
+   "id": "s04",
+   "kind": "rows",
+   "chapter": "The 5 factors",
+   "chapterTitle": "The 5 factors and their weights",
+   "broll": [
+    "46990",
+    "42648"
+   ],
+   "items": [
+    {
+     "name": "35%",
+     "desc": "Payment history: do you pay on time?",
+     "at": "payment"
+    },
+    {
+     "name": "30%",
+     "desc": "Amounts owed: how much credit you use",
+     "at": "amounts"
+    },
+    {
+     "name": "15%",
+     "desc": "Length of credit history",
+     "at": "length"
+    },
+    {
+     "name": "10%",
+     "desc": "Credit mix: cards versus loans",
+     "at": "mix"
+    },
+    {
+     "name": "10%",
+     "desc": "New credit: recent applications",
+     "at": "new"
+    }
+   ],
+   "text": "So what goes into the score? FICO uses five categories, and the weights are public. Payment history is the biggest, at thirty five percent: do you pay on time? Amounts owed is thirty percent, mostly how much of your available credit you're using. Length of credit history is fifteen percent. Credit mix, meaning cards versus loans, is ten percent. And new credit, like recent applications, is the last ten percent. Notice what's missing: your income isn't one of the five. Together, paying on time and keeping balances low make up almost two thirds of the score."
+  },
+  {
+   "id": "s05",
+   "kind": "stat",
+   "chapter": "Late payments",
+   "chapterTitle": "How long a late payment lasts",
+   "broll": [
+    "45923",
+    "4806"
+   ],
+   "badge": "CFPB, checked Dec 2026",
+   "numberValue": 7,
+   "unit": " yrs",
+   "sub": "how long most negative information can stay on your report",
+   "big": {
+    "at": "seven"
+   },
+   "chips": [
+    {
+     "text": "Bankruptcy: up to 10 years",
+     "at": "bankruptcies"
+    },
+    {
+     "text": "Good closed accounts: up to 10 years",
+     "at": "closed",
+     "nth": 1
+    }
+   ],
+   "text": "Payment history matters most because a late payment sticks. According to the CFPB, credit reporting companies can generally report negative information for up to seven years. Bankruptcies can stay for up to ten. And paying the bill later doesn't erase it: the CFPB says you generally can't remove accurate negative information. The good news runs the other way too. On time payment history can be reported even after an account is closed, and Experian says closed accounts in good standing can stay for up to ten years. So every on time payment keeps working for you."
+  },
+  {
+   "id": "s06",
+   "kind": "compare",
+   "chapter": "Utilization",
+   "chapterTitle": "Utilization: the factor you can change fastest",
+   "broll": [
+    "18302",
+    "9607"
+   ],
+   "cards": [
+    {
+     "title": "$3,000 balance",
+     "sub": "on $10,000 of card limits",
+     "at": "three"
+    },
+    {
+     "title": "$900 balance",
+     "sub": "same $10,000 of limits",
+     "at": "nine"
+    }
+   ],
+   "big": {
+    "value": "9%",
+    "sub": "utilization after paying down",
+    "at": "nine",
+    "nth": 1
+   },
+   "bars": [
+    {
+     "label": "At $3,000",
+     "value": "30%",
+     "fill": 0.3,
+     "tone": "bad",
+     "at": "thirty",
+     "nth": 1
+    },
+    {
+     "label": "At $900",
+     "value": "9%",
+     "fill": 0.09,
+     "tone": "good",
+     "at": "pay"
+    }
+   ],
+   "footer": {
+    "text": "Experian: under 30% helps, top scorers under 10%",
+    "at": "experian"
+   },
+   "text": "Now the thirty percent factor, and the one you can change fastest: utilization. That's your card balances divided by your credit limits. Say your limits add up to ten thousand dollars. A three thousand dollar balance means thirty percent utilization. Pay it down to nine hundred, and you're at nine percent. Experian says keeping utilization below thirty percent avoids a bigger hit, and people with the highest scores tend to be below ten percent. For reference, the average American was at twenty nine percent in twenty twenty five."
+  },
+  {
+   "id": "s07",
+   "kind": "cards",
+   "chapter": "The smaller factors",
+   "chapterTitle": "Inquiries, history length and credit mix",
+   "broll": [
+    "4907",
+    "1730"
+   ],
+   "items": [
+    {
+     "title": "Hard inquiry",
+     "value": "< 5 points",
+     "sub": "usually; rebounds within months",
+     "at": "inquiry"
+    },
+    {
+     "title": "Rate shopping",
+     "value": "~2 weeks",
+     "sub": "several checks count as one",
+     "at": "shopping"
+    },
+    {
+     "title": "Credit mix",
+     "value": "10%",
+     "sub": "never borrow just for this",
+     "at": "mix"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Length of history: 15%",
+     "at": "length"
+    }
+   ],
+   "text": "The last thirty five percent comes from three smaller factors. Length of history rewards older accounts, which is one reason to think twice before closing your oldest card. New credit covers applications. Each hard inquiry usually costs less than five points, according to Experian, and scores typically rebound within a few months. If you're shopping for a mortgage, car, or student loan, several checks in a short window, about two weeks to be safe, are treated as one. And credit mix just means having different types of credit, but it's only ten percent, so never borrow just to improve it."
+  },
+  {
+   "id": "s08",
+   "kind": "questions",
+   "chapter": "3 myths",
+   "chapterTitle": "3 credit score myths",
+   "broll": [
+    "4908",
+    "46768"
+   ],
+   "items": [
+    {
+     "text": "Checking your own credit hurts it",
+     "at": "checking"
+    },
+    {
+     "text": "A bigger salary means a higher score",
+     "at": "salary"
+    },
+    {
+     "text": "Paying off a late account erases it",
+     "at": "paying"
+    }
+   ],
+   "footer": {
+    "text": "All three are false",
+    "at": "accurate",
+    "tone": "good"
+   },
+   "text": "Let's clear up three myths. Myth one: checking your own credit hurts it. The CFPB is direct: checking your own report is not an inquiry about new credit, so it has no effect on your score. Myth two: a bigger salary means a higher score. Income isn't one of the five factors, yet in FICO's survey, sixty five percent got this wrong or weren't sure. Myth three: paying off a late account wipes it clean. Paying helps going forward, but accurate negative information generally stays for up to seven years."
+  },
+  {
+   "id": "s09",
+   "kind": "stat",
+   "chapter": "Real example",
+   "chapterTitle": "Student loans: 38 points in a year",
+   "broll": [
+    "47214",
+    "26758"
+   ],
+   "badge": "FICO, August 2026",
+   "numberValue": 38,
+   "prefix": "-",
+   "unit": " pts",
+   "sub": "average score change after a recent student loan delinquency",
+   "big": {
+    "at": "thirty"
+   },
+   "chips": [
+    {
+     "text": "Kept paying on time: +6",
+     "at": "six",
+     "nth": 1
+    },
+    {
+     "text": "No recent delinquency: +16",
+     "at": "sixteen"
+    }
+   ],
+   "text": "Here's a real world example of payment history at work. When student loan delinquencies started being reported again, the national average dipped. FICO's August twenty twenty six report found about three point two million consumers with a payment due had a recent student loan delinquency, and their average score fell thirty eight points in a year. But borrowers who kept paying on time gained six points, and those without a recent delinquency gained sixteen. Same type of loan, opposite results. The difference was simply paying on time."
+  },
+  {
+   "id": "s10",
+   "kind": "rows",
+   "chapter": "By age",
+   "chapterTitle": "Average scores by generation",
+   "broll": [
+    "13218",
+    "41541"
+   ],
+   "items": [
+    {
+     "name": "Gen Z",
+     "desc": "Ages 18-28: average FICO 678",
+     "at": "gen"
+    },
+    {
+     "name": "Millennials",
+     "desc": "Average FICO 689",
+     "at": "millennials"
+    },
+    {
+     "name": "Gen X",
+     "desc": "Average FICO 709",
+     "at": "gen",
+     "nth": 1
+    },
+    {
+     "name": "Boomers",
+     "desc": "Average FICO 747",
+     "at": "baby"
+    },
+    {
+     "name": "Silent Gen",
+     "desc": "Average FICO 760",
+     "at": "silent"
+    }
+   ],
+   "footer": {
+    "text": "48.1% scored 750+ (FICO, Mar 2026)",
+    "at": "forty",
+    "tone": "accent",
+    "nth": 1
+   },
+   "text": "Where do you stand? Experian's twenty twenty five data shows averages rising with age, which fits with length of history being one of the factors. Gen Z, ages eighteen to twenty eight, averaged six seventy eight. Millennials averaged six eighty nine. Gen X, seven oh nine. Baby boomers, seven forty seven. And the Silent Generation, seven sixty. And in FICO's March twenty twenty six report, forty eight point one percent of consumers had scores of seven fifty or higher, a record."
+  },
+  {
+   "id": "s11",
+   "kind": "steps",
+   "chapter": "Your plan",
+   "chapterTitle": "A 5-step credit score plan",
+   "broll": [
+    "4806",
+    "42653"
+   ],
+   "items": [
+    {
+     "text": "Get your free reports every week",
+     "at": "free"
+    },
+    {
+     "text": "Dispute errors with the bureau and the lender",
+     "at": "dispute"
+    },
+    {
+     "text": "Set up autopay for at least the minimum",
+     "at": "autopay"
+    },
+    {
+     "text": "Pay balances below 30%, ideally under 10%",
+     "at": "pay"
+    },
+    {
+     "text": "Apply only when needed; rate shop fast",
+     "at": "apply"
+    }
+   ],
+   "footer": {
+    "text": "Free reports: annualcreditreport.com",
+    "at": "annual",
+    "tone": "accent"
+   },
+   "text": "Here's a five step plan. One: get your free reports. You can check all three bureaus once a week at annual credit report dot com, and it doesn't hurt your score. Two: dispute errors with both the credit reporting company and the company that supplied the information. Three: set up autopay for at least the minimum, so you never miss a due date. Four: pay balances down below thirty percent, and ideally under ten. Five: apply for new credit only when you need it, and do your rate shopping within about two weeks."
+  },
+  {
+   "id": "s12",
+   "kind": "verdict",
+   "chapterTitle": "The big idea",
+   "broll": [
+    "26923",
+    "41541"
+   ],
+   "badge": "The big idea",
+   "title": "Habits, not income",
+   "sub": "Pay on time, keep balances low, be patient",
+   "text": "So here's the big idea. Your credit score isn't a measure of how rich you are. It's a record of how reliably you handle borrowed money. Pay on time, use a small share of your limits, and give your accounts time to age. Those habits cover the biggest pieces of the formula, and they cost nothing."
+  },
+  {
+   "id": "s13",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "42653",
+    "13218"
+   ],
+   "title": "What's your credit question?",
+   "accent": [
+    2,
+    3
+   ],
+   "next": "Debt Avalanche vs Snowball: Which Pays Off Faster?",
+   "text": "What's your biggest question about credit scores? Tell me in the comments. Remember, this is education, not financial advice. If you want clear, data backed explainers on money and AI, subscribe to Future Money Lab. Next up: debt avalanche versus snowball, and which one pays off faster."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "714?",
+   "line2": "YOUR CREDIT SCORE",
+   "tag": "The 5 factors, explained"
+  },
+  "b": {
+   "big": "35% + 30%",
+   "line2": "WHAT MOVES YOUR SCORE",
+   "tag": "FICO, Experian, CFPB data"
+  }
+ },
+ "youtube": {
+  "title": "How Credit Scores Actually Work (and What Moves Them)",
+  "summary": "How is your credit score calculated, and what actually moves it? A plain-English beginner guide (checked December 2026): credit report vs credit score, the 300-850 FICO range and score bands, the five FICO factors and their weights, how long late payments stay on your report, a credit utilization example, hard inquiries and rate shopping, three common myths, a real student-loan example, average scores by generation and a 5-step plan. Education, not financial advice.",
+  "details": "Facts mentioned (checked December 2026):\n- Average FICO Score 714, flat from October 2025 to April 2026; about 3.2 million consumers with a student loan payment due had a recent delinquency and their average score fell 38 points year over year; consistent payers gained 6 points, those without recent delinquency gained 16. Survey (July 20-22, 2026, 2,078 US adults): 27% believe checking your score lowers it; 65% incorrectly believe income factors into a credit score or are unsure (FICO Score Credit Insights report, Aug 25, 2026).\n- 48.1% of consumers had FICO Scores of 750 or higher, a record (FICO, Mar 24, 2026).\n- FICO ranges: Poor 300-579, Fair 580-669, Good 670-739, Very good 740-799, Exceptional 800-850; 70% of consumers 670+; average credit card utilization 29% in 2025; averages by generation in 2025: Gen Z 678, Millennials 689, Gen X 709, Baby boomers 747, Silent Generation 760 (Experian, Mar 30, 2026).\n- FICO factor weights: payment history 35%, amounts owed 30%, length of credit history 15%, credit mix 10%, new credit 10%; keep utilization below 30%, highest scorers tend to be below 10%; a hard inquiry usually lowers a score by less than five points and it typically rebounds within a few months; rate shopping within a short window (two weeks to be safe) counts as one inquiry; closed accounts in good standing can remain up to 10 years (Experian, updated Sep 22, 2026).\n- Most negative information can be reported for up to seven years, bankruptcies up to ten; accurate negative information generally cannot be removed; disputes go to both the credit reporting company and the furnisher (CFPB, reviewed Sep 2, 2026).\n- Checking your own credit report does not affect your score; free reports from all three nationwide companies once a week at annualcreditreport.com (CFPB).\n- Our own example: $3,000 of balances on $10,000 of limits = 30% utilization; $900 = 9%.\n- Scoring models differ; weights are a general guide. This video is general education, not financial or legal advice.",
+  "sources": [
+   {
+    "name": "FICO Score Credit Insights: average FICO Score holds steady at 714 (Aug 2026, Business Wire via Finviz)",
+    "url": "https://finviz.com/news/385222/fico-score-credit-insights-report-average-fico-score-holds-steady-at-714-as-consumers-show-resilience"
+   },
+   {
+    "name": "FICO: average FICO Score dips to 714 (Mar 2026)",
+    "url": "https://investors.fico.com/news-releases/news-release-details/ficor-score-credit-insights-report-average-fico-score-dips-714"
+   },
+   {
+    "name": "Experian: What Affects Your Credit Scores? (Sep 2026)",
+    "url": "https://www.experian.com/blogs/ask-experian/credit-education/score-basics/what-affects-your-credit-scores/"
+   },
+   {
+    "name": "Experian: What Is the Average Credit Score in the US? (Mar 2026)",
+    "url": "https://www.experian.com/blogs/ask-experian/what-is-the-average-credit-score-in-the-u-s/"
+   },
+   {
+    "name": "CFPB: How long does information stay on my credit report?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/how-long-do-negative-information-remain-on-my-credit-report-en-323/"
+   },
+   {
+    "name": "CFPB: Does requesting my credit report hurt my credit score?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/does-checking-my-credit-report-hurt-my-credit-en-1229/"
+   }
+  ],
+  "tags": [
+   "how credit scores work",
+   "credit score explained",
+   "fico score",
+   "credit score factors",
+   "how to improve credit score",
+   "credit utilization",
+   "credit report",
+   "credit score myths",
+   "personal finance",
+   "credit score for beginners",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#CreditScore",
+   "#PersonalFinance",
+   "#Money"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s04"
+   ],
+   "headline": "The 5 things that make your credit score",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s06"
+   ],
+   "headline": "The fastest way to move your credit score",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s08"
+   ],
+   "headline": "3 credit score myths most people believe",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 450540965,
+  "publishAt": "2026-12-11T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 450541090,
+   "publishAt": "2026-12-11T02:45:00+05:00",
+   "title": "The 5 things that make your credit score #Shorts"
+  },
+  {
+   "postId": 450541102,
+   "publishAt": "2026-12-11T06:45:00+05:00",
+   "title": "The fastest way to move your credit score #Shorts"
+  },
+  {
+   "postId": 450541117,
+   "publishAt": "2026-12-11T21:15:00+05:00",
+   "title": "3 credit score myths most people believe #Shorts"
+  }
+ ]
+}
