@@ -1,0 +1,490 @@
+{
+ "id": "E34",
+ "num": 42,
+ "status": "draft",
+ "pillar": "A",
+ "title": "How to Use AI on Your Resume Without Getting Rejected (2026)",
+ "music": "music_744.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "The red flag",
+   "chapterTitle": "Intro: the #2 red flag in hiring",
+   "broll": [
+    "4907",
+    "42664"
+   ],
+   "badge": "Resume Genius, Aug 2026",
+   "numberValue": 49,
+   "unit": "%",
+   "sub": "of hiring managers call heavily AI-written applications a red flag",
+   "big": {
+    "at": "forty"
+   },
+   "chips": [
+    {
+     "text": "#1 red flag: job-hopping (65%)",
+     "at": "job"
+    },
+    {
+     "text": "1,500 US hiring managers",
+     "at": "fifteen"
+    }
+   ],
+   "text": "Forty nine percent of hiring managers now call heavily AI written applications a red flag. That's from Resume Genius's twenty twenty six survey of fifteen hundred US hiring managers, and it ranked second, behind only job hopping. But here's the twist: the same companies are using AI to read your resume. So should you use AI on your resume or not? In this video, I'll show you what the data says employers want, the formatting that applicant tracking systems can actually read, a five step workflow that uses free AI tools the right way, three prompts you can copy, and the mistakes that get people rejected."
+  },
+  {
+   "id": "s02",
+   "kind": "hero",
+   "chapter": "Ground rules",
+   "chapterTitle": "Ground rules and sources",
+   "broll": [
+    "45923",
+    "221"
+   ],
+   "badge": "Checked December 2026",
+   "title": "AI resume, the honest way",
+   "sub": "Hiring surveys and resume guides, plain English",
+   "accent": [
+    3
+   ],
+   "text": "Quick ground rules. I didn't apply to any jobs for this video. Instead, I researched recent hiring surveys from Resume Genius, Robert Half and Greenhouse, plus resume guides from Robert Half, Goodwill and the University at Buffalo, all checked in December twenty twenty six. Surveys are opinions from hiring managers, not hard rules, and every employer is different. The workflow and prompts later are my own suggestions built from that research, not a tested result. Any free AI assistant works here, whether that's ChatGPT, Claude, Gemini or Copilot."
+  },
+  {
+   "id": "s03",
+   "kind": "cards",
+   "chapter": "The other side",
+   "chapterTitle": "Employers use AI too",
+   "broll": [
+    "1730",
+    "42648"
+   ],
+   "items": [
+    {
+     "title": "Use AI in hiring",
+     "value": "87%",
+     "sub": "of hiring managers (Resume Genius)",
+     "at": "eighty"
+    },
+    {
+     "title": "Screen resumes with AI",
+     "value": "58%",
+     "sub": "most common use",
+     "at": "fifty"
+    },
+    {
+     "title": "Use AI interviews",
+     "value": "52%",
+     "sub": "of employers (Greenhouse)",
+     "at": "fifty",
+     "nth": 1
+    }
+   ],
+   "chips": [
+    {
+     "text": "Software reads it first",
+     "at": "software"
+    }
+   ],
+   "text": "First, the other side of the desk. In Resume Genius's twenty twenty six report, eighty seven percent of hiring managers said they use AI in at least one part of hiring. The most common use is screening resumes and applications, at fifty eight percent. And Greenhouse's twenty twenty six report, a survey of about thirteen hundred fifty recruiters and hiring managers in five countries, found fifty two percent already use AI interviews. So your resume will often be read by software before a person sees it. That changes how you should write it."
+  },
+  {
+   "id": "s04",
+   "kind": "stat",
+   "chapter": "Looking fake",
+   "chapterTitle": "Why real candidates get rejected",
+   "broll": [
+    "4908",
+    "13218"
+   ],
+   "badge": "Greenhouse, Nov 2026",
+   "numberValue": 90,
+   "unit": "%",
+   "sub": "of US employers may have rejected real candidates who looked AI-generated",
+   "big": {
+    "at": "ninety"
+   },
+   "chips": [
+    {
+     "text": "81% caught tricks",
+     "at": "eighty"
+    },
+    {
+     "text": "49% fake skills",
+     "at": "claiming"
+    },
+    {
+     "text": "28% hidden text",
+     "at": "hidden"
+    }
+   ],
+   "text": "Here's the part most people miss. In the Greenhouse report, ninety percent of US employers said they may have rejected real candidates because their applications looked fake or AI generated. Eighty one percent said they had caught applicants trying to trick their AI screeners. The two most common tricks: claiming skills the person didn't have, cited by forty nine percent of those employers, and hidden text in the resume, at twenty eight percent. So the goal isn't to beat the software. It's to look real, specific and easy to verify, to the software and to the human after it."
+  },
+  {
+   "id": "s05",
+   "kind": "rows",
+   "chapter": "Format",
+   "chapterTitle": "A format the software can read",
+   "broll": [
+    "4907",
+    "45923"
+   ],
+   "items": [
+    {
+     "name": "One column",
+     "desc": "No tables, columns, headers or footers",
+     "at": "tables"
+    },
+    {
+     "name": "Plain font",
+     "desc": "Calibri, Arial, Garamond and similar",
+     "at": "font"
+    },
+    {
+     "name": "Plain headings",
+     "desc": "Work experience, Education",
+     "at": "section"
+    },
+    {
+     "name": "Right file",
+     "desc": ".docx, or PDF if the posting allows it",
+     "at": "save"
+    },
+    {
+     "name": "Contact info",
+     "desc": "In the body, not the page header",
+     "at": "contact"
+    }
+   ],
+   "footer": {
+    "text": "Robert Half, University at Buffalo",
+    "at": "buffalo",
+    "tone": "accent"
+   },
+   "text": "Step zero is a format the software can read. Robert Half's resume guide says to avoid tables, columns, headers and footers, which can cause parsing errors, and to skip charts and logos. Use a common font like Calibri or Arial. Use plain section names like work experience and education, not something creative. Save it as a Word file, which most systems accept, or a PDF if the posting allows it. And the career team at the University at Buffalo adds one more rule: don't put your contact details in the page header."
+  },
+  {
+   "id": "s06",
+   "kind": "steps",
+   "chapter": "5-step workflow",
+   "chapterTitle": "A 5-step AI resume workflow",
+   "broll": [
+    "4915",
+    "46768"
+   ],
+   "items": [
+    {
+     "text": "Paste the job post, list keywords",
+     "at": "paste"
+    },
+    {
+     "text": "Write your own notes, real numbers",
+     "at": "write"
+    },
+    {
+     "text": "AI turns notes into result bullets",
+     "at": "turn"
+    },
+    {
+     "text": "AI compares draft vs posting",
+     "at": "compare"
+    },
+    {
+     "text": "Edit in your words, read aloud",
+     "at": "edit"
+    }
+   ],
+   "footer": {
+    "text": "Our suggested workflow, not a tested result",
+    "at": "workflow",
+    "tone": "accent"
+   },
+   "text": "Here's a five step workflow I built from these guides. Step one: paste the job posting into a free AI assistant and ask it to list the skills, tools and exact phrases it asks for. Step two: write your own rough notes for each job, including real numbers you can prove. Step three: ask the AI to turn your notes into short, results first bullets, using only your facts. Step four: ask it to compare your draft with the posting and list the gaps. Step five: edit everything in your own words and read it out loud."
+  },
+  {
+   "id": "s07",
+   "kind": "compare",
+   "chapter": "Be specific",
+   "chapterTitle": "Generic vs specific bullets",
+   "broll": [
+    "4806",
+    "42653"
+   ],
+   "cards": [
+    {
+     "title": "Generic",
+     "sub": "Responsible for training new staff",
+     "at": "generic",
+     "nth": 1
+    },
+    {
+     "title": "Specific",
+     "sub": "Trained 12 new hires on the POS system",
+     "at": "specific"
+    }
+   ],
+   "big": {
+    "value": "Specific wins",
+    "sub": "checkable beats polished",
+    "at": "checkable"
+   },
+   "bars": [
+    {
+     "label": "Vague descriptions",
+     "value": "42%",
+     "fill": 0.42,
+     "tone": "bad",
+     "at": "forty"
+    },
+    {
+     "label": "Heavily AI-written",
+     "value": "49%",
+     "fill": 0.49,
+     "tone": "bad",
+     "at": "forty",
+     "nth": 1
+    }
+   ],
+   "footer": {
+    "text": "Red flags, Resume Genius 2026 hiring survey",
+    "at": "polish"
+   },
+   "text": "Why does that matter? In the Resume Genius hiring survey, vague or generic descriptions of past work were a red flag for forty two percent of hiring managers, close to heavily AI written materials at forty nine. Here's a simple example of my own. Generic: responsible for training new staff. Specific: trained twelve new hires on the point of sale system. The second one is checkable, and AI can't invent it for you. It can only polish what you give it. The career team at Buffalo puts it well: you don't need big numbers, you need specificity."
+  },
+  {
+   "id": "s08",
+   "kind": "questions",
+   "chapter": "3 prompts",
+   "chapterTitle": "3 prompts you can copy",
+   "broll": [
+    "221",
+    "4907"
+   ],
+   "items": [
+    {
+     "text": "List the 10-20 most important keywords, exact wording",
+     "at": "list"
+    },
+    {
+     "text": "Rewrite my notes as result bullets. Add nothing I didn't give you",
+     "at": "rewrite"
+    },
+    {
+     "text": "Compare my resume with the posting. List the gaps",
+     "at": "compare"
+    }
+   ],
+   "footer": {
+    "text": "The key line:",
+    "highlight": "add nothing I didn't give you",
+    "tone": "good",
+    "at": "important",
+    "nth": 1
+   },
+   "text": "Here are three prompts you can copy. One: list the ten to twenty most important keywords in this job posting, using its exact wording. Two: rewrite these notes as resume bullets that start with an action verb and show the result, and don't add any skill, number or tool I didn't give you. Three: compare my resume with this posting, and tell me which requirements are missing or unclear, without rewriting it. That last instruction in prompt two is the important one, because it stops the AI from making things up."
+  },
+  {
+   "id": "s09",
+   "kind": "cards",
+   "chapter": "Keywords",
+   "chapterTitle": "Keywords: how many and where",
+   "broll": [
+    "42664",
+    "1730"
+   ],
+   "items": [
+    {
+     "title": "Keywords",
+     "value": "10-20",
+     "sub": "per tailored resume (Goodwill)",
+     "at": "ten"
+    },
+    {
+     "title": "Skills section",
+     "value": "8-12",
+     "sub": "matching the posting",
+     "at": "eight"
+    },
+    {
+     "title": "Acronyms",
+     "value": "Both forms",
+     "sub": "enterprise resource planning (ERP)",
+     "at": "acronyms"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Mirror exact wording",
+     "at": "phrasing"
+    },
+    {
+     "text": "Only skills you can prove",
+     "at": "only",
+     "nth": 1
+    }
+   ],
+   "text": "Now keywords, because that's where the software looks. Goodwill's career guide says most resumes include ten to twenty targeted keywords for a specific job, and suggests a skills section of eight to twelve skills that match the posting. Use the employer's exact phrasing: if the posting says customer support, don't write customer assistance. Robert Half adds a smart detail: spell out acronyms once, like enterprise resource planning, then E R P, because some systems only look for one form. And only list skills you can actually talk about in an interview."
+  },
+  {
+   "id": "s10",
+   "kind": "rows",
+   "chapter": "5 mistakes",
+   "chapterTitle": "5 AI resume mistakes to avoid",
+   "broll": [
+    "4908",
+    "45923"
+   ],
+   "items": [
+    {
+     "name": "Hidden text",
+     "desc": "Employers watch for it (Greenhouse)",
+     "at": "hidden"
+    },
+    {
+     "name": "Fake skills",
+     "desc": "The most common trick employers caught",
+     "at": "letting"
+    },
+    {
+     "name": "Raw draft",
+     "desc": "Generic text reads as a red flag",
+     "at": "sending"
+    },
+    {
+     "name": "Stuffing",
+     "desc": "Fine for software, bad for people",
+     "at": "stuffing"
+    },
+    {
+     "name": "Fancy layout",
+     "desc": "Columns and graphics break parsing",
+     "at": "fancy"
+    }
+   ],
+   "footer": {
+    "text": "Fail the scan or fail the human",
+    "tone": "bad",
+    "at": "every"
+   },
+   "text": "Five mistakes to avoid. One: hidden white text packed with keywords. Greenhouse found employers specifically catch it. Two: letting AI add skills you don't have, the most common trick employers caught. Three: sending the first draft unedited, which is how resumes end up sounding generic. Four: keyword stuffing. Goodwill warns against it, and a human reads your resume next. Five: fancy templates with columns and graphics that the software can't parse. Every one of these either fails the scan or fails the human who reads it after."
+  },
+  {
+   "id": "s11",
+   "kind": "verdict",
+   "chapterTitle": "The verdict",
+   "broll": [
+    "26923",
+    "13218"
+   ],
+   "badge": "The verdict",
+   "title": "AI as editor, not author",
+   "sub": "Your facts + AI structure + your voice",
+   "text": "So, should you use AI on your resume? Based on the data, yes, as an editor, not as an author. Employers use AI to screen, so a clear, keyword matched, single column resume helps. But nearly half of hiring managers see heavily AI written applications as a red flag, and most employers worry about fakes. The winning mix is your real facts and numbers, AI for structure and keywords, and your own voice in the final pass."
+  },
+  {
+   "id": "s12",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "42653",
+    "41541"
+   ],
+   "title": "Your facts, AI's polish",
+   "accent": [
+    2,
+    3
+   ],
+   "next": "ChatGPT for Complete Beginners: The 2026 Guide",
+   "text": "To recap. Keep the format simple, match the posting's exact words, give the AI only real facts, and edit the result in your own voice. Which part of your resume is hardest to write: the summary, the bullets, or the skills? Tell me in the comments. I read them. If you want more honest guides to AI tools and money, subscribe to Future Money Lab. Next up: ChatGPT for complete beginners, the twenty twenty six guide."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "AI RESUME = RED FLAG?",
+   "line2": "WHAT EMPLOYERS SAY",
+   "tag": "2026 hiring surveys"
+  },
+  "b": {
+   "big": "49% SAY RED FLAG",
+   "line2": "USE AI THE RIGHT WAY",
+   "tag": "Free tools + 3 prompts"
+  }
+ },
+ "youtube": {
+  "title": "How to Use AI on Your Resume Without Getting Rejected (2026)",
+  "summary": "Should you use AI to write your resume? I researched 2026 hiring surveys from Resume Genius, Robert Half and Greenhouse, plus resume guides from Robert Half, Goodwill and the University at Buffalo (checked December 2026): why 49% of hiring managers call heavily AI-written applications a red flag, how employers use AI to screen, the resume format applicant tracking systems can read, a 5-step workflow with free AI tools, 3 prompts you can copy, how many keywords to use, and 5 mistakes that get real candidates rejected.",
+  "details": "Facts mentioned (checked December 2026; surveys reflect hiring managers' opinions, every employer is different):\n- Resume Genius 2026 Hiring Trends Report (1,500 U.S. hiring managers): red flags: job-hopping 65%, heavily AI-generated application materials 49%, long or unexplained employment gap 43%, vague or generic descriptions of previous responsibilities 42% (via CPA Practice Advisor, Aug 13, 2026).\n- Resume Genius 2026 AI Impact on Hiring Report: 87% of hiring managers use AI in at least one part of recruitment; screening resumes and applications 58% (via CPA Practice Advisor, Jul 31, 2026).\n- Greenhouse 2026 Future of Hiring Employer Report (nearly 1,350 recruiters and hiring managers in the U.S., U.K., Ireland, Germany and Australia): 52% use AI interviews; 90% of U.S. employers said they may have rejected real candidates because applications looked fake or AI-generated; 81% identified applicants who tried to evade their AI systems, of whom 49% cited claimed skills the candidate did not have and 28% hidden text in resumes (via HR Dive, Nov 19, 2026).\n- Robert Half survey (2,000 hiring managers, Nov 2025): 67% of U.S. HR leaders say reviewing AI-generated applications slowed hiring (Staffing Industry Analysts, Mar 2026). Background only.\n- Formatting: avoid tables, columns, headers and footers; professional fonts such as Calibri or Arial; conventional headings; .docx, or PDF if the posting allows; spell out acronyms in both forms (Robert Half). Single column, contact information not in the header (University at Buffalo Career Design Studio).\n- Keywords: most resumes include 10-20 targeted keywords; skills section of 8-12 skills matching the posting; mirror the employer's wording; avoid keyword stuffing (Goodwill).\n- The 5-step workflow, the 3 prompts and the bullet example are our own suggestions built from these sources, not a tested result. No job applications were made for this video.\n- Free versions of AI assistants (for example ChatGPT, Claude, Gemini, Copilot) can all do these steps; compare features yourself.",
+  "sources": [
+   {
+    "name": "Greenhouse report via HR Dive: Job candidates' AI usage is obscuring their viability (Nov 2026)",
+    "url": "https://www.hrdive.com/news/job-candidates-ai-usage-is-obscuring-their-viability-report-finds/875232/"
+   },
+   {
+    "name": "CPA Practice Advisor: 87% of employers use AI to hire (Resume Genius, Jul 2026)",
+    "url": "https://www.cpapracticeadvisor.com/2026/07/31/87-of-employers-use-ai-to-hire-but-82-are-wary-of-candidates-doing-the-same/187806"
+   },
+   {
+    "name": "CPA Practice Advisor: AI-written applications are now the #2 red flag (Resume Genius, Aug 2026)",
+    "url": "https://www.cpapracticeadvisor.com/2026/08/13/ai-written-applications-are-now-the-2-red-flag-in-hiring/188492/"
+   },
+   {
+    "name": "Staffing Industry Analysts: 67% of HR leaders say AI-generated applications slow hiring (Robert Half, Mar 2026)",
+    "url": "https://www.staffingindustry.com/news/global-daily-news/67-of-hr-leaders-say-ai-generated-applications-slow-hiring"
+   },
+   {
+    "name": "Robert Half: 5 ATS-friendly resume tips",
+    "url": "https://www.roberthalf.com/us/en/insights/landing-job/get-your-resume-past-the-robots-5-tips-to-conquer-applicant-screening-systems"
+   },
+   {
+    "name": "University at Buffalo Career Design Studio: 18 resume changes to get past ATS filters (Apr 2026)",
+    "url": "https://careerdesignstudio.buffalo.edu/blog/2026/04/06/18-resume-changes-you-should-make-to-get-past-the-ats-filtersand-why/"
+   },
+   {
+    "name": "Goodwill: How to use keywords on your resume (2026)",
+    "url": "https://www.goodwill.org/blog/career-and-financial-advice/how-to-use-keywords-on-your-resume-and-why-it-matters-in-2026/"
+   }
+  ],
+  "tags": [
+   "ai resume",
+   "how to use ai for resume",
+   "chatgpt resume",
+   "ai resume builder free",
+   "ats resume",
+   "resume tips 2026",
+   "resume keywords",
+   "ai job search",
+   "applicant tracking system",
+   "ai tools 2026",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#AItools",
+   "#Resume",
+   "#JobSearch"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s04"
+   ],
+   "headline": "90% may have rejected real candidates",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s06"
+   ],
+   "headline": "A 5-step AI resume workflow",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s08"
+   ],
+   "headline": "3 AI resume prompts to copy",
+   "cta": "Full video on our channel"
+  }
+ ]
+}
