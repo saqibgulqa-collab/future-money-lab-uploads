@@ -1,7 +1,7 @@
 {
  "id": "E34",
  "num": 42,
- "status": "draft",
+ "status": "scheduled",
  "pillar": "A",
  "title": "How to Use AI on Your Resume Without Getting Rejected (2026)",
  "music": "music_744.mp3",
@@ -485,6 +485,27 @@
    ],
    "headline": "3 AI resume prompts to copy",
    "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 452085081,
+  "publishAt": "2026-12-12T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 452085283,
+   "publishAt": "2026-12-12T02:45:00+05:00",
+   "title": "90% may have rejected real candidates #Shorts"
+  },
+  {
+   "postId": 452085301,
+   "publishAt": "2026-12-12T06:45:00+05:00",
+   "title": "A 5-step AI resume workflow #Shorts"
+  },
+  {
+   "postId": 452085328,
+   "publishAt": "2026-12-12T21:15:00+05:00",
+   "title": "3 AI resume prompts to copy #Shorts"
   }
  ]
 }
