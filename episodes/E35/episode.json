@@ -1,0 +1,551 @@
+{
+ "id": "E35",
+ "num": 35,
+ "status": "scheduled",
+ "pillar": "B",
+ "title": "Debt Avalanche vs Snowball: Which Pays Off Faster?",
+ "music": "music_744.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "Same debts",
+   "chapterTitle": "Intro: one method cost $897 more",
+   "broll": [
+    "18296",
+    "4908"
+   ],
+   "badge": "Same debts, same budget",
+   "numberValue": 897,
+   "prefix": "$",
+   "sub": "extra interest with one payoff method",
+   "big": {
+    "at": "eight"
+   },
+   "chips": [
+    {
+     "text": "First win: month 5 vs month 29",
+     "at": "twenty"
+    },
+    {
+     "text": "Avalanche vs snowball",
+     "at": "avalanche"
+    }
+   ],
+   "text": "Same three debts. Same six hundred dollars a month. One payoff method costs eight hundred ninety seven dollars more in interest. The other makes you wait twenty nine months for your first paid off account. That's the real trade off between the debt avalanche and the debt snowball. In this video, I'll explain both methods, run the numbers on one example, show what research says about which one people actually finish, and give you a simple hybrid, plus a five step plan you can start this week."
+  },
+  {
+   "id": "s02",
+   "kind": "cards",
+   "chapter": "Why it matters",
+   "chapterTitle": "Why the order matters (and ground rules)",
+   "broll": [
+    "41541",
+    "46990"
+   ],
+   "items": [
+    {
+     "title": "US credit card debt",
+     "value": "$1.29T",
+     "sub": "end of Sep 2026 (New York Fed)",
+     "at": "trillion"
+    },
+    {
+     "title": "Card interest rate",
+     "value": "22.36%",
+     "sub": "accounts charged interest, Q3 2026 (Fed)",
+     "at": "twenty",
+     "nth": 2
+    }
+   ],
+   "chips": [
+    {
+     "text": "Checked December 2026",
+     "at": "checked"
+    },
+    {
+     "text": "Education, not advice",
+     "at": "education"
+    }
+   ],
+   "text": "First, why this matters. According to the New York Fed, Americans owed one point two nine trillion dollars on credit cards at the end of September twenty twenty six, a record. And the Federal Reserve reports that accounts charged interest paid an average rate of twenty two point three six percent in the third quarter. At rates like that, the order you pay debts in really matters. Quick ground rules: all figures were checked in December twenty twenty six, the payoff example is my own math with made up debts, and this is education, not financial advice."
+  },
+  {
+   "id": "s03",
+   "kind": "steps",
+   "chapter": "Avalanche",
+   "chapterTitle": "How the debt avalanche works",
+   "broll": [
+    "46768",
+    "4806"
+   ],
+   "items": [
+    {
+     "text": "List debts by interest rate, highest first",
+     "at": "list"
+    },
+    {
+     "text": "Pay the minimum on every debt",
+     "at": "minimum"
+    },
+    {
+     "text": "Put every extra dollar on the top rate",
+     "at": "extra"
+    },
+    {
+     "text": "When it's gone, roll that payment on",
+     "at": "gone"
+    }
+   ],
+   "footer": {
+    "text": "Goal: the least interest",
+    "at": "least",
+    "tone": "good"
+   },
+   "text": "Let's start with the debt avalanche. List your debts by interest rate, highest first. Pay the minimum on every debt, so nothing goes late. Then put every extra dollar you have on the debt with the highest rate. When it's gone, roll that whole payment onto the next highest rate, and keep going. The logic is pure math: the highest rate debt grows the fastest, so killing it first means you pay the least interest overall. The catch is that your highest rate debt might also be your biggest, so the first win can take a long time."
+  },
+  {
+   "id": "s04",
+   "kind": "steps",
+   "chapter": "Snowball",
+   "chapterTitle": "How the debt snowball works",
+   "broll": [
+    "45923",
+    "18263"
+   ],
+   "items": [
+    {
+     "text": "List debts by balance, smallest first",
+     "at": "list"
+    },
+    {
+     "text": "Pay the minimum on every debt",
+     "at": "minimum"
+    },
+    {
+     "text": "Throw every extra dollar at the smallest",
+     "at": "throw"
+    },
+    {
+     "text": "Each payoff rolls into the next",
+     "at": "each"
+    }
+   ],
+   "footer": {
+    "text": "Goal: quick wins",
+    "at": "quick",
+    "tone": "accent"
+   },
+   "text": "Now the debt snowball. List your debts by balance, smallest first, and ignore the interest rates. Again, pay the minimum on everything. Then throw every extra dollar at the smallest balance. Each time one is paid off, its payment rolls into the next one, so the payment grows like a snowball rolling downhill. The Consumer Financial Protection Bureau describes both methods simply: the highest rate method saves money in the long run, while the snowball lets you see progress quickly, but you may pay more. So how big is that trade off? Let's run real numbers."
+  },
+  {
+   "id": "s05",
+   "kind": "pricelist",
+   "chapter": "The example",
+   "chapterTitle": "The example: $14,000 across 3 debts",
+   "broll": [
+    "18302",
+    "4907"
+   ],
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Store card, 18% APR",
+     "value": "$1,000",
+     "num": 1000,
+     "at": "store"
+    },
+    {
+     "label": "Personal loan, 11% APR",
+     "value": "$4,000",
+     "num": 4000,
+     "at": "personal"
+    },
+    {
+     "label": "Big credit card, 27% APR",
+     "value": "$9,000",
+     "num": 9000,
+     "at": "big"
+    }
+   ],
+   "total": {
+    "label": "Total owed",
+    "yearly": {
+     "text": "Minimums: $390 a month",
+     "at": "minimum",
+     "tone": "bad"
+    },
+    "callout": {
+     "text": "Budget: $600 a month",
+     "at": "six"
+    }
+   },
+   "text": "Here's my example. These are made up debts, but the rates are realistic. A store card with one thousand dollars at eighteen percent. A personal loan with four thousand dollars at eleven percent. And a big credit card with nine thousand dollars at twenty seven percent. That's fourteen thousand dollars in total. The minimum payments add up to three hundred ninety dollars a month, and our budget is six hundred, so there's two hundred ten dollars extra each month. I ran both methods month by month, with interest added every month."
+  },
+  {
+   "id": "s06",
+   "kind": "compare",
+   "chapter": "The results",
+   "chapterTitle": "Results: avalanche vs snowball",
+   "broll": [
+    "46990",
+    "42648"
+   ],
+   "cards": [
+    {
+     "title": "Avalanche",
+     "sub": "31 months to debt free",
+     "at": "avalanche"
+    },
+    {
+     "title": "Snowball",
+     "sub": "32 months to debt free",
+     "at": "snowball"
+    }
+   ],
+   "big": {
+    "value": "$897",
+    "sub": "more interest with the snowball",
+    "at": "difference"
+   },
+   "bars": [
+    {
+     "label": "Avalanche interest",
+     "value": "$4,238",
+     "fill": 0.83,
+     "tone": "good",
+     "at": "four"
+    },
+    {
+     "label": "Snowball interest",
+     "value": "$5,135",
+     "fill": 1.0,
+     "tone": "bad",
+     "at": "five"
+    }
+   ],
+   "footer": {
+    "text": "$14,000 of debt, $600 a month, my own math",
+    "at": "same"
+   },
+   "text": "Here are the results for fourteen thousand dollars of debt and six hundred dollars a month. The avalanche finished in thirty one months and paid four thousand two hundred thirty eight dollars in interest. The snowball finished in thirty two months and paid five thousand one hundred thirty five dollars. That's a difference of eight hundred ninety seven dollars, and one extra month. Same debts, same budget. On paper, the avalanche wins clearly. The gap comes from a big twenty seven percent card: the snowball leaves it growing on minimum payments while it clears the cheaper debts first."
+  },
+  {
+   "id": "s07",
+   "kind": "cards",
+   "chapter": "First win",
+   "chapterTitle": "The first win: month 5 vs month 29",
+   "broll": [
+    "26923",
+    "4908"
+   ],
+   "items": [
+    {
+     "title": "Snowball",
+     "value": "Month 5",
+     "sub": "first debt paid off",
+     "at": "snowball"
+    },
+    {
+     "title": "Avalanche",
+     "value": "Month 29",
+     "sub": "first debt paid off",
+     "at": "avalanche"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Over 2 years with no account closed",
+     "at": "two"
+    }
+   ],
+   "text": "But the snowball wins something else. With the snowball, your first debt is gone in month five. With the avalanche, you're still waiting in month twenty nine, because the big card soaks up all the extra money for more than two years. That's two years of payments where no account closes and nothing feels finished. For a lot of people, that's exactly where a plan quietly falls apart. So the real question isn't which method is cheaper on paper. It's which one you'll actually stick with."
+  },
+  {
+   "id": "s08",
+   "kind": "stat",
+   "chapter": "The research",
+   "chapterTitle": "What research says about small wins",
+   "broll": [
+    "42664",
+    "13218"
+   ],
+   "badge": "Kellogg School research, 2012",
+   "numberValue": 6000,
+   "sub": "debt settlement clients in the study (nearly)",
+   "big": {
+    "at": "six"
+   },
+   "chips": [
+    {
+     "text": "Accounts closed predicted finishing",
+     "at": "number"
+    },
+    {
+     "text": "Better than dollars paid off",
+     "at": "dollar"
+    }
+   ],
+   "text": "Researchers have actually tested the small wins idea. Kellogg School professors David Gal and Blakeley McShane studied data on nearly six thousand clients of a debt settlement company, published in the Journal of Marketing Research in twenty twelve. They found that the number of accounts people had closed predicted whether they finished the program better than the dollar amount they had paid off. The researchers are careful: the two are closely linked, and dollars still matter. But closing accounts seems to keep people going."
+  },
+  {
+   "id": "s09",
+   "kind": "stat",
+   "chapter": "Minimums only",
+   "chapterTitle": "The real mistake: minimums only",
+   "broll": [
+    "18296",
+    "221"
+   ],
+   "badge": "Same example, minimums only",
+   "numberValue": 10641,
+   "prefix": "$",
+   "sub": "interest if you only paid the $390 minimums",
+   "big": {
+    "at": "ten"
+   },
+   "chips": [
+    {
+     "text": "64 months to debt free",
+     "at": "sixty"
+    },
+    {
+     "text": "Either method: under half the interest",
+     "at": "either"
+    }
+   ],
+   "text": "Here's the comparison that matters most. Take the same fourteen thousand dollars of debt. If you only paid the three hundred ninety dollars in minimums every month, it would take sixty four months and cost ten thousand six hundred forty one dollars in interest. Either method, with just two hundred ten extra dollars a month, cuts that interest by more than half. So the biggest mistake isn't choosing the wrong method. It's not choosing one at all."
+  },
+  {
+   "id": "s10",
+   "kind": "cards",
+   "chapter": "Hybrid",
+   "chapterTitle": "The hybrid: a quick win, then avalanche",
+   "broll": [
+    "42653",
+    "18263"
+   ],
+   "items": [
+    {
+     "title": "Hybrid interest",
+     "value": "$4,423",
+     "sub": "debt free in 31 months",
+     "at": "hybrid"
+    },
+    {
+     "title": "First win",
+     "value": "Month 5",
+     "sub": "same as the snowball",
+     "at": "five"
+    },
+    {
+     "title": "Extra cost",
+     "value": "+$185",
+     "sub": "vs the pure avalanche",
+     "at": "eighty"
+    }
+   ],
+   "chips": [
+    {
+     "text": "About $700 less than the snowball",
+     "at": "seven",
+     "nth": 1
+    }
+   ],
+   "text": "There's also a middle path. Clear one tiny debt first for a quick win, then switch to the avalanche. In my example, that means paying off the one thousand dollar store card first, then attacking the twenty seven percent card. This hybrid paid four thousand four hundred twenty three dollars in interest and finished in thirty one months, with the first win in month five. That's only one hundred eighty five dollars more than the pure avalanche, and about seven hundred dollars less than the snowball."
+  },
+  {
+   "id": "s11",
+   "kind": "rows",
+   "chapter": "Pick yours",
+   "chapterTitle": "Which method fits you",
+   "broll": [
+    "50759",
+    "46768"
+   ],
+   "items": [
+    {
+     "name": "Avalanche",
+     "desc": "Rates differ a lot and you stick to plans",
+     "at": "avalanche"
+    },
+    {
+     "name": "Snowball",
+     "desc": "You've quit before and need quick wins",
+     "at": "snowball"
+    },
+    {
+     "name": "Hybrid",
+     "desc": "One tiny balance first, then highest rate",
+     "at": "hybrid"
+    },
+    {
+     "name": "Similar rates",
+     "desc": "Snowball costs almost nothing extra",
+     "at": "similar"
+    }
+   ],
+   "footer": {
+    "text": "The best method is the one you finish",
+    "at": "best",
+    "tone": "good"
+   },
+   "text": "So which one fits you? Pick the avalanche if your rates differ a lot and you're good at sticking to a plan without quick rewards. Pick the snowball if you've started and quit before, and you need to see accounts closing. Pick the hybrid if you have one tiny balance you can clear in a few months. And if your rates are similar, the snowball costs almost nothing extra, so take the motivation. The best method is the one you actually finish."
+  },
+  {
+   "id": "s12",
+   "kind": "steps",
+   "chapter": "Your plan",
+   "chapterTitle": "A 5-step debt payoff plan",
+   "broll": [
+    "4806",
+    "4915"
+   ],
+   "items": [
+    {
+     "text": "List every debt: balance, rate, minimum",
+     "at": "list"
+    },
+    {
+     "text": "Set autopay for every minimum",
+     "at": "autopay"
+    },
+    {
+     "text": "Find your extra amount each month",
+     "at": "find"
+    },
+    {
+     "text": "Choose your order and write it down",
+     "at": "choose"
+    },
+    {
+     "text": "Roll each paid-off payment forward",
+     "at": "roll"
+    }
+   ],
+   "footer": {
+    "text": "Stop adding new card balances",
+    "at": "stop",
+    "tone": "bad"
+   },
+   "text": "Here's a five step plan. One: list every debt with its balance, interest rate, and minimum payment. Two: set up autopay for every minimum, because a late payment adds fees and can hurt your credit. Three: find your extra amount; even fifty dollars a month helps. Four: choose your order, avalanche, snowball, or hybrid, and write it down. Five: every time a debt is paid off, roll that whole payment into the next one. And while you do this, stop adding new balances to your cards, or you're filling the bucket while you empty it."
+  },
+  {
+   "id": "s13",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "26923",
+    "31407"
+   ],
+   "title": "Avalanche or snowball?",
+   "accent": [
+    0,
+    2
+   ],
+   "next": "High-Yield Savings vs CDs vs Treasury Bills: Where Cash Earns Most",
+   "text": "Which one are you using: avalanche, snowball, or the hybrid? Tell me in the comments. Remember, this is education, not financial advice, and if your debt feels unmanageable, a nonprofit credit counselor can help you look at your options. If you want clear, data backed explainers on money and AI, subscribe to Future Money Lab. Next up: high yield savings versus CDs versus Treasury bills, and where your cash earns the most."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "$897",
+   "line2": "AVALANCHE VS SNOWBALL",
+   "tag": "Same debts, same budget"
+  },
+  "b": {
+   "big": "MONTH 5",
+   "line2": "VS MONTH 29",
+   "tag": "Which debt to pay first"
+  }
+ },
+ "youtube": {
+  "title": "Debt Avalanche vs Snowball: Which Pays Off Faster? (2026)",
+  "summary": "Debt avalanche or debt snowball: which payoff method is better? I ran both on the same $14,000 of example debt with a $600 monthly budget (my own month-by-month math): the avalanche saved $897 in interest, but the snowball closed its first account 24 months sooner. Plus what Kellogg School research found about small wins, the real cost of paying only minimums, a hybrid method, how to pick yours and a 5-step plan. Figures checked December 2026. Education, not financial advice.",
+  "details": "Facts mentioned (checked December 2026):\n- Credit card balances $1.29 trillion at the end of September 2026, a record (Federal Reserve Bank of New York, Household Debt and Credit Report, Q3 2026, released Nov 10, 2026).\n- Average credit card interest rate on accounts assessed interest: 22.36% in Q3 2026; 21.19% on all accounts (Federal Reserve G.19 Consumer Credit, Nov 6, 2026).\n- CFPB: the highest interest rate method can save money in the long run; the snowball method shows progress quickly but you may pay more in the long run.\n- Gal and McShane (Kellogg School of Management, Journal of Marketing Research, 2012): data on nearly 6,000 debt settlement clients; the share of accounts closed predicted completing the program better than the share of dollars paid off (the researchers note the two are highly correlated).\n- Our own example (made-up debts, interest added monthly, fixed $600 total payment): store card $1,000 at 18% (min $35), personal loan $4,000 at 11% (min $130), credit card $9,000 at 27% (min $225). Avalanche: 31 months, $4,238 interest, first debt paid off in month 29. Snowball: 32 months, $5,135 interest, first debt paid off in month 5. Hybrid (store card first, then highest rate): 31 months, $4,423 interest. Paying only the same $390 of minimums each month: 64 months, $10,641 interest.\n- This video is general education, not financial advice. Real minimum payments, fees and rates vary.",
+  "sources": [
+   {
+    "name": "New York Fed: Household Debt and Credit Report Q3 2026 (press release)",
+    "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110"
+   },
+   {
+    "name": "Federal Reserve G.19 Consumer Credit (Nov 6, 2026)",
+    "url": "https://www.federalreserve.gov/releases/g19/20261106/default.htm"
+   },
+   {
+    "name": "CFPB: How to reduce your debt",
+    "url": "https://www.consumerfinance.gov/about-us/blog/how-reduce-your-debt/"
+   },
+   {
+    "name": "Kellogg Insight: To Beat Debt, Consider Starting Small",
+    "url": "https://insight.kellogg.northwestern.edu/article/to_beat_debt_consider_starting_small"
+   },
+   {
+    "name": "Kellogg School: The 'snowball approach' to debt",
+    "url": "https://www.kellogg.northwestern.edu/news_articles/2012/snowball-approach.aspx"
+   }
+  ],
+  "tags": [
+   "debt avalanche vs snowball",
+   "debt snowball",
+   "debt avalanche",
+   "how to pay off debt",
+   "credit card debt",
+   "pay off credit cards",
+   "debt payoff plan",
+   "debt free",
+   "personal finance",
+   "money tips for beginners",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#DebtFree",
+   "#PersonalFinance",
+   "#Money"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s06"
+   ],
+   "headline": "Avalanche vs snowball: a $897 difference",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s09"
+   ],
+   "headline": "Paying only minimums cost $10,641 here",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s08"
+   ],
+   "headline": "Why small debt wins keep people going",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 453660496,
+  "publishAt": "2026-12-13T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 453660680,
+   "publishAt": "2026-12-13T02:45:00+05:00",
+   "title": "Avalanche vs snowball: a $897 difference #Shorts"
+  },
+  {
+   "postId": 453660703,
+   "publishAt": "2026-12-13T06:45:00+05:00",
+   "title": "Paying only minimums cost $10,641 here #Shorts"
+  },
+  {
+   "postId": 453660729,
+   "publishAt": "2026-12-13T21:15:00+05:00",
+   "title": "Why small debt wins keep people going #Shorts"
+  }
+ ]
+}
