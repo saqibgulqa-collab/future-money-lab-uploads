@@ -1,0 +1,553 @@
+{
+ "id": "E36",
+ "num": 36,
+ "status": "scheduled",
+ "pillar": "B",
+ "title": "Savings vs CDs vs Treasury Bills: Where Cash Earns Most",
+ "music": "music_759.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "Same $10,000",
+   "chapterTitle": "Intro: $39 or $470 on the same $10,000",
+   "broll": [
+    "18296",
+    "4908"
+   ],
+   "badge": "Same $10,000, one year",
+   "numberValue": 431,
+   "prefix": "$",
+   "sub": "more interest at a top savings rate vs the average",
+   "big": {
+    "at": "gap"
+   },
+   "chips": [
+    {
+     "text": "Average savings: about $39",
+     "at": "thirty"
+    },
+    {
+     "text": "Top high-yield savings: about $470",
+     "at": "seventy"
+    }
+   ],
+   "text": "Put ten thousand dollars in a savings account paying the national average rate, and after a year you'd earn about thirty nine dollars. Put the same money in one of today's top high yield savings accounts, and you'd earn about four hundred seventy. That's a four hundred thirty one dollar gap for doing almost nothing. But savings accounts aren't the only option. In this video, I'll compare high yield savings, CDs and Treasury bills, using rates checked this week, show which one earns the most on ten thousand dollars, explain a tax detail many people miss, and give you a simple way to choose."
+  },
+  {
+   "id": "s02",
+   "kind": "cards",
+   "chapter": "Context",
+   "chapterTitle": "Why where you park cash matters",
+   "broll": [
+    "41541",
+    "9607"
+   ],
+   "items": [
+    {
+     "title": "Fed's target range",
+     "value": "3.75-4.00%",
+     "sub": "Federal Reserve, Dec 2026",
+     "at": "federal"
+    },
+    {
+     "title": "Average savings rate",
+     "value": "0.39%",
+     "sub": "FDIC national rate, Nov 2026",
+     "at": "zero"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Checked December 2026",
+     "at": "checked"
+    },
+    {
+     "text": "Education, not advice",
+     "at": "education"
+    }
+   ],
+   "text": "First, some context. The Federal Reserve's target range for its key interest rate is three point seven five to four percent right now. Yet the FDIC's national average savings rate was just zero point three nine percent in November. That gap is why where you park cash matters: the average account pays almost nothing, while the best accounts pay close to the Fed's rate. Ground rules: every rate here was checked in December twenty twenty six, rates change often, the ten thousand dollar examples are my own math, and this is education, not financial advice."
+  },
+  {
+   "id": "s03",
+   "kind": "rows",
+   "chapter": "The options",
+   "chapterTitle": "The three options in plain English",
+   "broll": [
+    "46768",
+    "4907"
+   ],
+   "items": [
+    {
+     "name": "High-yield savings",
+     "desc": "Variable rate, withdraw anytime",
+     "at": "high"
+    },
+    {
+     "name": "CD",
+     "desc": "Fixed rate for a set term, penalty to exit early",
+     "at": "certificate"
+    },
+    {
+     "name": "Treasury bill",
+     "desc": "Short-term US government debt, 4 to 52 weeks",
+     "at": "treasury"
+    }
+   ],
+   "footer": {
+    "text": "Same goal: safe cash that earns",
+    "at": "built",
+    "tone": "good"
+   },
+   "text": "Here are the three contenders. A high yield savings account is a savings account, usually at an online bank, that pays a much higher rate than average. The rate can change at any time, but you can take your money out whenever you want. A certificate of deposit, or CD, locks in a fixed rate for a set term, and you usually pay a penalty if you pull money out early. And a Treasury bill is a short term loan to the US government, lasting from four weeks to one year. All three are built for cash you can't afford to lose."
+  },
+  {
+   "id": "s04",
+   "kind": "steps",
+   "chapter": "High-yield savings",
+   "chapterTitle": "High-yield savings: up to 4.70% APY",
+   "broll": [
+    "4915",
+    "18263"
+   ],
+   "items": [
+    {
+     "text": "Top rates: up to 4.70% APY (Dec 1)",
+     "at": "four"
+    },
+    {
+     "text": "The rate is variable and can drop",
+     "at": "variable"
+    },
+    {
+     "text": "Check the bank is FDIC insured",
+     "at": "check"
+    },
+    {
+     "text": "Read promo and direct deposit fine print",
+     "at": "fine"
+    }
+   ],
+   "footer": {
+    "text": "Best for: your emergency fund",
+    "at": "emergency",
+    "tone": "good"
+   },
+   "text": "Let's start with high yield savings. According to Fortune's rate roundup on December first, the best accounts were paying up to four point seven zero percent APY. That's about twelve times the national average. The catch is that the rate is variable. If the Fed cuts rates, your savings rate can follow it down. Check that the bank is FDIC insured, and read the fine print: some top rates are promotional boosts or require direct deposit. Because you can withdraw anytime, this is the natural home for an emergency fund."
+  },
+  {
+   "id": "s05",
+   "kind": "cards",
+   "chapter": "CDs",
+   "chapterTitle": "CDs: certainty, with a penalty to leave",
+   "broll": [
+    "45923",
+    "18302"
+   ],
+   "items": [
+    {
+     "title": "Average 12-month CD",
+     "value": "1.81%",
+     "sub": "FDIC national rate, Nov 2026",
+     "at": "national"
+    },
+    {
+     "title": "Top CD found",
+     "value": "5.10%",
+     "sub": "a 4-year term (Fortune, Dec 1)",
+     "at": "fortune"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Fixed rate for the term",
+     "at": "certainty"
+    },
+    {
+     "text": "Early withdrawal penalty",
+     "at": "penalty"
+    }
+   ],
+   "text": "Next, certificates of deposit. With a CD, you agree to leave a fixed amount with the bank for a set term, at an agreed rate. The upside is certainty: if rates fall, your rate doesn't. The downside is access. The OCC's consumer site says banks are generally required by law to charge an early withdrawal penalty if you take money out before the CD matures. Rates vary hugely. The FDIC's national average for a twelve month CD was only one point eight one percent in November, while Fortune found top CDs reaching five point one zero percent, but that top offer was a four year CD."
+  },
+  {
+   "id": "s06",
+   "kind": "steps",
+   "chapter": "Treasury bills",
+   "chapterTitle": "Treasury bills: how they work",
+   "broll": [
+    "47793",
+    "46990"
+   ],
+   "items": [
+    {
+     "text": "Terms: 4 to 52 weeks",
+     "at": "four"
+    },
+    {
+     "text": "Minimum $100 (TreasuryDirect or a broker)",
+     "at": "hundred"
+    },
+    {
+     "text": "Pay below face value, get it all back",
+     "at": "face"
+    },
+    {
+     "text": "Dec 3: 4.34% (3 mo) to 4.71% (1 yr)",
+     "at": "december"
+    }
+   ],
+   "footer": {
+    "text": "Best for: cash with a known date",
+    "at": "difference",
+    "tone": "accent"
+   },
+   "text": "Now Treasury bills. You lend money to the US government for four, eight, thirteen, twenty six or fifty two weeks. According to Kiplinger, new bills can be bought for as little as one hundred dollars, in one hundred dollar steps, directly at TreasuryDirect dot gov or through a brokerage. You pay a bit less than face value and get the full amount back when the bill matures, and the difference is your interest. On December third, Treasury data showed yields of about four point three four percent for three months, four point five two for six months, and four point seven one for one year."
+  },
+  {
+   "id": "s07",
+   "kind": "compare",
+   "chapter": "In dollars",
+   "chapterTitle": "$10,000 for one year: the results",
+   "broll": [
+    "18296",
+    "42648"
+   ],
+   "cards": [
+    {
+     "title": "Average",
+     "sub": "0.39% = about $39",
+     "at": "national"
+    },
+    {
+     "title": "Top options",
+     "sub": "$470 vs $471",
+     "at": "top"
+    }
+   ],
+   "big": {
+    "value": "$431",
+    "sub": "average account vs top savings rate",
+    "at": "loser"
+   },
+   "bars": [
+    {
+     "label": "Avg savings",
+     "value": "$39",
+     "fill": 0.08,
+     "tone": "bad",
+     "at": "thirty"
+    },
+    {
+     "label": "Avg 1-yr CD",
+     "value": "$181",
+     "fill": 0.38,
+     "at": "eighty"
+    },
+    {
+     "label": "Top savings",
+     "value": "$470",
+     "fill": 1.0,
+     "tone": "good",
+     "at": "seventy"
+    },
+    {
+     "label": "1-yr T-bill",
+     "value": "$471",
+     "fill": 1.0,
+     "tone": "good",
+     "at": "treasury"
+    }
+   ],
+   "footer": {
+    "text": "$10,000, one year, before taxes, my own math",
+    "at": "tied"
+   },
+   "text": "Here's what that means in dollars. Take ten thousand dollars for one year, with my own simple math using those rates. At the national average savings rate, you'd earn about thirty nine dollars. In an average twelve month CD, about one hundred eighty one. In a top high yield savings account, about four hundred seventy, if the rate held all year, which it may not. And in a one year Treasury bill, about four hundred seventy one. The two top options are almost tied. The big loser is leaving cash in an average account."
+  },
+  {
+   "id": "s08",
+   "kind": "compare",
+   "chapter": "The tax detail",
+   "chapterTitle": "The state tax edge of Treasury bills",
+   "broll": [
+    "45923",
+    "221"
+   ],
+   "cards": [
+    {
+     "title": "Savings & CDs",
+     "sub": "Federal + state tax",
+     "at": "savings"
+    },
+    {
+     "title": "T-bills",
+     "sub": "Federal tax only",
+     "at": "treasury"
+    }
+   ],
+   "big": {
+    "value": "4.71%",
+    "sub": "T-bill vs 4.47% savings, 5% state tax",
+    "at": "keeps"
+   },
+   "bars": [
+    {
+     "label": "Savings, after tax",
+     "value": "4.47%",
+     "fill": 0.95,
+     "tone": "bad",
+     "at": "after"
+    },
+    {
+     "label": "T-bill, after tax",
+     "value": "4.71%",
+     "fill": 1.0,
+     "tone": "good",
+     "at": "full"
+    }
+   ],
+   "footer": {
+    "text": "No state income tax? No edge.",
+    "at": "disappears"
+   },
+   "text": "Now the tax detail many people miss. Interest from savings accounts and CDs is taxed by the federal government, and by your state too if it has an income tax. Treasury bill interest is also federally taxed, but Kiplinger notes it's exempt from state and local income taxes. Here's my own example. Say your state tax rate is five percent. A four point seven zero percent savings rate keeps about four point four seven percent after state tax. The one year bill keeps its full four point seven one percent. In a high tax state, that edge grows. In a state with no income tax, it disappears."
+  },
+  {
+   "id": "s09",
+   "kind": "rows",
+   "chapter": "Trade-offs",
+   "chapterTitle": "Access, rate, safety and effort",
+   "broll": [
+    "42664",
+    "4907"
+   ],
+   "items": [
+    {
+     "name": "Access",
+     "desc": "Savings instant; CD penalty; bill: wait or sell",
+     "at": "access"
+    },
+    {
+     "name": "Rate",
+     "desc": "Savings variable; CDs and bills locked for term",
+     "at": "variable"
+    },
+    {
+     "name": "Safety",
+     "desc": "FDIC-insured bank, or US government debt",
+     "at": "safety"
+    },
+    {
+     "name": "Effort",
+     "desc": "Savings in minutes; bills need an account",
+     "at": "effort"
+    }
+   ],
+   "footer": {
+    "text": "Pick the trade-off that fits the money",
+    "at": "rolling",
+    "tone": "accent"
+   },
+   "text": "Rates aren't the only difference, so let's compare the trade offs. Access: savings is instant, a CD charges a penalty to leave early, and a Treasury bill can be held to maturity or sold through a broker, but its price can move before then. Rate: savings is variable, while CDs and bills lock a rate for their term. Safety: choose banks that are FDIC insured, and Treasury bills are debt of the US government itself. And effort: savings takes minutes to open, while bills need a TreasuryDirect or brokerage account, and rolling them over when they mature."
+  },
+  {
+   "id": "s10",
+   "kind": "questions",
+   "chapter": "Which fits you",
+   "chapterTitle": "4 questions to pick the right one",
+   "broll": [
+    "4806",
+    "26923"
+   ],
+   "items": [
+    {
+     "text": "When will I need this money?",
+     "at": "when"
+    },
+    {
+     "text": "Is there a fixed date?",
+     "at": "fixed"
+    },
+    {
+     "text": "Do I pay state income tax?",
+     "at": "third"
+    },
+    {
+     "text": "Would a rate cut bother me?",
+     "at": "fourth"
+    }
+   ],
+   "footer": {
+    "text": "Match the account to the date",
+    "at": "flexibility",
+    "tone": "good"
+   },
+   "text": "So which one fits you? Ask four questions. First, when will you need this money? If it could be any day, like an emergency fund, a high yield savings account fits. Second, is there a fixed date, like a tax bill or a house deposit in nine months? Then a CD or Treasury bill that matures before that date can lock a rate. Third, do you pay state income tax? If so, compare bills after tax. And fourth, would a rate cut bother you? If you want certainty, locking a rate helps. If you want flexibility, savings wins."
+  },
+  {
+   "id": "s11",
+   "kind": "steps",
+   "chapter": "A simple setup",
+   "chapterTitle": "A simple setup to consider",
+   "broll": [
+    "46768",
+    "50759"
+   ],
+   "items": [
+    {
+     "text": "Emergency fund: high-yield savings",
+     "at": "emergency"
+    },
+    {
+     "text": "Re-check the rate every few months",
+     "at": "check"
+    },
+    {
+     "text": "Money with a date: match the term",
+     "at": "money"
+    },
+    {
+     "text": "Ladder: bills maturing every few months",
+     "at": "ladder"
+    }
+   ],
+   "footer": {
+    "text": "Don't leave big balances at 0.39%",
+    "at": "average",
+    "tone": "bad"
+   },
+   "text": "Here's a simple setup to consider. Keep your emergency fund in a high yield savings account, and check its rate every few months against the top offers. For money with a date, match the term: a three month bill for a bill due in spring, or a one year CD or bill for next year's goal. If you want to spread things out, build a small ladder: split money across bills that mature every few months, so some cash frees up regularly. And whatever you choose, don't leave large balances earning the average rate."
+  },
+  {
+   "id": "s12",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "26923",
+    "31407"
+   ],
+   "title": "Where does your cash sit?",
+   "accent": [
+    3,
+    4
+   ],
+   "next": "How Amazon Makes Money (Business Model Breakdown)",
+   "text": "Which one do you use for your cash right now: high yield savings, CDs, or Treasury bills? Tell me in the comments. Remember, this is education, not financial advice, and rates change fast, so check current offers before you move money. If you want clear, data backed explainers on money and AI, subscribe to Future Money Lab. Next up: how Amazon really makes money, and where its profits actually come from."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "$39 VS $471",
+   "line2": "WHERE CASH EARNS MOST",
+   "tag": "Savings vs CDs vs T-bills"
+  },
+  "b": {
+   "big": "4.71%",
+   "line2": "VS 0.39%",
+   "tag": "Same $10,000, one year"
+  }
+ },
+ "youtube": {
+  "title": "Savings vs CDs vs Treasury Bills: Where Cash Earns Most (2026)",
+  "summary": "High-yield savings, CDs or Treasury bills: where does your cash earn the most right now? I compared current rates (checked December 2026) and ran simple math on $10,000 for one year: about $39 at the average savings rate versus about $470-$471 with a top savings account or a 1-year T-bill. Plus how each option works, the state tax edge of T-bills, the trade-offs (access, rate, safety, effort), 4 questions to pick yours and a simple setup. Education, not financial advice.",
+  "details": "Facts mentioned (checked December 2026):\n- Federal Reserve target range for the federal funds rate: 3.75% to 4.00% (FRED series DFEDTARL/DFEDTARU, Dec 4, 2026).\n- FDIC national average rates, November 2026: savings 0.39%, 12-month CD 1.81%, 6-month CD 1.40% (FRED series SNDR, NDR12MCD, NDR6MCD).\n- Top high-yield savings rates up to 4.70% APY and top CDs up to 5.10% APY (a 4-year CD) as of Dec 1, 2026 (Fortune rate roundups). Some top savings rates are promotional or need direct deposit.\n- Treasury yields on Dec 3, 2026: 1-month 4.29%, 3-month 4.34%, 6-month 4.52%, 1-year 4.71% (US Treasury constant-maturity yields via FRED).\n- T-bills: terms of 4, 8, 13, 26 and 52 weeks; $100 minimum in $100 steps for new bills; interest federally taxed but exempt from state and local taxes; prices can move if sold before maturity (Kiplinger).\n- Banks are generally required by law to charge an early withdrawal penalty on CDs (OCC HelpWithMyBank).\n- Our own example: $10,000 for one year before taxes: average savings about $39, average 12-month CD about $181, top savings about $470 (if the rate held all year), 1-year T-bill about $471. With a 5% state income tax, a 4.70% savings rate keeps about 4.47%; the T-bill keeps 4.71%.\n- This video is general education, not financial advice. Rates change often; check current offers.",
+  "sources": [
+   {
+    "name": "Fortune: Best savings account rates, Dec 1, 2026",
+    "url": "https://fortune.com/article/best-savings-account-rates-12-1-2026/"
+   },
+   {
+    "name": "Fortune: CD rates, Dec 1, 2026",
+    "url": "https://fortune.com/article/cd-rates-12-1-26/"
+   },
+   {
+    "name": "FRED: FDIC National Rate, Savings (SNDR)",
+    "url": "https://fred.stlouisfed.org/series/SNDR"
+   },
+   {
+    "name": "FRED: FDIC National Rate, 12-Month CD (NDR12MCD)",
+    "url": "https://fred.stlouisfed.org/series/NDR12MCD"
+   },
+   {
+    "name": "FRED: 1-Year Treasury Constant Maturity (DGS1)",
+    "url": "https://fred.stlouisfed.org/series/DGS1"
+   },
+   {
+    "name": "FRED: Federal funds target range upper limit (DFEDTARU)",
+    "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+   },
+   {
+    "name": "Kiplinger: How to Buy Treasury Bills",
+    "url": "https://www.kiplinger.com/personal-finance/savings/how-to-buy-treasury-bills"
+   },
+   {
+    "name": "HelpWithMyBank.gov (OCC): CD early withdrawal penalty",
+    "url": "https://helpwithmybank.gov/help-topics/bank-accounts/certificates-of-deposit/cd-early-penalty.html"
+   }
+  ],
+  "tags": [
+   "high yield savings account",
+   "high yield savings vs CD",
+   "treasury bills",
+   "T-bills vs high yield savings",
+   "CD rates 2026",
+   "where to put cash",
+   "best savings rates",
+   "emergency fund",
+   "personal finance",
+   "money tips for beginners",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#PersonalFinance",
+   "#Savings",
+   "#Money"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s07"
+   ],
+   "headline": "$10,000 for a year: $39 vs $471",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s08"
+   ],
+   "headline": "The T-bill tax edge most savers miss",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s06"
+   ],
+   "headline": "How Treasury bills actually work",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 455118458,
+  "publishAt": "2026-12-14T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 455118573,
+   "publishAt": "2026-12-14T02:45:00+05:00",
+   "title": "$10,000 for a year: $39 vs $471 #Shorts"
+  },
+  {
+   "postId": 455118582,
+   "publishAt": "2026-12-14T06:45:00+05:00",
+   "title": "The T-bill tax edge most savers miss #Shorts"
+  },
+  {
+   "postId": 455118597,
+   "publishAt": "2026-12-14T21:15:00+05:00",
+   "title": "How Treasury bills actually work #Shorts"
+  }
+ ]
+}
