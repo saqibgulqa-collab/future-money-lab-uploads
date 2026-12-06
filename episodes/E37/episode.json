@@ -1,0 +1,569 @@
+{
+ "id": "E37",
+ "num": 43,
+ "status": "scheduled",
+ "pillar": "A",
+ "title": "ChatGPT for Complete Beginners: The 2026 Guide",
+ "music": "music_744.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "44% use it",
+   "chapterTitle": "Intro: 44% of Americans use ChatGPT",
+   "broll": [
+    "4915",
+    "41541"
+   ],
+   "badge": "U.S. adults who use ChatGPT",
+   "numberValue": 44,
+   "unit": "%",
+   "sub": "Pew Research, survey of Feb 2026",
+   "big": {
+    "at": "forty"
+   },
+   "chips": [
+    {
+     "text": "2023: 18%",
+     "at": "eighteen"
+    },
+    {
+     "text": "2026: 44%",
+     "at": "shrinking"
+    }
+   ],
+   "text": "In early twenty twenty six, Pew Research found that forty four percent of American adults say they use ChatGPT. In twenty twenty three, it was just eighteen percent. So if you still haven't really figured it out, you're not late, but you are in a shrinking group. In this video, I'll walk you through ChatGPT from zero: what it actually is, how to start for free, what the paid plans add, a simple formula for asking better questions, five useful things to try today, and the mistakes and privacy settings every beginner should know about."
+  },
+  {
+   "id": "s02",
+   "kind": "cards",
+   "chapter": "What it is",
+   "chapterTitle": "What ChatGPT actually is",
+   "broll": [
+    "4907",
+    "221"
+   ],
+   "items": [
+    {
+     "title": "Made by",
+     "value": "OpenAI",
+     "sub": "an AI chatbot",
+     "at": "openai"
+    },
+    {
+     "title": "Weekly users",
+     "value": "~1 billion",
+     "sub": "nearing it, reported July 2026",
+     "at": "billion"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Explains",
+     "at": "explaining"
+    },
+    {
+     "text": "Drafts",
+     "at": "drafting"
+    },
+    {
+     "text": "Summarizes",
+     "at": "summarizing"
+    },
+    {
+     "text": "Can be wrong",
+     "at": "confident"
+    }
+   ],
+   "text": "First, what is ChatGPT? It's an AI chatbot made by OpenAI. You type a question or a request in plain English, and it writes an answer. It learned patterns from huge amounts of text, so it's great at explaining, drafting and summarizing. But it isn't a search engine or a person, and it can sound confident while being wrong. It's also massive. In July twenty twenty six, The Next Web reported that ChatGPT was on the verge of one billion weekly users, based on internal OpenAI figures reported by The Information."
+  },
+  {
+   "id": "s03",
+   "kind": "steps",
+   "chapter": "Getting started",
+   "chapterTitle": "Getting started in two minutes",
+   "broll": [
+    "4915",
+    "1730"
+   ],
+   "items": [
+    {
+     "text": "Open chatgpt.com or the official app",
+     "at": "go"
+    },
+    {
+     "text": "Check the publisher: OpenAI",
+     "at": "publisher"
+    },
+    {
+     "text": "Create a free account",
+     "at": "create"
+    },
+    {
+     "text": "Type a request in plain English",
+     "at": "type"
+    },
+    {
+     "text": "Reply to refine, don't start over",
+     "at": "conversation"
+    }
+   ],
+   "footer": {
+    "text": "It's a conversation, not a search box",
+    "at": "shorter",
+    "tone": "good"
+   },
+   "text": "Getting started takes about two minutes. Go to chatgpt dot com, or install the official ChatGPT app on your phone, and check that the publisher is OpenAI, because there are copycat apps. Create a free account. Then just type into the message box, like you're texting a helpful assistant. And here's the beginner secret: it's a conversation. If the first answer isn't right, don't start over. Reply with what to change, like make it shorter, simpler, or add more examples."
+  },
+  {
+   "id": "s04",
+   "kind": "cards",
+   "chapter": "The plans",
+   "chapterTitle": "Free, Go, Plus or Pro: do you need to pay?",
+   "broll": [
+    "18263",
+    "4907"
+   ],
+   "items": [
+    {
+     "title": "Free",
+     "value": "$0",
+     "sub": "start here",
+     "at": "free"
+    },
+    {
+     "title": "Go",
+     "value": "$8/mo",
+     "sub": "10x more messages",
+     "at": "eight"
+    },
+    {
+     "title": "Plus",
+     "value": "$20/mo",
+     "sub": "higher limits",
+     "at": "plus"
+    },
+    {
+     "title": "Pro",
+     "value": "$200/mo",
+     "sub": "heavy professional use",
+     "at": "pro"
+    }
+   ],
+   "chips": [
+    {
+     "text": "US prices at Go's launch, Jan 2026",
+     "at": "january"
+    },
+    {
+     "text": "Go $8, Plus $20 in a Nov 2026 review",
+     "at": "review"
+    }
+   ],
+   "text": "Do you need to pay? Most beginners don't, at least at first. The free plan costs nothing. When OpenAI launched ChatGPT Go worldwide in January twenty twenty six, it listed Go at eight dollars a month in the US, with ten times more messages, file uploads and image creation than the free tier. Plus was twenty dollars, with higher limits and more advanced models, and Pro was two hundred dollars, built for heavy professional use. A pricing review from late November twenty twenty six still listed Go at eight and Plus at twenty. Prices change, so check the official pricing page."
+  },
+  {
+   "id": "s05",
+   "kind": "rows",
+   "chapter": "Ads",
+   "chapterTitle": "Ads, and a simple rule for choosing a plan",
+   "broll": [
+    "4908",
+    "46990"
+   ],
+   "items": [
+    {
+     "name": "Free",
+     "desc": "$0, may show labeled ads",
+     "at": "start"
+    },
+    {
+     "name": "Go",
+     "desc": "More messages, may show ads",
+     "at": "try"
+    },
+    {
+     "name": "Plus",
+     "desc": "Ad-free, higher limits",
+     "at": "consider"
+    }
+   ],
+   "footer": {
+    "text": "Start free, upgrade only if you hit limits",
+    "at": "week",
+    "tone": "accent"
+   },
+   "text": "There's one more difference between plans: ads. In that same January announcement, OpenAI said it planned to test ads in the free tier and in Go in the US, and that Plus, Pro, Business and Enterprise would stay ad free. MacRumors reported the ads would sit at the bottom of answers, be clearly labeled, and not appear in conversations about health, mental health or politics. So here's a simple rule. Start free. If you hit limits every day, try Go. Only consider Plus once ChatGPT is part of your work every week."
+  },
+  {
+   "id": "s06",
+   "kind": "steps",
+   "chapter": "Better prompts",
+   "chapterTitle": "The 4-part prompt formula",
+   "broll": [
+    "4806",
+    "46768"
+   ],
+   "items": [
+    {
+     "text": "Task: what you want",
+     "at": "task"
+    },
+    {
+     "text": "Context: who it's for, the situation",
+     "at": "context",
+     "nth": 1
+    },
+    {
+     "text": "Format: list, table, email, length",
+     "at": "format"
+    },
+    {
+     "text": "Tone: friendly, formal or simple",
+     "at": "tone",
+     "nth": 1
+    }
+   ],
+   "footer": {
+    "text": "Then refine based on the answer",
+    "at": "twelve",
+    "tone": "good"
+   },
+   "text": "Now the skill that matters most: how you ask. OpenAI's own help guide says to be clear and specific, give enough context, describe the tone you want, and refine your prompt based on the answer. I turn that into a simple four part formula. One, the task: what do you want? Two, the context: who is it for, and what's the situation? Three, the format: a list, a table, an email, or a word limit. And four, the tone: friendly, formal, or simple enough for a twelve year old."
+  },
+  {
+   "id": "s07",
+   "kind": "compare",
+   "chapter": "Example",
+   "chapterTitle": "Weak prompt vs strong prompt",
+   "broll": [
+    "4907",
+    "42653"
+   ],
+   "cards": [
+    {
+     "title": "Weak prompt",
+     "sub": "\"Write an email to my landlord\"",
+     "at": "weak"
+    },
+    {
+     "title": "Strong prompt",
+     "sub": "Task + context + format + tone",
+     "at": "stronger"
+    }
+   ],
+   "big": {
+    "value": "4 of 4",
+    "sub": "details the strong prompt gives",
+    "at": "same"
+   },
+   "bars": [
+    {
+     "label": "Weak: details given",
+     "value": "1 of 4",
+     "fill": 0.25,
+     "tone": "bad",
+     "at": "generic"
+    },
+    {
+     "label": "Strong: details given",
+     "value": "4 of 4",
+     "fill": 1.0,
+     "tone": "good",
+     "at": "knows"
+    }
+   ],
+   "footer": {
+    "text": "Works in any AI chatbot",
+    "at": "every"
+   },
+   "text": "Here's what that looks like. A weak prompt: write an email to my landlord. You'll get something generic. A stronger prompt: write a short, polite email to my landlord asking to fix a leaking kitchen tap this week. I've reported it once already. Keep it under one hundred words, and end by suggesting two times for a visit. Same request, but now ChatGPT knows the task, the context, the format and the tone, so the first draft is much closer to what you need. And this works in every AI chatbot, not just ChatGPT."
+  },
+  {
+   "id": "s08",
+   "kind": "questions",
+   "chapter": "Try these",
+   "chapterTitle": "5 useful things to try first",
+   "broll": [
+    "45923",
+    "26923"
+   ],
+   "items": [
+    {
+     "text": "Explain something confusing",
+     "at": "explain"
+    },
+    {
+     "text": "Draft writing you dread",
+     "at": "draft"
+    },
+    {
+     "text": "Plan a week, a trip, a schedule",
+     "at": "plan"
+    },
+    {
+     "text": "Summarize long text",
+     "at": "summarize"
+    },
+    {
+     "text": "Brainstorm ideas",
+     "at": "brainstorm"
+    }
+   ],
+   "footer": {
+    "text": "It drafts, you stay the editor",
+    "at": "editor",
+    "tone": "good"
+   },
+   "text": "So what should you actually try first? Here are five beginner friendly uses. One: explain something confusing, like a bill, a letter, or a news topic, in simple words. Two: draft writing you dread, like emails, cover letters or complaints, then edit it into your own voice. Three: plan things, like a weekly meal plan, a trip, or a study schedule. Four: summarize long text you paste in. And five: brainstorm, like gift ideas, business names or ways to cut costs. Notice the pattern: ChatGPT gives you a first draft, and you stay the editor."
+  },
+  {
+   "id": "s09",
+   "kind": "rows",
+   "chapter": "Mistakes",
+   "chapterTitle": "4 beginner mistakes to avoid",
+   "broll": [
+    "221",
+    "42648"
+   ],
+   "items": [
+    {
+     "name": "Trusting every answer",
+     "desc": "Check health, money and legal facts",
+     "at": "trusting"
+    },
+    {
+     "name": "Assuming it's current",
+     "desc": "Check that it actually searched the web",
+     "at": "latest"
+    },
+    {
+     "name": "Quitting after one try",
+     "desc": "Refine: say what to change",
+     "at": "giving"
+    },
+    {
+     "name": "Oversharing",
+     "desc": "Don't paste work that isn't yours to share",
+     "at": "pasting"
+    }
+   ],
+   "footer": {
+    "text": "A smart first draft, not an authority",
+    "at": "treat",
+    "tone": "accent"
+   },
+   "text": "Now the mistakes beginners make. The biggest is trusting every answer. ChatGPT can state wrong facts, made up quotes or wrong numbers in a confident tone, so double check anything important, especially health, money and legal questions, with a trusted source. Second, asking for the latest news or prices without checking that it actually searched the web. Third, giving up after one bad answer instead of refining it. And fourth, pasting in work that isn't yours to share. For anything that matters, treat ChatGPT like a smart first draft, not a final authority."
+  },
+  {
+   "id": "s10",
+   "kind": "steps",
+   "chapter": "Privacy",
+   "chapterTitle": "Privacy and Temporary Chat",
+   "broll": [
+    "4915",
+    "221"
+   ],
+   "items": [
+    {
+     "text": "Never paste passwords or ID numbers",
+     "at": "never"
+    },
+    {
+     "text": "Temporary Chat: stays out of history",
+     "at": "history"
+    },
+    {
+     "text": "Not used to improve models while temporary",
+     "at": "improve"
+    },
+    {
+     "text": "A copy may be kept up to 30 days",
+     "at": "thirty"
+    }
+   ],
+   "footer": {
+    "text": "Review your settings once",
+    "at": "settings",
+    "tone": "accent"
+   },
+   "text": "About privacy. Never paste passwords, bank details or ID numbers into any chatbot. If you want a chat that doesn't stick around, use Temporary Chat. According to OpenAI's help center, a temporary chat stays out of your chat history, isn't used to improve OpenAI's models while it stays temporary, and doesn't create or update memories. One catch: OpenAI may keep a copy for up to thirty days for safety purposes. It's also worth opening your settings once, so you know what's saved and what isn't."
+  },
+  {
+   "id": "s11",
+   "kind": "cards",
+   "chapter": "Alternatives",
+   "chapterTitle": "ChatGPT vs other chatbots",
+   "broll": [
+    "42664",
+    "4907"
+   ],
+   "items": [
+    {
+     "title": "Gemini",
+     "value": "24%",
+     "sub": "Google",
+     "at": "twenty"
+    },
+    {
+     "title": "Copilot",
+     "value": "17%",
+     "sub": "Microsoft",
+     "at": "seventeen"
+    },
+    {
+     "title": "Claude",
+     "value": "6%",
+     "sub": "Anthropic",
+     "at": "six"
+    },
+    {
+     "title": "ChatGPT",
+     "value": "44%",
+     "sub": "OpenAI",
+     "at": "forty"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Meta AI: 14%",
+     "at": "fourteen"
+    },
+    {
+     "text": "Pew, survey of Feb 2026",
+     "at": "compared"
+    }
+   ],
+   "text": "ChatGPT isn't the only option, and it's fair to compare. In the same Pew survey, twenty four percent of US adults said they use Google's Gemini, seventeen percent Microsoft Copilot, fourteen percent Meta AI, and six percent Anthropic's Claude, compared with forty four percent for ChatGPT. The prompt formula you just learned works in every one of them. My suggestion: learn the basics in one, then try the same request in a second chatbot, and keep using whichever gives you the clearest answers."
+  },
+  {
+   "id": "s12",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "26923",
+    "31407"
+   ],
+   "title": "What will you ask first?",
+   "accent": [
+    3,
+    4
+   ],
+   "next": "AI Image Generators Compared: Free vs Paid in 2026",
+   "text": "So that's ChatGPT from zero: start free, ask with task, context, format and tone, check important facts, and protect your private information. What's the first thing you'll ask ChatGPT, or the most useful thing it has helped you with so far? Tell me in the comments. If you want clear, researched guides to AI tools and smart money, subscribe to Future Money Lab. Next up: AI image generators compared, what you can make for free, and when paying is worth it."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "CHATGPT FROM ZERO",
+   "line2": "BEGINNER GUIDE 2026",
+   "tag": "Free vs $8 vs $20"
+  },
+  "b": {
+   "big": "44% USE IT",
+   "line2": "START HERE",
+   "tag": "ChatGPT for beginners"
+  }
+ },
+ "youtube": {
+  "title": "ChatGPT for Complete Beginners: The 2026 Guide (Step by Step)",
+  "summary": "New to ChatGPT? This beginner guide starts from zero: what ChatGPT is, how to start for free, what the Free, Go, Plus and Pro plans cost and add (and which ones may show ads), a simple 4-part prompt formula (task, context, format, tone) with a weak vs strong example, 5 useful things to try first, 4 beginner mistakes to avoid, how Temporary Chat protects your privacy, and how ChatGPT compares with Gemini, Copilot, Meta AI and Claude by usage. Checked December 2026.",
+  "details": "Facts mentioned (checked December 2026):\n- 44% of U.S. adults say they ever use ChatGPT, up from 18% in 2023 (Pew Research Center, survey of 5,119 U.S. adults, Feb 17-23, 2026). Other chatbots: Gemini 24%, Copilot 17%, Meta AI 14%, Grok 8%, Claude 6%.\n- ChatGPT was 'on the verge of 1 billion weekly active users', based on figures OpenAI shared internally as reported by The Information (The Next Web, July 29, 2026).\n- OpenAI, Introducing ChatGPT Go (Jan 16, 2026): Go $8 USD/month (US price; localized in some markets) with 10x more messages, file uploads and image creation than the free tier; Plus $20/month; Pro $200/month. OpenAI planned to test ads in the free tier and Go in the US; Plus, Pro, Business and Enterprise remain ad-free.\n- MacRumors (Jan 16, 2026): ads at the bottom of answers, labeled, and not shown in conversations about health, mental health or politics.\n- A third-party pricing review (The AI Career Lab, Nov 2026) still lists Go at $8 and Plus at $20; it lists Pro in several tiers. Check chatgpt.com/pricing for current prices.\n- OpenAI Help Center, prompt engineering best practices: be clear and specific, provide enough context, describe the tone, refine iteratively.\n- OpenAI Help Center, Temporary Chat: stays out of chat history, not used to improve models while temporary, does not create or update memories; OpenAI may keep a copy for up to 30 days for safety purposes.\n- The 4-part prompt formula, the plan rule of thumb and the landlord example are our own suggestions, not measured results.",
+  "sources": [
+   {
+    "name": "Pew Research Center: Americans report using ChatGPT far more than other chatbots (Jun 2026)",
+    "url": "https://www.pewresearch.org/chart/americans-report-using-chatgpt-far-more-than-other-chatbots/"
+   },
+   {
+    "name": "Pew Research Center: Americans and AI 2026 (Jun 2026)",
+    "url": "https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026/"
+   },
+   {
+    "name": "The Next Web: OpenAI hit its billion-user goal, just seven months late (Jul 2026)",
+    "url": "https://thenextweb.com/news/chatgpt-1-billion-weekly-active-users-openai-target"
+   },
+   {
+    "name": "OpenAI: Introducing ChatGPT Go (Jan 2026)",
+    "url": "https://openai.com/index/introducing-chatgpt-go"
+   },
+   {
+    "name": "MacRumors: ChatGPT introduces lower-priced subscription tier, ads coming soon (Jan 2026)",
+    "url": "https://www.macrumors.com/2026/01/16/chatgpt-go-now-available-worldwide/"
+   },
+   {
+    "name": "The AI Career Lab: ChatGPT Go vs Plus vs Pro (Nov 2026)",
+    "url": "https://theaicareerlab.com/blog/chatgpt-go-vs-plus-vs-pro"
+   },
+   {
+    "name": "OpenAI Help: Prompt engineering best practices for ChatGPT",
+    "url": "https://help-lb.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt"
+   },
+   {
+    "name": "OpenAI Help: Temporary Chat",
+    "url": "https://help.openai.com/en/articles/8914046-chatgpt-temporary-chat"
+   }
+  ],
+  "tags": [
+   "chatgpt for beginners",
+   "how to use chatgpt",
+   "chatgpt tutorial",
+   "chatgpt 2026",
+   "chatgpt free vs plus",
+   "chatgpt go",
+   "chatgpt prompts for beginners",
+   "prompt formula",
+   "chatgpt privacy",
+   "ai tools for beginners",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#ChatGPT",
+   "#AItools",
+   "#AIforBeginners"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s06"
+   ],
+   "headline": "The 4-part formula for better ChatGPT answers",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s04"
+   ],
+   "headline": "Do you need to pay for ChatGPT?",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s10"
+   ],
+   "headline": "The ChatGPT privacy setting to know",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 456131662,
+  "publishAt": "2026-12-15T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 456131833,
+   "publishAt": "2026-12-15T02:45:00+05:00",
+   "title": "The 4-part formula for better ChatGPT answers #Shorts"
+  },
+  {
+   "postId": 456131851,
+   "publishAt": "2026-12-15T06:45:00+05:00",
+   "title": "Do you need to pay for ChatGPT? #Shorts"
+  },
+  {
+   "postId": 456131865,
+   "publishAt": "2026-12-15T21:15:00+05:00",
+   "title": "The ChatGPT privacy setting to know #Shorts"
+  }
+ ]
+}
