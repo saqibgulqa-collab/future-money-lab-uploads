@@ -1,7 +1,7 @@
 {
  "id": "E38",
  "num": 36,
- "status": "draft",
+ "status": "scheduled",
  "pillar": "B",
  "title": "How Amazon Makes Money",
  "music": "music_759.mp3",
@@ -373,7 +373,7 @@
    "id": "s09",
    "kind": "compare",
    "chapter": "The big bet",
-   "chapterTitle": "The $200 billion AI bet",
+   "chapterTitle": "The $220 billion AI bet",
    "broll": [
     "47214",
     "46990"
@@ -578,5 +578,23 @@
    "headline": "Amazon's hidden $68 billion business",
    "cta": "Full video on our channel"
   }
- ]
+ ],
+ "metricool": {
+  "postId": 458939949,
+  "publishAt": "2026-12-16T00:15:00+05:00",
+  "shortPosts": [
+   {
+    "postId": 458939973,
+    "publishAt": "2026-12-16T02:45:00+05:00"
+   },
+   {
+    "postId": 458939988,
+    "publishAt": "2026-12-16T06:45:00+05:00"
+   },
+   {
+    "postId": 458940029,
+    "publishAt": "2026-12-16T21:15:00+05:00"
+   }
+  ]
+ }
 }
