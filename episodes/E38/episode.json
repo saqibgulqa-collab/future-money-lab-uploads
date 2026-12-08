@@ -1,0 +1,582 @@
+{
+ "id": "E38",
+ "num": 36,
+ "status": "draft",
+ "pillar": "B",
+ "title": "How Amazon Makes Money",
+ "music": "music_759.mp3",
+ "thumbnail": {
+  "a": {
+   "big": "WHERE $100 GOES",
+   "line2": "AMAZON, EXPLAINED",
+   "tag": "Business model breakdown"
+  },
+  "b": {
+   "big": "18% OF SALES",
+   "line2": "57% OF PROFIT",
+   "tag": "Amazon 2025: the AWS story"
+  }
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "Amazon",
+   "chapterTitle": "Intro: $2 billion of sales a day",
+   "broll": [
+    "41541",
+    "18302"
+   ],
+   "badge": "Amazon net sales, 2025",
+   "numberValue": 717,
+   "prefix": "$",
+   "unit": "B",
+   "sub": "Amazon 2025 annual report (Form 10-K)",
+   "big": {
+    "at": "seven"
+   },
+   "chips": [
+    {
+     "text": "≈ $1.96B in sales a day",
+     "at": "two"
+    },
+    {
+     "text": "Operating profit: $80B",
+     "at": "eighty"
+    }
+   ],
+   "text": "Amazon took in seven hundred seventeen billion dollars in sales in twenty twenty five. That's almost two billion dollars every single day. Its operating profit was about eighty billion dollars. But here's the twist: the online store you know best is not where most of that profit comes from. In this video, I'll break down Amazon's own numbers: where every hundred dollars comes from, the three quiet businesses that do the heavy lifting, where every hundred dollars goes, and the giant bet Amazon is making right now."
+  },
+  {
+   "id": "s02",
+   "kind": "hero",
+   "chapter": "The model",
+   "chapterTitle": "The business model in one sentence",
+   "broll": [
+    "4915",
+    "4908"
+   ],
+   "badge": "The model in one sentence",
+   "title": "A store, a landlord, an ad agency and a cloud",
+   "sub": "Four businesses wearing one logo",
+   "accent": [
+    1,
+    3,
+    5,
+    6,
+    9
+   ],
+   "text": "Here's Amazon in one sentence. It's a store, a landlord, an ad agency and a cloud company, all wearing one logo. The store sells products Amazon buys itself. The landlord part rents that store to millions of other sellers and charges them fees. The ad agency sells space on the busiest shopping site in the world. And the cloud, Amazon Web Services, rents computing power to other companies. Each part feeds the others. Let's put real numbers on every one."
+  },
+  {
+   "id": "s03",
+   "kind": "pricelist",
+   "chapter": "Where money comes from",
+   "chapterTitle": "Where every $100 comes from",
+   "broll": [
+    "47214",
+    "4907"
+   ],
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Online stores (Amazon's own sales)",
+     "value": "$38",
+     "num": 38,
+     "at": "online"
+    },
+    {
+     "label": "Third-party seller services",
+     "value": "$24",
+     "num": 24,
+     "at": "sellers"
+    },
+    {
+     "label": "AWS (cloud)",
+     "value": "$18",
+     "num": 18,
+     "at": "cloud"
+    },
+    {
+     "label": "Advertising",
+     "value": "$10",
+     "num": 10,
+     "at": "advertising"
+    },
+    {
+     "label": "Subscriptions (Prime & more)",
+     "value": "$7",
+     "num": 7,
+     "at": "subscriptions"
+    },
+    {
+     "label": "Physical stores (Whole Foods etc.)",
+     "value": "$3",
+     "num": 3,
+     "at": "physical"
+    }
+   ],
+   "total": {
+    "label": "Per $100 of net sales, 2025",
+    "yearly": {
+     "text": "Online stores: $269.3B",
+     "at": "two",
+     "tone": "accent"
+    },
+    "callout": {
+     "text": "Only 38% is Amazon selling its own goods",
+     "at": "less"
+    }
+   },
+   "text": "Where does Amazon's money come from? Out of every hundred dollars in twenty twenty five, about thirty eight dollars came from online stores, meaning products Amazon sells itself. That's two hundred sixty nine billion dollars. Twenty four dollars came from fees paid by other sellers. Eighteen dollars came from the cloud. Ten dollars from advertising. Seven from subscriptions like Prime. And about three from physical stores, like Whole Foods. So less than forty percent is Amazon selling its own goods. The rest is services."
+  },
+  {
+   "id": "s04",
+   "kind": "cards",
+   "chapter": "The landlord",
+   "chapterTitle": "Third-party sellers: Amazon the landlord",
+   "broll": [
+    "4806",
+    "45923"
+   ],
+   "items": [
+    {
+     "title": "Seller services, 2025",
+     "value": "$172.2B",
+     "sub": "up 10% from $156.1B",
+     "at": "hundred"
+    },
+    {
+     "title": "Share of sales",
+     "value": "24%",
+     "sub": "about $1 in every $4",
+     "at": "quarter"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Commissions",
+     "at": "commission"
+    },
+    {
+     "text": "Fulfillment fees",
+     "at": "fulfillment"
+    },
+    {
+     "text": "Shipping fees",
+     "at": "shipping"
+    }
+   ],
+   "footer": {
+    "text": "Other people's products, Amazon's toll road",
+    "at": "risk"
+   },
+   "text": "Let's start with the landlord. When you buy from another seller on Amazon, Amazon usually takes a commission. If that seller also pays Amazon to store, pack and ship the order, Amazon earns fulfillment and shipping fees too. In twenty twenty five, these seller services brought in one hundred seventy two billion dollars, up ten percent. That's about a quarter of all Amazon sales. And Amazon doesn't have to buy that inventory or carry the risk of unsold products. The sellers do."
+  },
+  {
+   "id": "s05",
+   "kind": "stat",
+   "chapter": "Ads",
+   "chapterTitle": "Advertising: the $68 billion business",
+   "broll": [
+    "42664",
+    "9607"
+   ],
+   "badge": "Amazon advertising revenue, 2025",
+   "numberValue": 68.6,
+   "prefix": "$",
+   "unit": "B",
+   "sub": "Up 22% from $56.2B in 2024 (Amazon 10-K)",
+   "big": {
+    "at": "sixty"
+   },
+   "chips": [
+    {
+     "text": "Sponsored products in search",
+     "at": "sponsored"
+    },
+    {
+     "text": "Ads on Prime Video",
+     "at": "video"
+    },
+    {
+     "text": "Buyers ready to purchase",
+     "at": "ready"
+    }
+   ],
+   "text": "Now the ad agency, the business many people don't realize Amazon has. In twenty twenty five, advertising brought in sixty eight point six billion dollars, up twenty two percent in one year. Those are the sponsored products you see at the top of your search results, plus ads in places like Prime Video. Why do brands pay so much? Because someone searching on Amazon is often ready to buy right now. A click there is worth more than a random view on a social feed."
+  },
+  {
+   "id": "s06",
+   "kind": "cards",
+   "chapter": "Subscriptions",
+   "chapterTitle": "Prime and subscriptions",
+   "broll": [
+    "4915",
+    "18296"
+   ],
+   "items": [
+    {
+     "title": "Subscriptions, 2025",
+     "value": "$49.6B",
+     "sub": "up 12% from $44.4B",
+     "at": "forty"
+    },
+    {
+     "title": "Per $100 of sales",
+     "value": "$7",
+     "sub": "steady, recurring money",
+     "at": "seven"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Prime memberships",
+     "at": "prime"
+    },
+    {
+     "text": "Video",
+     "at": "video"
+    },
+    {
+     "text": "Music",
+     "at": "music"
+    },
+    {
+     "text": "Audiobooks & ebooks",
+     "at": "audiobooks"
+    }
+   ],
+   "footer": {
+    "text": "Members who come back again and again",
+    "at": "habit"
+   },
+   "text": "Next, subscriptions. Amazon's annual report says this line includes annual and monthly Prime fees, plus digital video, music, audiobooks, ebooks and other subscriptions. In twenty twenty five, it reached forty nine point six billion dollars, up about twelve percent. That's only seven dollars out of every hundred, but it matters more than it looks. A Prime member has already paid for fast shipping, so checking Amazon first becomes a habit. That habit is what makes the store, the sellers and the ads all work."
+  },
+  {
+   "id": "s07",
+   "kind": "compare",
+   "chapter": "The cloud",
+   "chapterTitle": "AWS: 18% of sales, 57% of profit",
+   "broll": [
+    "1730",
+    "221"
+   ],
+   "cards": [
+    {
+     "title": "Sales",
+     "sub": "AWS: 18% of $716.9B",
+     "at": "eighteen"
+    },
+    {
+     "title": "Profit",
+     "sub": "AWS: $45.6B of $80.0B",
+     "at": "fifty"
+    }
+   ],
+   "big": {
+    "value": "57%",
+    "sub": "of operating profit",
+    "at": "fifty"
+   },
+   "bars": [
+    {
+     "label": "North America margin",
+     "value": "6.9%",
+     "fill": 0.19,
+     "tone": "accent",
+     "at": "north"
+    },
+    {
+     "label": "International margin",
+     "value": "2.9%",
+     "fill": 0.08,
+     "tone": "bad",
+     "at": "international"
+    },
+    {
+     "label": "AWS margin",
+     "value": "35.4%",
+     "fill": 1.0,
+     "tone": "good",
+     "at": "thirty"
+    }
+   ],
+   "footer": {
+    "text": "Operating margin by segment, 2025",
+    "at": "cents"
+   },
+   "text": "And now the cloud, which is the real profit engine. Amazon Web Services rents servers, storage and AI tools to other companies. In twenty twenty five, it was only eighteen percent of Amazon's sales. But it earned forty five point six billion dollars in operating income, about fifty seven percent of Amazon's total. Look at the margins. The North America segment kept about seven cents of every dollar as operating profit. International kept about three cents. AWS kept about thirty five cents."
+  },
+  {
+   "id": "s08",
+   "kind": "pricelist",
+   "chapter": "Where money goes",
+   "chapterTitle": "Where every $100 goes",
+   "broll": [
+    "9330",
+    "45923"
+   ],
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Cost of sales (products, shipping)",
+     "value": "$50",
+     "num": 50,
+     "at": "cost"
+    },
+    {
+     "label": "Fulfillment (warehouses)",
+     "value": "$15",
+     "num": 15,
+     "at": "fulfillment"
+    },
+    {
+     "label": "Technology & infrastructure",
+     "value": "$15",
+     "num": 15,
+     "at": "technology"
+    },
+    {
+     "label": "Sales & marketing",
+     "value": "$7",
+     "num": 7,
+     "at": "marketing"
+    },
+    {
+     "label": "Admin & other",
+     "value": "$2",
+     "num": 2,
+     "at": "admin"
+    },
+    {
+     "label": "Operating profit",
+     "value": "$11",
+     "num": 11,
+     "at": "left"
+    }
+   ],
+   "total": {
+    "label": "Per $100 of net sales, 2025",
+    "yearly": {
+     "text": "Fulfillment: $109.1B",
+     "at": "one"
+    },
+    "callout": {
+     "text": "Tech & infrastructure up 23%",
+     "at": "twenty"
+    }
+   },
+   "text": "So where does every hundred dollars go? About fifty dollars is cost of sales, mostly the products Amazon sells and shipping. Fifteen dollars goes to fulfillment, the warehouses and people who pick and pack your orders, one hundred nine billion dollars in total. Another fifteen dollars goes to technology and infrastructure, which grew twenty three percent. About seven dollars goes to sales and marketing, two to admin and other costs. That leaves roughly eleven dollars of operating profit from every hundred."
+  },
+  {
+   "id": "s09",
+   "kind": "compare",
+   "chapter": "The big bet",
+   "chapterTitle": "The $200 billion AI bet",
+   "broll": [
+    "47214",
+    "46990"
+   ],
+   "cards": [
+    {
+     "title": "Cash in",
+     "sub": "from operations",
+     "at": "operations"
+    },
+    {
+     "title": "Cash out",
+     "sub": "data centers, chips",
+     "at": "spent"
+    }
+   ],
+   "big": {
+    "value": "$11.2B",
+    "sub": "free cash flow, 2025",
+    "at": "free"
+   },
+   "bars": [
+    {
+     "label": "Operating cash flow",
+     "value": "$139.5B",
+     "fill": 1.0,
+     "tone": "accent",
+     "at": "hundred"
+    },
+    {
+     "label": "Net capital spending",
+     "value": "$128.3B",
+     "fill": 0.92,
+     "tone": "bad",
+     "at": "spent"
+    },
+    {
+     "label": "Free cash flow (2024: $38.2B)",
+     "value": "$11.2B",
+     "fill": 0.08,
+     "tone": "good",
+     "at": "free"
+    }
+   ],
+   "footer": {
+    "text": "2026 plan: about $220B of capital spending",
+    "at": "twenty"
+   },
+   "text": "Here's the part that surprises people. Amazon's operations brought in one hundred thirty nine point five billion dollars in cash last year. But it spent one hundred twenty eight billion dollars on property and equipment, much of it data centers and chips for AI. That left free cash flow of only eleven point two billion dollars, down from thirty eight billion. And it's going further. In October, Amazon said it expects about two hundred twenty billion dollars of capital spending in twenty twenty six."
+  },
+  {
+   "id": "s10",
+   "kind": "stat",
+   "chapter": "Latest numbers",
+   "chapterTitle": "Q3 2026: is the bet paying off?",
+   "broll": [
+    "5461",
+    "47793"
+   ],
+   "badge": "AWS sales growth, Q3 2026",
+   "numberValue": 39,
+   "unit": "%",
+   "sub": "AWS: $46.0B in the quarter (Amazon, Oct 29, 2026)",
+   "big": {
+    "at": "thirty"
+   },
+   "chips": [
+    {
+     "text": "Operating margin 13.9%, a record",
+     "at": "record"
+    },
+    {
+     "text": "Free cash flow (12 mo): −$42.4B",
+     "at": "negative"
+    }
+   ],
+   "text": "So is the bet paying off? Amazon's latest results, for the quarter that ended in September twenty twenty six, show the first signs. Total sales were two hundred two billion dollars, up twelve percent. AWS sales jumped thirty nine percent to forty six billion dollars, its fastest growth in nearly five years. Amazon's operating margin hit thirteen point nine percent, a company record. But over the last twelve months, free cash flow turned negative, at minus forty two billion dollars. The spending is running ahead of the payoff."
+  },
+  {
+   "id": "s11",
+   "kind": "questions",
+   "chapter": "Risks",
+   "chapterTitle": "The risks to watch",
+   "broll": [
+    "221",
+    "47796"
+   ],
+   "items": [
+    {
+     "text": "$220B of spending before the payoff",
+     "at": "spending"
+    },
+    {
+     "text": "Most profit from one segment: AWS",
+     "at": "most"
+    },
+    {
+     "text": "Thin retail margins: 3 to 7 cents",
+     "at": "thin"
+    },
+    {
+     "text": "Ad growth can swing quarter to quarter",
+     "at": "advertising"
+    }
+   ],
+   "footer": {
+    "text": "Education, not a stock tip",
+    "at": "education",
+    "tone": "bad"
+   },
+   "text": "Of course, there are real risks to watch. First, the spending. Two hundred twenty billion dollars a year only works if AI demand keeps growing. Second, concentration. Most of Amazon's profit comes from one segment, AWS. Third, the stores still run on thin margins, about three to seven cents per dollar. And fourth, advertising growth can swing. In the latest quarter it grew about twelve percent excluding currency, partly because Prime Day moved. Remember, this is education about how a business works, not a stock tip."
+  },
+  {
+   "id": "s12",
+   "kind": "verdict",
+   "chapterTitle": "The big idea",
+   "broll": [
+    "26923",
+    "50759"
+   ],
+   "badge": "The big idea",
+   "title": "Build the road",
+   "sub": "Then charge everyone who uses it.",
+   "text": "So here's the big idea. Amazon's real trick is building something huge, like a store, a delivery network or a data center, and then letting other people pay to use it. Sellers pay to use the store and the warehouses. Brands pay to reach the shoppers. Companies pay to use the servers. And the same lesson works at any size: once you've built something useful, ask who else would pay to use it."
+  },
+  {
+   "id": "s13",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "42653",
+    "41541"
+   ],
+   "title": "Follow the money",
+   "accent": [
+    2
+   ],
+   "next": "AI Image Generators Compared: Free vs Paid in 2026",
+   "text": "So, to recap. Amazon took in seven hundred seventeen billion dollars in twenty twenty five. Only thirty eight dollars of every hundred came from selling its own products, and the cloud, at eighteen percent of sales, earned fifty seven percent of the operating profit. Did you know Amazon was this big in ads and cloud? Tell me in the comments. If you like seeing how big companies really make money, subscribe to Future Money Lab. Next up: AI image generators compared, free versus paid."
+  }
+ ],
+ "youtube": {
+  "title": "How Amazon Makes Money: Where Every $100 Goes (2026)",
+  "summary": "How does Amazon make money? A plain-English breakdown of Amazon's 2025 annual report and its latest quarterly results: where every $100 of sales comes from (online stores, third-party seller fees, AWS, advertising, Prime and subscriptions, physical stores), why AWS is only 18% of sales but about 57% of operating profit, the $68.6 billion ad business, where every $100 goes, the $220 billion AI spending bet, and the risks to watch. All numbers come from Amazon's own filings and releases.",
+  "details": "Numbers mentioned (checked December 2026):\n- 2025 (year ended Dec 31, 2025): net sales $716.9B vs $638.0B in 2024 (+12%); operating income $80.0B vs $68.6B (Amazon Q4 2025 results release; Form 10-K).\n- Net sales by group, 2025 vs 2024: online stores $269.3B vs $247.0B; physical stores $22.6B vs $21.2B; third-party seller services $172.2B vs $156.1B; advertising services $68.6B vs $56.2B; subscription services $49.6B vs $44.4B; AWS $128.7B vs $107.6B; other $5.9B (Form 10-K, Note 10).\n- Segment operating income, 2025: North America $29.6B on $426.3B sales; International $4.75B on $161.9B; AWS $45.6B on $128.7B (Q4 2025 results release).\n- Operating expenses, 2025: cost of sales $356.4B; fulfillment $109.1B; technology and infrastructure $108.5B (2024: $88.5B); sales and marketing $47.1B; general and administrative $11.2B; other operating expense $4.6B (same).\n- Cash, 2025: operating cash flow $139.5B; purchases of property and equipment net of proceeds and incentives $128.3B; free cash flow $11.2B vs $38.2B in 2024 (same).\n- Q3 2026 (quarter ended Sep 30, 2026): net sales $201.9B (+12%); AWS $46.0B (+39%); operating income $28.1B, operating margin 13.9% (Amazon's highest ever); trailing-12-month free cash flow -$42.4B; expected 2026 cash capex about $220B; advertising growth 12% excluding FX, affected by Prime Day timing (Amazon Q3 2026 results, Oct 29, 2026).\n- Our calculations: '$1.96B a day' = $716.9B / 365; 'per $100' splits = each line divided by total net sales, rounded (other revenue, under $1, not shown); AWS share of operating income = $45.6B / $80.0B ≈ 57%; segment margins = segment operating income / segment net sales.\n- This video does not recommend buying or selling any stock.",
+  "sources": [
+   {
+    "name": "Amazon Form 10-K for 2025 (filed Feb 2026)",
+    "url": "https://fortune.com/company-assets/1491/quartr/annual-report-10-k-437c2-2026-02-06-11-24-02.pdf"
+   },
+   {
+    "name": "Amazon.com Announces Fourth Quarter Results (Feb 5, 2026)",
+    "url": "https://www.nasdaq.com/press-release/amazoncom-announces-fourth-quarter-results-2026-02-05"
+   },
+   {
+    "name": "About Amazon: Q3 2026 earnings (Oct 29, 2026)",
+    "url": "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report"
+   },
+   {
+    "name": "Marketing Dive: Amazon annual ad revenue passes $68B",
+    "url": "https://www.marketingdive.com/news/amazon-annual-ad-revenue-passes-68b-boosted-by-full-funnel-strategy/811569/"
+   }
+  ],
+  "tags": [
+   "how Amazon makes money",
+   "Amazon business model",
+   "Amazon earnings 2026",
+   "AWS revenue",
+   "Amazon advertising revenue",
+   "Amazon Prime revenue",
+   "Amazon 10-K explained",
+   "business model breakdown",
+   "how companies make money",
+   "Amazon capex AI",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#Amazon",
+   "#business",
+   "#investing"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s07"
+   ],
+   "headline": "Amazon's real profit engine isn't the store",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s03"
+   ],
+   "headline": "Where Amazon's money really comes from",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s05"
+   ],
+   "headline": "Amazon's hidden $68 billion business",
+   "cta": "Full video on our channel"
+  }
+ ]
+}
