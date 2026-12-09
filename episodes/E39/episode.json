@@ -1,0 +1,580 @@
+{
+ "id": "E39",
+ "num": 44,
+ "status": "scheduled",
+ "pillar": "A",
+ "title": "AI Image Generators Compared: Free vs Paid in 2026",
+ "music": "music_744.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "24% use it",
+   "chapterTitle": "Intro: only 24% use AI for images",
+   "broll": [
+    "4907",
+    "41541"
+   ],
+   "badge": "U.S. adults who use AI to create or edit images or videos",
+   "numberValue": 24,
+   "unit": "%",
+   "sub": "Pew Research survey, Feb 2026 (via PetaPixel)",
+   "big": {
+    "at": "twenty"
+   },
+   "chips": [
+    {
+     "text": "Chatbots: about 1 in 2",
+     "at": "half"
+    },
+    {
+     "text": "Images: fewer than 1 in 4",
+     "at": "fewer"
+    }
+   ],
+   "text": "In a Pew Research survey from February twenty twenty six, only twenty four percent of American adults said they use AI to create or edit images or videos. Compare that with chatbots, which about half of adults now use. So most people have never made an AI image, and fewer than one in four have. If you're one of them, the first question is simple: do you need to pay? In this video, I compared four popular image generators, their free options, their paid plans, the hidden limits, and the rules about using the images, so you can pick the right one."
+  },
+  {
+   "id": "s02",
+   "kind": "rows",
+   "chapter": "The 4 tools",
+   "chapterTitle": "The four tools and what I compared",
+   "broll": [
+    "221",
+    "4915"
+   ],
+   "items": [
+    {
+     "name": "ChatGPT",
+     "desc": "Images inside the chatbot you may already use",
+     "at": "chatgpt"
+    },
+    {
+     "name": "Google Gemini",
+     "desc": "Nano Banana image model, free in the app",
+     "at": "gemini"
+    },
+    {
+     "name": "Adobe Firefly",
+     "desc": "Credit-based, built for commercial work",
+     "at": "firefly"
+    },
+    {
+     "name": "Midjourney",
+     "desc": "Paid only, known for artistic style",
+     "at": "midjourney"
+    }
+   ],
+   "footer": {
+    "text": "Compared: free access, price, limits, usage rules",
+    "at": "four",
+    "tone": "accent"
+   },
+   "text": "Here are the four I looked at. ChatGPT, which makes images right inside the chatbot many people already use. Google Gemini, with its image model called Nano Banana. Adobe Firefly, which runs on credits and is built with commercial work in mind. And Midjourney, a paid service known for its artistic look. For each one, I checked four things: what you get for free, what the cheapest paid plan costs, what limits apply, and what the rules say about using your images. All prices here were checked in December twenty twenty six, and they change often."
+  },
+  {
+   "id": "s03",
+   "kind": "cards",
+   "chapter": "ChatGPT",
+   "chapterTitle": "ChatGPT: free images, but limits are not published",
+   "broll": [
+    "4907",
+    "1730"
+   ],
+   "items": [
+    {
+     "title": "Free plan",
+     "value": "$0",
+     "sub": "images included, with limits",
+     "at": "free"
+    },
+    {
+     "title": "ChatGPT Go",
+     "value": "$8/mo",
+     "sub": "more image creation",
+     "at": "eight"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Exact limits not public",
+     "at": "exact"
+    },
+    {
+     "text": "Weekly limit on free",
+     "at": "weekly"
+    },
+    {
+     "text": "Ask in plain English",
+     "at": "describe"
+    }
+   ],
+   "text": "Let's start with ChatGPT. Image generation is part of the free plan, but it has limits. According to Engadget in August twenty twenty six, free users now get a single weekly limit, and OpenAI doesn't share exact limits publicly. So you can't plan around a fixed number. If you want more, OpenAI's Go plan is eight dollars a month in the US, and when it launched, OpenAI said it gives ten times more image creation than the free tier. The big strength here is ease: you just describe what you want in plain English, then ask for changes in the same chat."
+  },
+  {
+   "id": "s04",
+   "kind": "cards",
+   "chapter": "Gemini",
+   "chapterTitle": "Google Gemini: free quotas that can change",
+   "broll": [
+    "4915",
+    "221"
+   ],
+   "items": [
+    {
+     "title": "Free in Gemini app",
+     "value": "$0",
+     "sub": "limited quotas",
+     "at": "free"
+    },
+    {
+     "title": "Personalized images",
+     "value": "Free",
+     "sub": "eligible US users, June 2026",
+     "at": "june"
+    },
+    {
+     "title": "Workspace (typical)",
+     "value": "30/mo",
+     "sub": "Nano Banana in Slides, Docs, Vids",
+     "at": "thirty"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Falls back to older model",
+     "at": "fall"
+    },
+    {
+     "text": "Caps can change anytime",
+     "at": "change"
+    }
+   ],
+   "text": "Next, Google Gemini. You can make images for free in the Gemini app with Nano Banana. In June twenty twenty six, The Next Web reported that Google made personalized image generation free for eligible US users, but free users get limited quotas, then fall back to the original Nano Banana model. Google's own help page for work accounts lists a typical limit of thirty uses a month in Slides, Docs and Vids. And for personal accounts, Google says access varies and may change at any time. So Gemini is a great free option, just don't build a business on a quota that can shrink."
+  },
+  {
+   "id": "s05",
+   "kind": "cards",
+   "chapter": "Firefly prices",
+   "chapterTitle": "Adobe Firefly plans and credits",
+   "broll": [
+    "42664",
+    "46990"
+   ],
+   "items": [
+    {
+     "title": "Firefly Free",
+     "value": "$0",
+     "sub": "limited daily generations",
+     "at": "free"
+    },
+    {
+     "title": "Standard",
+     "value": "$9.99",
+     "sub": "2,000 credits / mo",
+     "at": "standard"
+    },
+    {
+     "title": "Pro",
+     "value": "$19.99",
+     "sub": "4,000 credits / mo",
+     "at": "pro"
+    },
+    {
+     "title": "Pro Plus",
+     "value": "$49.99",
+     "sub": "10,000 credits / mo",
+     "at": "plus"
+    }
+   ],
+   "text": "Now Adobe Firefly, which works on credits. The free plan gives you a limited number of free daily generations. Firefly Standard is nine ninety nine a month for two thousand credits, Pro is nineteen ninety nine for four thousand, and Pro Plus is forty nine ninety nine for ten thousand. Adobe says Standard is enough for up to four hundred images. One catch from Adobe's credits FAQ: unused credits do not roll over to the next month. So buy the plan for the month you actually have, not the month you hope for.",
+   "chips": [
+    {
+     "text": "Standard: up to 400 images",
+     "at": "four",
+     "nth": 1
+    },
+    {
+     "text": "Credits don't roll over",
+     "at": "roll"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "compare",
+   "chapter": "Credit math",
+   "chapterTitle": "How Firefly credits really get spent",
+   "broll": [
+    "47214",
+    "4806"
+   ],
+   "cards": [
+    {
+     "title": "Standard feature",
+     "sub": "1 credit per generation",
+     "at": "standard"
+    },
+    {
+     "title": "Firefly Image 5",
+     "sub": "10 credits per generation",
+     "at": "newest"
+    }
+   ],
+   "big": {
+    "value": "10x",
+    "sub": "more credits for the newest model",
+    "at": "ten"
+   },
+   "bars": [
+    {
+     "label": "2,000 credits at 1 each",
+     "value": "2,000 gens",
+     "fill": 1.0,
+     "tone": "good",
+     "at": "thousand"
+    },
+    {
+     "label": "2,000 credits at 10 each",
+     "value": "200 gens",
+     "fill": 0.1,
+     "tone": "bad",
+     "at": "hundred"
+    }
+   ],
+   "footer": {
+    "text": "Check the credit cost before you click",
+    "at": "check"
+   },
+   "text": "Here's where credits get tricky. Adobe's FAQ says most standard features cost one credit per generation, but the newest model, Firefly Image five, costs ten credits per generation. Ten times more. So two thousand credits could mean about two thousand quick generations, or only about two hundred with the newest model. That's not a bad deal, it's just how credit systems work. The tip is simple: check the credit cost shown before you click generate, especially for video, which Adobe lists at one hundred credits per second at ten eighty p."
+  },
+  {
+   "id": "s07",
+   "kind": "cards",
+   "chapter": "Midjourney prices",
+   "chapterTitle": "Midjourney plans: no free tier",
+   "broll": [
+    "1730",
+    "45923"
+   ],
+   "items": [
+    {
+     "title": "Basic",
+     "value": "$10",
+     "sub": "~3.3 fast GPU hours",
+     "at": "basic"
+    },
+    {
+     "title": "Standard",
+     "value": "$30",
+     "sub": "15 hrs + unlimited Relax",
+     "at": "standard"
+    },
+    {
+     "title": "Pro",
+     "value": "$60",
+     "sub": "30 hrs + Stealth Mode",
+     "at": "pro"
+    },
+    {
+     "title": "Mega",
+     "value": "$120",
+     "sub": "60 hrs",
+     "at": "mega"
+    }
+   ],
+   "text": "Midjourney is different: there's no free trial on its website, so you pay from day one. According to pricing guides that checked Midjourney's own plan page this autumn, Basic is ten dollars a month with about three point three hours of fast GPU time. Standard is thirty dollars with fifteen hours plus unlimited relaxed image generation. Pro is sixty dollars with thirty hours, and Mega is one hundred twenty with sixty hours. Paying annually saves twenty percent. GPU time is how Midjourney measures usage, and a normal image uses roughly one minute of it.",
+   "chips": [
+    {
+     "text": "No free trial on the website",
+     "at": "trial"
+    },
+    {
+     "text": "Annual billing: 20% off",
+     "at": "annual"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "rows",
+   "chapter": "Midjourney rules",
+   "chapterTitle": "Midjourney rules most beginners miss",
+   "broll": [
+    "13218",
+    "42648"
+   ],
+   "items": [
+    {
+     "name": "Basic",
+     "desc": "No Relax mode: fast hours run out",
+     "at": "basic"
+    },
+    {
+     "name": "Standard",
+     "desc": "Unlimited Relax images (slower queue)",
+     "at": "standard"
+    },
+    {
+     "name": "Stealth",
+     "desc": "Private images only on Pro and Mega",
+     "at": "private"
+    },
+    {
+     "name": "$1M rule",
+     "desc": "Big companies must use Pro or Mega",
+     "at": "million"
+    }
+   ],
+   "footer": {
+    "text": "Read the plan rules, not just the price",
+    "at": "rules",
+    "tone": "bad",
+    "nth": 1
+   },
+   "text": "And there are rules most beginners miss. On Basic, there's no relax mode, so when your fast hours run out, you either wait for next month or buy more time, at about four dollars an hour. Standard adds unlimited relaxed images, which are slower but don't use up your hours. If you want to keep your images private, Stealth Mode only comes with Pro and Mega. And if your company earns more than one million dollars a year in gross revenue, Midjourney requires Pro or Mega for commercial use. Those rules matter more than the headline price."
+  },
+  {
+   "id": "s09",
+   "kind": "cards",
+   "chapter": "Cheapest paid",
+   "chapterTitle": "Side by side: the cheapest paid option",
+   "broll": [
+    "18263",
+    "9607"
+   ],
+   "items": [
+    {
+     "title": "ChatGPT Go",
+     "value": "$8",
+     "sub": "plus a full chatbot",
+     "at": "chatgpt"
+    },
+    {
+     "title": "Firefly Standard",
+     "value": "$9.99",
+     "sub": "2,000 credits",
+     "at": "firefly"
+    },
+    {
+     "title": "Midjourney Basic",
+     "value": "$10",
+     "sub": "about 3.3 fast hours",
+     "at": "midjourney"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Gemini: free first",
+     "at": "gemini"
+    },
+    {
+     "text": "All within $2 of each other",
+     "at": "within"
+    }
+   ],
+   "footer": {
+    "text": "Monthly US prices, checked Dec 2026",
+    "at": "deciding"
+   },
+   "text": "So put the cheapest paid options side by side. ChatGPT Go at eight dollars a month, which also gives you more of the full chatbot. Firefly Standard at nine ninety nine with two thousand credits. And Midjourney Basic at ten dollars with about three hours of fast time. And Gemini, where most people can start for free. The entry prices are all within two dollars of each other, so price isn't really the deciding factor. What you need the images for is. Let's turn that into a simple decision."
+  },
+  {
+   "id": "s10",
+   "kind": "steps",
+   "chapter": "Which one",
+   "chapterTitle": "A simple rule for picking one",
+   "broll": [
+    "4806",
+    "46768"
+   ],
+   "items": [
+    {
+     "text": "Just curious? Start free in ChatGPT or Gemini",
+     "at": "curious"
+    },
+    {
+     "text": "Images for work or clients? Look at Firefly",
+     "at": "client"
+    },
+    {
+     "text": "Artistic style, lots of images? Midjourney Standard",
+     "at": "artistic"
+    },
+    {
+     "text": "Hit the free limit for 2 weeks? Then pay",
+     "at": "weeks"
+    }
+   ],
+   "footer": {
+    "text": "Pay for a habit, not for curiosity",
+    "at": "habit",
+    "tone": "good"
+   },
+   "text": "Here's the rule of thumb I came up with from the comparison. If you're just curious, start free in ChatGPT or Gemini; that covers social posts, simple illustrations and fun edits. If the images are for work or clients, look at Firefly, because Adobe says its own models are trained on licensed and public domain content and the outputs are safe for commercial use. If you want an artistic style and lots of images, Midjourney Standard with unlimited relax mode is the plan to look at. And only pay once you hit the free limit regularly for two weeks. Pay for a habit, not for curiosity."
+  },
+  {
+   "id": "s11",
+   "kind": "questions",
+   "chapter": "Before you post",
+   "chapterTitle": "3 checks before you publish an AI image",
+   "broll": [
+    "45923",
+    "42653"
+   ],
+   "items": [
+    {
+     "text": "Check the usage rules of your plan",
+     "at": "rules"
+    },
+    {
+     "text": "Don't upload photos of others without consent",
+     "at": "permission"
+    },
+    {
+     "text": "Label AI images where platforms ask",
+     "at": "label"
+    }
+   ],
+   "footer": {
+    "text": "Limits and prices change: check before you buy",
+    "at": "change",
+    "tone": "accent"
+   },
+   "text": "Before you publish any AI image, three quick checks. First, the usage rules of your plan, like Midjourney's million dollar rule, or which Firefly models count as Adobe's own. Second, don't upload photos of other people without their permission, especially when a tool lets you edit real faces. Third, label AI images where a platform asks you to, because many social platforms now have an AI label setting. And remember, free limits and prices in this space change all the time, so check the official plan page right before you buy."
+  },
+  {
+   "id": "s12",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "26923",
+    "31407"
+   ],
+   "title": "Free or paid: which one?",
+   "accent": [
+    3,
+    4
+   ],
+   "next": "Is Your Data Safe? What AI Chatbots Do With Your Chats",
+   "text": "So that's the comparison: start free with ChatGPT or Gemini, look at Firefly for commercial work, Midjourney for an artistic style at volume, and pay only for a habit. Which image generator do you use, and have you ever paid for one? Tell me in the comments. If you want clear, researched guides to AI tools and smart money, subscribe to Future Money Lab. Next up: is your data safe? What AI chatbots actually do with your chats."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "FREE VS PAID",
+   "line2": "AI IMAGE TOOLS",
+   "tag": "$0 vs $8 vs $10"
+  },
+  "b": {
+   "big": "DON'T PAY YET",
+   "line2": "AI IMAGES 2026",
+   "tag": "4 tools compared"
+  }
+ },
+ "youtube": {
+  "title": "AI Image Generators Compared: Free vs Paid in 2026",
+  "summary": "Do you need to pay for an AI image generator? I compared ChatGPT, Google Gemini (Nano Banana), Adobe Firefly and Midjourney: what each gives you for free, what the cheapest paid plan costs, the hidden limits (weekly caps, quotas, credits, GPU hours) and the usage rules that matter, like Midjourney's $1M revenue rule and Stealth Mode. Then a simple rule for picking one. Prices checked December 2026.",
+  "details": "Facts mentioned (checked December 2026):\n- 24% of U.S. adults use AI to create or edit images or videos; about half use AI chatbots (Pew Research Center survey of 5,119 adults, Feb 2026, as reported by PetaPixel, Jun 25, 2026).\n- ChatGPT: image generation is limited on the free tier; free users have a single weekly limit and OpenAI doesn't share exact limits publicly; Go is $8/month (Engadget, Aug 12, 2026). OpenAI said at Go's launch it gives 10x more image creation than the free tier (OpenAI, Jan 2026).\n- Gemini: personalized Nano Banana image generation free for eligible US users; free users get limited quotas, then revert to the original Nano Banana model (The Next Web, Jun 29, 2026). Google Workspace help: typical Nano Banana limit 30 times per month in Slides, Docs, Vids; personal account promotional access varies and may change (last updated Dec 3, 2026).\n- Adobe Firefly (adobe.com plans page): Free with limited daily generations; Standard $9.99/mo, 2,000 credits (up to 400 images); Pro $19.99/mo, 4,000 credits; Pro Plus $49.99/mo, 10,000 credits. Adobe says Firefly models are trained on licensed and public domain content and outputs are safe for commercial use.\n- Adobe generative credits FAQ (updated Nov 27, 2026): credits don't roll over; most standard features 1 credit; Firefly Image 5 10 credits per generation; 1080p video 100 credits per second.\n- Midjourney (eesel.ai, edited Nov 24, 2026; DIY AI, checked against Midjourney's plan page Sep 15, 2026): Basic $10 (about 3.3 Fast GPU hours), Standard $30 (15 h, unlimited Relax images), Pro $60 (30 h, Stealth Mode), Mega $120 (60 h); annual billing 20% off; no free trial on the website; extra Fast time about $4/hour; companies with over $1M gross annual revenue must use Pro or Mega.\n- The rule of thumb for picking a tool is our own suggestion from comparing published plans, not a measured test.",
+  "sources": [
+   {
+    "name": "PetaPixel: Less than a quarter of Americans use AI to create or edit images (Jun 2026)",
+    "url": "https://petapixel.com/2026/06/25/less-than-a-quarter-of-americans-use-ai-to-create-or-edit-images/"
+   },
+   {
+    "name": "Engadget: ChatGPT, what's free in 2026 and what isn't (Aug 2026)",
+    "url": "https://www.engadget.com/2234173/chatgpt-free-features-2026/"
+   },
+   {
+    "name": "OpenAI: Introducing ChatGPT Go (Jan 2026)",
+    "url": "https://openai.com/index/introducing-chatgpt-go"
+   },
+   {
+    "name": "The Next Web: Gemini personalized image generation free for US users (Jun 2026)",
+    "url": "https://thenextweb.com/news/gemini-personalized-image-generation-free-us-users"
+   },
+   {
+    "name": "Google Workspace: Usage limits in Nano Banana (Dec 2026)",
+    "url": "https://knowledge.workspace.google.com/ai/usage-limits-nano-banana"
+   },
+   {
+    "name": "Adobe Firefly plans",
+    "url": "https://www.adobe.com/products/firefly/plans.html"
+   },
+   {
+    "name": "Adobe: Generative credits FAQ (Nov 2026)",
+    "url": "https://helpx.adobe.com/firefly/using/generative-credits-faq.html"
+   },
+   {
+    "name": "eesel.ai: Midjourney pricing in 2026 (Nov 2026)",
+    "url": "https://www.eesel.ai/en/blog/midjourney-pricing"
+   },
+   {
+    "name": "DIY AI: Midjourney pricing 2026 (Sep 2026)",
+    "url": "https://diyai.io/ai-tools/image-generation/midjourney-pricing/"
+   }
+  ],
+  "tags": [
+   "ai image generator",
+   "best ai image generator 2026",
+   "free ai image generator",
+   "midjourney pricing",
+   "adobe firefly",
+   "chatgpt image generation",
+   "gemini nano banana",
+   "midjourney vs firefly",
+   "ai art free vs paid",
+   "ai tools for beginners",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#AIArt",
+   "#AItools",
+   "#Midjourney"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s06"
+   ],
+   "headline": "The hidden 10x cost in AI image credits",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s08"
+   ],
+   "headline": "Midjourney rules most beginners miss",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s10"
+   ],
+   "headline": "Which AI image tool should you pick?",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 460417146,
+  "publishAt": "2026-12-17T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 460417333,
+   "publishAt": "2026-12-17T02:45:00+05:00",
+   "title": "The hidden 10x cost in AI image credits #Shorts"
+  },
+  {
+   "postId": 460417348,
+   "publishAt": "2026-12-17T06:45:00+05:00",
+   "title": "Midjourney rules most beginners miss #Shorts"
+  },
+  {
+   "postId": 460417369,
+   "publishAt": "2026-12-17T21:15:00+05:00",
+   "title": "Which AI image tool should you pick? #Shorts"
+  }
+ ]
+}
