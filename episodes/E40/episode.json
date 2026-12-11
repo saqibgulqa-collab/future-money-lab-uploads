@@ -1,0 +1,565 @@
+{
+ "id": "E40",
+ "num": 37,
+ "status": "scheduled",
+ "pillar": "B",
+ "title": "Rent vs Buy a Home in 2026: The Real Math (5% Rule Explained)",
+ "music": "music_759.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "$1,130 a month",
+   "chapterTitle": "Intro: buying costs $1,130 more a month",
+   "broll": [
+    "3417",
+    "18302"
+   ],
+   "badge": "Extra monthly cost of buying vs renting",
+   "numberValue": 1130,
+   "prefix": "$",
+   "unit": "",
+   "sub": "Kiplinger comparison, Oct 2026",
+   "big": {
+    "at": "thousand"
+   },
+   "chips": [
+    {
+     "text": "About $13,560 a year",
+     "at": "thirteen"
+    },
+    {
+     "text": "The payment isn't the whole story",
+     "at": "whole"
+    }
+   ],
+   "text": "Buying the typical American home right now costs about one thousand one hundred thirty dollars more per month than renting one. That's from a Kiplinger comparison published in October twenty twenty six, and it adds up to about thirteen thousand five hundred sixty dollars a year. But that monthly gap is not the whole story, because part of a mortgage payment builds wealth and rent doesn't. So in this video, I'll walk through the real math: the full monthly cost, the money you never get back, three simple rules, and how long you need to stay for buying to win."
+  },
+  {
+   "id": "s02",
+   "kind": "cards",
+   "chapter": "Today's numbers",
+   "chapterTitle": "Today's numbers: price, rate, rent",
+   "broll": [
+    "939",
+    "47214"
+   ],
+   "items": [
+    {
+     "title": "Median home",
+     "value": "$409,400",
+     "sub": "existing homes, Nov 2026 (NAR)",
+     "at": "median"
+    },
+    {
+     "title": "30-year mortgage",
+     "value": "7.21%",
+     "sub": "Freddie Mac, Dec 3, 2026",
+     "at": "seven"
+    },
+    {
+     "title": "Median rent",
+     "value": "$1,692",
+     "sub": "50 largest metros, Oct 2026",
+     "at": "rent"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Sales: slowest since 2010",
+     "at": "slowest"
+    },
+    {
+     "text": "5.2 months of supply",
+     "at": "supply"
+    }
+   ],
+   "text": "First, today's numbers, all checked in December twenty twenty six. The median existing home sold for four hundred nine thousand four hundred dollars in November, according to the National Association of Realtors, basically flat from a year ago. The average thirty year mortgage rate was seven point two one percent in Freddie Mac's December third survey. And the median asking rent in the fifty largest metros was one thousand six hundred ninety two dollars in October, per Realtor.com. Meanwhile, home sales fell to their slowest pace since twenty ten, and supply rose to five point two months, so buyers have a bit more room to negotiate."
+  },
+  {
+   "id": "s03",
+   "kind": "pricelist",
+   "chapter": "Full monthly cost",
+   "chapterTitle": "The full monthly cost of buying",
+   "broll": [
+    "15064",
+    "46990"
+   ],
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Principal + interest (7.24%)",
+     "value": "$2,276",
+     "num": 2276,
+     "at": "principal"
+    },
+    {
+     "label": "Property taxes (estimate)",
+     "value": "$348",
+     "num": 348,
+     "at": "taxes"
+    },
+    {
+     "label": "Insurance (estimate)",
+     "value": "$200",
+     "num": 200,
+     "at": "insurance"
+    },
+    {
+     "label": "Maintenance (1% rule, my addition)",
+     "value": "$348",
+     "num": 348,
+     "at": "maintenance"
+    }
+   ],
+   "total": {
+    "label": "Monthly cost to own",
+    "yearly": {
+     "text": "vs about $1,694 rent",
+     "at": "compare",
+     "tone": "accent"
+    },
+    "callout": {
+     "text": "Plus $83,500 down, up front",
+     "at": "eighty"
+    }
+   },
+   "text": "Here's the full monthly cost of buying, using Kiplinger's example: a four hundred seventeen thousand five hundred dollar home, twenty percent down, at a seven point two four percent rate. Principal and interest come to about two thousand two hundred seventy six dollars. Add property taxes of about three hundred forty eight, and insurance of about two hundred. Kiplinger left out maintenance, so I added the common one percent rule: one percent of the home's value per year, about three hundred forty eight a month. Compare that total, about three thousand one hundred seventy two dollars, with rent of about one thousand six hundred ninety four. And that's before the eighty three thousand five hundred dollar down payment."
+  },
+  {
+   "id": "s04",
+   "kind": "compare",
+   "chapter": "Where it goes",
+   "chapterTitle": "88% of year-one payments is interest",
+   "broll": [
+    "9607",
+    "45923"
+   ],
+   "cards": [
+    {
+     "title": "Interest",
+     "sub": "year 1: about $24,100",
+     "at": "roughly"
+    },
+    {
+     "title": "Principal",
+     "sub": "year 1: about $3,200",
+     "at": "only",
+     "nth": 1
+    }
+   ],
+   "big": {
+    "value": "88%",
+    "sub": "of year-one payments goes to interest",
+    "at": "eighty"
+   },
+   "bars": [
+    {
+     "label": "Interest",
+     "value": "$24,100",
+     "fill": 0.88,
+     "tone": "bad",
+     "at": "fair"
+    },
+    {
+     "label": "Principal",
+     "value": "$3,200",
+     "fill": 0.12,
+     "tone": "good",
+     "at": "rent",
+     "nth": 1
+    }
+   ],
+   "footer": {
+    "text": "Compare rent with unrecoverable costs",
+    "at": "unrecoverable",
+    "tone": "accent"
+   },
+   "text": "Isn't a mortgage payment building equity? Only partly. I ran the standard loan math on that example. In the first year, you'd pay about twenty seven thousand three hundred dollars, and roughly twenty four thousand one hundred of it is interest. Only about three thousand two hundred pays down the loan. That's about eighty eight percent interest. So the fair comparison isn't rent versus mortgage payment. It's rent versus the costs of owning you never get back: interest, property tax, insurance and maintenance. Those are often called unrecoverable costs, and they're the real price of owning."
+  },
+  {
+   "id": "s05",
+   "kind": "stat",
+   "chapter": "The 5% rule",
+   "chapterTitle": "The 5% rule, explained",
+   "broll": [
+    "4806",
+    "42648"
+   ],
+   "badge": "5% rule: break-even monthly rent for the median $409,400 home",
+   "numberValue": 1706,
+   "prefix": "$",
+   "unit": "/mo",
+   "sub": "1% tax + 1% maintenance + 3% cost of capital, divided by 12",
+   "big": {
+    "at": "seven"
+   },
+   "chips": [
+    {
+     "text": "Rent below it? Renting is cheaper",
+     "at": "less"
+    },
+    {
+     "text": "Median rent: $1,692",
+     "at": "today"
+    }
+   ],
+   "text": "A quick shortcut for rent versus buy is the five percent rule, created by portfolio manager Ben Felix. Take the home's price and multiply by five percent: roughly one percent for property tax, one percent for maintenance, and three percent for the cost of capital, meaning mortgage interest and what your down payment could earn elsewhere. Divide by twelve. For the median home at four hundred nine thousand four hundred dollars, that's about one thousand seven hundred six dollars a month. If you can rent a similar home for less, renting is the cheaper choice. Today's median rent is one thousand six hundred ninety two, almost exactly on the line."
+  },
+  {
+   "id": "s06",
+   "kind": "cards",
+   "chapter": "At 2026 rates",
+   "chapterTitle": "The 5% rule at today's rates",
+   "broll": [
+    "9330",
+    "47793"
+   ],
+   "items": [
+    {
+     "title": "Original 5% rule",
+     "value": "$1,706",
+     "sub": "3% cost of capital",
+     "at": "three"
+    },
+    {
+     "title": "If total is 6%",
+     "value": "$2,047",
+     "sub": "break-even rent / mo",
+     "at": "six"
+    },
+    {
+     "title": "If total is 7%",
+     "value": "$2,388",
+     "sub": "break-even rent / mo",
+     "at": "seven",
+     "nth": 1
+    }
+   ],
+   "chips": [
+    {
+     "text": "My what-if, not a forecast",
+     "at": "forecast"
+    },
+    {
+     "text": "Median rent: $1,692",
+     "at": "median"
+    }
+   ],
+   "text": "There's a catch. That three percent cost of capital comes from a time of much lower rates, as the explainer I read points out. With mortgages above seven percent, it's fair to ask what happens if your cost of capital is higher. At six percent in total, the break-even rent for the median home becomes about two thousand forty seven dollars a month. At seven percent, about two thousand three hundred eighty eight. Both are well above the median rent. These are my what-if numbers, not a forecast, but they show why renting looks cheaper in so many places right now."
+  },
+  {
+   "id": "s07",
+   "kind": "cards",
+   "chapter": "Price-to-rent",
+   "chapterTitle": "The price-to-rent ratio",
+   "broll": [
+    "46990",
+    "4907"
+   ],
+   "items": [
+    {
+     "title": "Under 15",
+     "value": "Lean buy",
+     "sub": "price / yearly rent",
+     "at": "fifteen"
+    },
+    {
+     "title": "20 or more",
+     "value": "Lean rent",
+     "sub": "Rocket Mortgage guide",
+     "at": "twenty"
+    },
+    {
+     "title": "U.S. today",
+     "value": "≈ 20.2",
+     "sub": "$409,400 / ($1,692 × 12)",
+     "at": "gives"
+    }
+   ],
+   "chips": [
+    {
+     "text": "San Jose ≈ 39",
+     "at": "san"
+    },
+    {
+     "text": "Detroit ≈ 7.6",
+     "at": "detroit"
+    }
+   ],
+   "text": "One more quick check is the price to rent ratio. Divide the home price by one year of rent. Rocket Mortgage's guide says under fifteen tends to favor buying, and around twenty or more tends to favor renting. Using today's national medians, four hundred nine thousand four hundred divided by twelve months of one thousand six hundred ninety two dollars gives about twenty point two. So nationally, we're right at the line where renting starts to look better. But look how wide the range is: Rocket's examples put San Jose near thirty nine, and Detroit near seven point six."
+  },
+  {
+   "id": "s08",
+   "kind": "stat",
+   "chapter": "It's local",
+   "chapterTitle": "Why your zip code matters most",
+   "broll": [
+    "3417",
+    "41541"
+   ],
+   "badge": "Counties where owning is more affordable than renting",
+   "numberValue": 58,
+   "prefix": "",
+   "unit": "%",
+   "sub": "ATTOM 2026 Rental Affordability Report, 364 counties (share of local wages)",
+   "big": {
+    "at": "fifty"
+   },
+   "chips": [
+    {
+     "text": "Midwest: 81.5% of counties",
+     "at": "midwest"
+    },
+    {
+     "text": "West: 16.9% of counties",
+     "at": "west"
+    }
+   ],
+   "text": "And here's the twist. ATTOM's twenty twenty six rental affordability report, published in February, compared typical ownership costs with rent as a share of local wages. It found owning was more affordable in nearly fifty eight percent of the three hundred sixty four counties it studied. In the Midwest, that was eighty one point five percent of counties. In the West, only sixteen point nine percent. An economist at Zonda put it well: affordability is increasingly a local story rather than a national one. So national averages are just a starting point. Your own area is the real answer."
+  },
+  {
+   "id": "s09",
+   "kind": "steps",
+   "chapter": "How long you stay",
+   "chapterTitle": "How long you stay decides a lot",
+   "broll": [
+    "42897",
+    "26923"
+   ],
+   "items": [
+    {
+     "text": "Under 3 years: renting usually wins",
+     "at": "under"
+    },
+    {
+     "text": "3 to 5 years: it depends",
+     "at": "between"
+    },
+    {
+     "text": "More than 5 years: favors owning",
+     "at": "more"
+    }
+   ],
+   "footer": {
+    "text": "Closing costs: about 2-5% of the price",
+    "at": "closing",
+    "tone": "bad"
+   },
+   "text": "Time is the other big factor. Buying has large one time costs: closing costs alone run about two to five percent of the price, according to Domain Money's twenty twenty six guide. You need time to earn those back. Their rule of thumb: under three years usually favors renting. Between three and five years, it depends. More than five years tends to favor owning. In their example, a five hundred thousand dollar home with a nine hundred dollar monthly gap took more than ten years to break even at one percent yearly price growth, but six or seven years at three percent."
+  },
+  {
+   "id": "s10",
+   "kind": "rows",
+   "chapter": "What math misses",
+   "chapterTitle": "What the math misses",
+   "broll": [
+    "46768",
+    "4915"
+   ],
+   "items": [
+    {
+     "name": "Forced savings",
+     "desc": "Each payment pays down a bit of the loan",
+     "at": "forced"
+    },
+    {
+     "name": "Fixed payment",
+     "desc": "Principal + interest stay the same for 30 years",
+     "at": "fixed"
+    },
+    {
+     "name": "Flexibility",
+     "desc": "Renters can move with little cost",
+     "at": "flex"
+    },
+    {
+     "name": "Invest the gap",
+     "desc": "Renting wins only if the savings get invested",
+     "at": "invest"
+    }
+   ],
+   "footer": {
+    "text": "Spend the gap, and the renter loses",
+    "at": "spend",
+    "tone": "bad"
+   },
+   "text": "The math also misses some real-life factors. Owning gives you forced savings: every payment pays down a bit of the loan, whether you feel like saving or not. A fixed rate mortgage keeps principal and interest the same for thirty years, while rent can rise. Renting gives you flexibility: you can move for a job with little cost, and repairs are the landlord's problem. But here's the big one: renting only comes out ahead if you actually invest the money you save. Spend the gap, and the renter loses the comparison."
+  },
+  {
+   "id": "s11",
+   "kind": "steps",
+   "chapter": "Your 5-step check",
+   "chapterTitle": "A 5-step rent vs buy check",
+   "broll": [
+    "4806",
+    "42653"
+   ],
+   "items": [
+    {
+     "text": "Find rent for a similar home nearby",
+     "at": "find"
+    },
+    {
+     "text": "Price × 5% / 12 vs that rent",
+     "at": "multiply"
+    },
+    {
+     "text": "Price / yearly rent: under 15 or over 20?",
+     "at": "ratio"
+    },
+    {
+     "text": "Will you stay 5+ years?",
+     "at": "stay"
+    },
+    {
+     "text": "Renting? Invest the gap automatically",
+     "at": "gap"
+    }
+   ],
+   "footer": {
+    "text": "Education, not financial advice",
+    "at": "education",
+    "tone": "accent"
+   },
+   "text": "So here's a simple five step check you can do tonight. One, find the rent for a home similar to the one you'd buy, in the same area. Two, multiply the price by five percent, divide by twelve, and compare it with that rent; if rates are high, try six or seven percent too. Three, work out the price to rent ratio: under fifteen leans buy, over twenty leans rent. Four, be honest about whether you'll stay at least five years. Five, if you rent, set up an automatic investment for the gap. This is education, not financial advice."
+  },
+  {
+   "id": "s12",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "33203",
+    "31407"
+   ],
+   "title": "Rent or buy: which wins for you?",
+   "accent": [
+    3,
+    4
+   ],
+   "next": "What Is the S&P 500? Everything a Beginner Needs to Know",
+   "text": "So right now, in most big cities, renting is cheaper month to month, but the answer depends on your local prices, how long you'll stay, and whether you invest the difference. Are you renting or buying right now, and what does the five percent rule say for your area? Tell me in the comments. If you want clear, researched guides to AI tools and smart money, subscribe to Future Money Lab. Next up: what is the S and P five hundred? Everything a beginner needs to know."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "RENT OR BUY?",
+   "line2": "THE REAL MATH",
+   "tag": "$1,706 vs $1,692"
+  },
+  "b": {
+   "big": "88% INTEREST",
+   "line2": "RENT VS BUY 2026",
+   "tag": "5% rule explained"
+  }
+ },
+ "youtube": {
+  "title": "Rent vs Buy a Home in 2026: The Real Math (5% Rule Explained)",
+  "summary": "Is it cheaper to rent or buy a home in 2026? A plain-English walkthrough of the real math (checked December 2026): today's median home price, mortgage rate and rent, the full monthly cost of owning, why 88% of year-one mortgage payments is interest, the 5% rule and how it changes at today's rates, the price-to-rent ratio, why the answer is local, how long you need to stay, and a 5-step check you can run for your own area. Education, not financial advice.",
+  "details": "Facts mentioned (checked December 2026):\n- Buying vs renting: Kiplinger (Oct 30, 2026) compared a $417,500 home (NAR median, Sept 2026), 20% down ($83,500), 30-year fixed at 7.24% (Freddie Mac, Oct 29, 2026): principal and interest $2,276, property taxes $348 and insurance $200 (illustrative estimates), total $2,824 a month, vs Realtor.com median rent $1,694; buying about $1,130 (67%) more per month, about $13,560 a year. Maintenance, HOA and closing costs were excluded; the $348/month maintenance line (1% of value per year) is our addition.\n- Year-one interest vs principal (about $24,100 vs $3,200, 88% interest) is our own calculation from standard amortization on Kiplinger's $334,000 loan at 7.24%.\n- Median existing-home price $409,400 in November 2026, down 0.1% year over year; sales 3.49 million (annual rate), slowest since July 2010; 5.2 months of supply (NAR data via NAHB Eye On Housing and StockAnalysis, Dec 9, 2026).\n- Freddie Mac 30-year fixed average 7.21% (survey of Dec 3, 2026; year ago 6.19%).\n- Realtor.com median asking rent, 50 largest metros: $1,692 in October 2026, up 0.1% year over year (Nov 18, 2026).\n- 5% rule (Ben Felix): about 1% property tax + 1% maintenance + 3% cost of capital, divided by 12 (explainer by Ben Lefort). $409,400 x 5% / 12 = about $1,706. The 6% ($2,047) and 7% ($2,388) versions are our what-if calculations, not forecasts.\n- Price-to-rent ratio = price / yearly rent; under 15 tends to favor buying, about 20+ tends to favor renting; examples San Jose 38.9, Detroit 7.6 (Rocket Mortgage). National medians give about 20.2 (our calculation).\n- ATTOM 2026 Rental Affordability Report (as summarized by CrossCountry Mortgage, Feb 2026): owning more affordable than renting, as a share of local wages, in 57.7% of 364 counties; Midwest 81.5%, South 66.3%, Northeast 48.8%, West 16.9%.\n- Zonda (Builder, May 14, 2026): affordability is \"increasingly a local story rather than a national one.\"\n- Domain Money (Jun 25, 2026): closing costs 2-5% of price; under 3 years generally favors renting, 3-5 depends, over 5 favors owning; $500,000 example with a $900/month gap breaks even after more than 10 years at 1% appreciation, six or seven years at 3%.\n- The 5-step check is our own framework built from these published rules, not a test or personal experience.",
+  "sources": [
+   {
+    "name": "Kiplinger: Rent vs Buy in 2026 (Oct 2026)",
+    "url": "https://www.kiplinger.com/real-estate/rent-vs-buy-in-which-costs-more-right-now"
+   },
+   {
+    "name": "NAHB Eye On Housing: Existing home sales fell to lowest rate since 2010 (Dec 2026)",
+    "url": "https://eyeonhousing.org/2026/12/existing-home-sales-fell-to-lowest-rate-since-2010/"
+   },
+   {
+    "name": "StockAnalysis: Existing home sales drop 6.2% in November (Dec 2026)",
+    "url": "https://stockanalysis.com/news/existing-home-sales-fall-november-2026/"
+   },
+   {
+    "name": "Freddie Mac PMMS via Morningstar/GlobeNewswire: Mortgage rates hold steady at 7.21% (Dec 2026)",
+    "url": "https://www.morningstar.com/news/globe-newswire/9889565/mortgage-rates-hold-steady-at-721"
+   },
+   {
+    "name": "Realtor.com October 2026 Rent Report (Nov 2026)",
+    "url": "https://finviz.com/news/424440/rents-edge-up-for-first-time-since-june-2023-as-construction-boom-fades-realtorcom-october-rent-report"
+   },
+   {
+    "name": "Ben Lefort: The 5% rule to renting vs buying",
+    "url": "https://benlefort.substack.com/p/the-5-rule-to-renting-vs-buying-a"
+   },
+   {
+    "name": "Rocket Mortgage: Price-to-rent ratio explained",
+    "url": "https://www.rocketmortgage.com/learn/price-to-rent-ratio"
+   },
+   {
+    "name": "CrossCountry Mortgage: ATTOM 2026 rental affordability report summary (Feb 2026)",
+    "url": "https://equityapp.crosscountrymortgage.com/content/is-it-cheaper-to-buy-or-rent-2026"
+   },
+   {
+    "name": "Builder: The homeownership premium widens across major metros (May 2026)",
+    "url": "https://www.builderonline.com/money/economics/the-homeownership-premium-widens-across-major-metros"
+   },
+   {
+    "name": "Domain Money: Rent vs buy in 2026 (Jun 2026)",
+    "url": "https://domainmoney.com/post/rent-vs-buy-2026"
+   }
+  ],
+  "tags": [
+   "rent vs buy",
+   "rent vs buy 2026",
+   "should i rent or buy a house",
+   "5 percent rule",
+   "price to rent ratio",
+   "renting vs buying a home",
+   "first time home buyer",
+   "mortgage rates 2026",
+   "is it cheaper to rent or buy",
+   "personal finance for beginners",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#RentVsBuy",
+   "#PersonalFinance",
+   "#HomeBuying"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s04"
+   ],
+   "headline": "88% of year-one mortgage payments is interest",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s05"
+   ],
+   "headline": "The 5% rule: should you rent or buy?",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s07"
+   ],
+   "headline": "The rent-or-buy ratio most people skip",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 463522708,
+  "publishAt": "2026-12-18T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 463522905,
+   "publishAt": "2026-12-18T02:45:00+05:00",
+   "title": "88% of year-one mortgage payments is interest #Shorts"
+  },
+  {
+   "postId": 463522929,
+   "publishAt": "2026-12-18T06:45:00+05:00",
+   "title": "The 5% rule: should you rent or buy? #Shorts"
+  },
+  {
+   "postId": 463522941,
+   "publishAt": "2026-12-18T21:15:00+05:00",
+   "title": "The rent-or-buy ratio most people skip #Shorts"
+  }
+ ]
+}
