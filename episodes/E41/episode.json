@@ -1,0 +1,542 @@
+{
+ "id": "E41",
+ "num": 45,
+ "status": "scheduled",
+ "pillar": "A",
+ "title": "Is Your Data Safe? What AI Chatbots Do With Your Chats",
+ "music": "music_759.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "32% told AI",
+   "chapterTitle": "Intro: what people tell chatbots",
+   "broll": [
+    "4915",
+    "221"
+   ],
+   "badge": "AI users who told a chatbot a private thing",
+   "numberValue": 32,
+   "unit": "%",
+   "sub": "DuckDuckGo survey of 1,944 U.S. adults, June 2026",
+   "big": {
+    "at": "thirty"
+   },
+   "chips": [
+    {
+     "text": "AI enthusiasts: 56%",
+     "at": "fifty"
+    },
+    {
+     "text": "Parents who use AI: 43%",
+     "at": "parents",
+     "nth": 1
+    }
+   ],
+   "text": "In a DuckDuckGo survey of nineteen hundred and forty four American adults from June twenty twenty six, thirty two percent of AI users said they had told a chatbot something they kept from close friends, parents or even their doctor. Among people who called themselves AI enthusiasts, it was fifty six percent. Among parents who use AI, forty three percent. So here's the question: where does all of that go? In this video, I researched what ChatGPT, Claude and Gemini actually do with your chats, how long they keep them, and the settings that change it."
+  },
+  {
+   "id": "s02",
+   "kind": "cards",
+   "chapter": "The default",
+   "chapterTitle": "The default most people don't know",
+   "broll": [
+    "47214",
+    "42648"
+   ],
+   "items": [
+    {
+     "title": "Didn't know or weren't sure",
+     "value": "53%",
+     "sub": "chatbots train on chats by default",
+     "at": "fifty"
+    },
+    {
+     "title": "Knew chats can be subpoenaed",
+     "value": "25%",
+     "sub": "DuckDuckGo survey, 2026",
+     "at": "twenty"
+    },
+    {
+     "title": "Uncomfortable with training",
+     "value": "58%",
+     "sub": "of all respondents",
+     "at": "uncomfortable"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Stanford: 6 of 6 train by default",
+     "at": "six"
+    }
+   ],
+   "text": "In the same survey, fifty three percent did not know, or were not sure, that most chatbots train on conversations by default. Only twenty five percent knew that chats can be subpoenaed. And fifty eight percent said they were uncomfortable with their chats being used for training. That default is real. A Stanford study from October twenty twenty five read the privacy policies of six big AI developers, including OpenAI, Anthropic and Google, and found that all six used chat data by default to train their models."
+  },
+  {
+   "id": "s03",
+   "kind": "rows",
+   "chapter": "Where a chat goes",
+   "chapterTitle": "Four places your chat can end up",
+   "broll": [
+    "1730",
+    "4907"
+   ],
+   "items": [
+    {
+     "name": "Your answer",
+     "desc": "Processed on the company's servers",
+     "at": "answer"
+    },
+    {
+     "name": "Your history",
+     "desc": "Saved so you can scroll back later",
+     "at": "history"
+    },
+    {
+     "name": "Model training",
+     "desc": "May help train future models",
+     "at": "train"
+    },
+    {
+     "name": "Safety review",
+     "desc": "Kept for abuse checks, sometimes by humans",
+     "at": "safety"
+    }
+   ],
+   "footer": {
+    "text": "Settings control some of these, not all",
+    "at": "settings",
+    "tone": "accent"
+   },
+   "text": "So it helps to know the four places a chat can end up. First, your answer: what you type is processed on the company's servers. Second, your history, saved so you can scroll back later. Third, model training, where your chat may help build future versions. And fourth, safety review, where chats can be kept to check for abuse, sometimes with human reviewers. The settings you control mostly change the second and third. The fourth usually stays, whatever you pick. Knowing which is which makes every setting easier to understand. Let's go through each chatbot."
+  },
+  {
+   "id": "s04",
+   "kind": "cards",
+   "chapter": "ChatGPT",
+   "chapterTitle": "ChatGPT: data controls and Temporary Chat",
+   "broll": [
+    "4907",
+    "221"
+   ],
+   "items": [
+    {
+     "title": "Training switch",
+     "value": "Your choice",
+     "sub": "Settings > Data controls",
+     "at": "data"
+    },
+    {
+     "title": "Temporary Chat",
+     "value": "30 days",
+     "sub": "not used to train, safety copy",
+     "at": "temporary"
+    },
+    {
+     "title": "Deleted chats",
+     "value": "30 days",
+     "sub": "unless kept for legal reasons",
+     "at": "delete"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Business & API: not trained by default",
+     "at": "business"
+    }
+   ],
+   "text": "ChatGPT first. Whether your chats help improve OpenAI's models depends on a setting you'll find under Settings, then Data controls. Temporary Chat is the private mode: OpenAI says those chats are not used to improve its models, but it may keep a copy for up to thirty days for safety. When you delete a normal chat, OpenAI says it's deleted within thirty days, unless it must be kept for security or legal reasons. And content from ChatGPT Business, Enterprise and the API is not used for training by default."
+  },
+  {
+   "id": "s05",
+   "kind": "compare",
+   "chapter": "Claude",
+   "chapterTitle": "Claude: your choice sets 5 years or 30 days",
+   "broll": [
+    "4915",
+    "46768"
+   ],
+   "cards": [
+    {
+     "title": "Allow training",
+     "sub": "kept up to 5 years",
+     "at": "allow"
+    },
+    {
+     "title": "Don't allow",
+     "sub": "30-day retention",
+     "at": "don"
+    }
+   ],
+   "big": {
+    "value": "5 yrs",
+    "sub": "vs 30 days if training is off",
+    "at": "five",
+    "nth": 1
+   },
+   "bars": [
+    {
+     "label": "Training on",
+     "value": "5 years",
+     "fill": 1.0,
+     "tone": "bad",
+     "at": "train",
+     "nth": 1
+    },
+    {
+     "label": "Training off",
+     "value": "30 days",
+     "fill": 0.05,
+     "tone": "good",
+     "at": "thirty",
+     "nth": 1
+    }
+   ],
+   "footer": {
+    "text": "Already-trained models keep what they learned",
+    "at": "already"
+   },
+   "text": "Claude works differently. Since late twenty twenty five, Anthropic asks users of Claude Free, Pro and Max to choose. If you allow your chats to be used for training, Anthropic keeps that data for up to five years. If you don't allow it, it keeps the existing thirty day retention period. That's five years versus thirty days, from one switch. Business plans and the API are not covered by this. One catch: turning training off stops future use, but data that was already used stays in models that were already trained."
+  },
+  {
+   "id": "s06",
+   "kind": "cards",
+   "chapter": "Gemini",
+   "chapterTitle": "Gemini: 18-month default and human reviewers",
+   "broll": [
+    "221",
+    "4908"
+   ],
+   "items": [
+    {
+     "title": "Auto-delete default",
+     "value": "18 mo",
+     "sub": "or 3, 36 months, or never",
+     "at": "eighteen"
+    },
+    {
+     "title": "Reviewed chats",
+     "value": "3 yrs",
+     "sub": "kept even if you delete history",
+     "at": "three",
+     "nth": 1
+    },
+    {
+     "title": "History off",
+     "value": "~2 mo",
+     "sub": "for safety and security",
+     "at": "two"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Google: don't enter confidential info",
+     "at": "confidential"
+    }
+   ],
+   "text": "Now Google Gemini. By default, your Gemini activity is deleted automatically after eighteen months, and you can change that to three months, thirty six months, or never. The part most people miss: chats that human reviewers look at are disconnected from your account, but they are kept for up to three years, even if you delete your history. Google's own privacy hub says it plainly: please don't enter confidential information that you wouldn't want a reviewer to see. And with history off, chats are now kept for about two months."
+  },
+  {
+   "id": "s07",
+   "kind": "compare",
+   "chapter": "Gemini change",
+   "chapterTitle": "Gemini's November 2026 change: 72 hours to 2 months",
+   "broll": [
+    "9607",
+    "47793"
+   ],
+   "cards": [
+    {
+     "title": "Before",
+     "sub": "about 72 hours",
+     "at": "seventy"
+    },
+    {
+     "title": "Now rolling out",
+     "sub": "around two months",
+     "at": "around"
+    }
+   ],
+   "big": {
+    "value": "72 h → 2 mo",
+    "sub": "Gemini chats with history off",
+    "at": "extending"
+   },
+   "bars": [
+    {
+     "label": "Old: history off",
+     "value": "72 hours",
+     "fill": 0.05,
+     "tone": "good",
+     "at": "seventy"
+    },
+    {
+     "label": "New: history off",
+     "value": "~60 days",
+     "fill": 1.0,
+     "tone": "bad",
+     "at": "months"
+    }
+   ],
+   "footer": {
+    "text": "Google: safety only, not used for AI training",
+    "at": "training",
+    "tone": "accent"
+   },
+   "text": "Gemini just changed one privacy rule. In November twenty twenty six, TechCrunch reported that Google is extending how long it keeps temporary chats, and chats made with history turned off, from seventy two hours to around two months. Google told TechCrunch the data will be used strictly for safety and security, and will not be used for AI model training. Google is also splitting its single Keep Activity setting into separate controls for chat history and for AI training. So if you turned history off years ago, check your settings again."
+  },
+  {
+   "id": "s08",
+   "kind": "rows",
+   "chapter": "Side by side",
+   "chapterTitle": "How long each chatbot keeps your chats",
+   "broll": [
+    "45923",
+    "42664"
+   ],
+   "items": [
+    {
+     "name": "ChatGPT",
+     "desc": "Temporary chats: up to 30 days",
+     "at": "chatgpt"
+    },
+    {
+     "name": "Claude",
+     "desc": "30 days, or 5 years if training is on",
+     "at": "claude"
+    },
+    {
+     "name": "Gemini",
+     "desc": "18 months by default; history off ~2 months",
+     "at": "gemini"
+    },
+    {
+     "name": "Reviewed chats",
+     "desc": "Gemini: up to 3 years, apart from your account",
+     "at": "review"
+    }
+   ],
+   "footer": {
+    "text": "Policies checked December 2026",
+    "at": "checked",
+    "tone": "accent"
+   },
+   "text": "Here it is side by side. ChatGPT keeps temporary chats for up to thirty days. Claude keeps chats thirty days, or up to five years if you allow training. Gemini keeps activity eighteen months by default, and about two months with history off. And chats picked for human review at Google can stay for up to three years, apart from your account. These policies were checked in December twenty twenty six, and they change often, so the settings page is always the final word."
+  },
+  {
+   "id": "s09",
+   "kind": "questions",
+   "chapter": "Never paste",
+   "chapterTitle": "What not to paste into any chatbot",
+   "broll": [
+    "4806",
+    "45923"
+   ],
+   "items": [
+    {
+     "text": "Passwords, codes and ID numbers",
+     "at": "passwords"
+    },
+    {
+     "text": "Full bank or card details",
+     "at": "bank"
+    },
+    {
+     "text": "Medical records with your name on them",
+     "at": "medical"
+    },
+    {
+     "text": "Client or company secrets",
+     "at": "client"
+    },
+    {
+     "text": "Other people's private details",
+     "at": "other"
+    }
+   ],
+   "footer": {
+    "text": "Remove names and numbers first",
+    "at": "remove",
+    "tone": "good"
+   },
+   "text": "So what should you keep out of any chatbot, whatever the settings? Passwords, login codes and ID numbers. Full bank or card details. Medical records with your name on them. Client or company secrets, unless your employer gives you a business plan for that. And other people's private details, because they never agreed to share them. You can still get help with all of these topics. Just remove names and numbers first, and describe the situation instead of pasting the whole document. A simple test: if you wouldn't put it in an email to a stranger, leave it out."
+  },
+  {
+   "id": "s10",
+   "kind": "steps",
+   "chapter": "5-minute checkup",
+   "chapterTitle": "A 5-minute privacy checkup",
+   "broll": [
+    "4907",
+    "42653"
+   ],
+   "items": [
+    {
+     "text": "Find the training setting and choose",
+     "at": "find"
+    },
+    {
+     "text": "Use temporary or incognito for sensitive chats",
+     "at": "temporary"
+    },
+    {
+     "text": "Shorten auto-delete where you can",
+     "at": "shorten"
+    },
+    {
+     "text": "Delete old chats you don't need",
+     "at": "delete"
+    },
+    {
+     "text": "Use work plans for work data",
+     "at": "work"
+    }
+   ],
+   "footer": {
+    "text": "Repeat when the terms change",
+    "at": "repeat",
+    "tone": "accent"
+   },
+   "text": "Here's a five minute privacy checkup you can run today. One: find the training setting in each chatbot you use and make a real choice. Two: use temporary or incognito chats for anything sensitive. Three: shorten auto delete where you can, like Gemini's three month option. Four: delete old chats you don't need anymore. And five: use work plans for work data, since business plans at OpenAI and Anthropic aren't used for training by default. Then repeat the checkup whenever a company emails you about new terms."
+  },
+  {
+   "id": "s11",
+   "kind": "verdict",
+   "chapter": "The rule",
+   "chapterTitle": "The simple rule to remember",
+   "broll": [
+    "26923",
+    "13218"
+   ],
+   "badge": "One rule",
+   "title": "Treat it like email",
+   "sub": "A useful record, not a diary",
+   "text": "If you remember one thing, make it this: treat a chatbot like email, not like a diary. It's useful, and the big companies give you real controls, but your chats are records stored on someone else's servers. They can be kept for safety, reviewed by people, or requested in a legal case. None of that means you should stop using AI. It means you choose what goes in. Write as if someone else may read it one day, and you'll rarely regret what you shared."
+  },
+  {
+   "id": "s12",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "31407",
+    "50759"
+   ],
+   "title": "Did you check your settings?",
+   "accent": [
+    3,
+    4
+   ],
+   "next": "Custom GPTs, Gems and Projects: Build Your Own AI Assistant",
+   "text": "So that's what happens to your chats: the training switch, temporary chats, and how long each company keeps your data. Did you know chatbots train on chats by default, and have you changed your settings? Tell me in the comments, and share this with someone who pastes everything into a chatbot. If you want clear, researched guides to AI tools and smart money, subscribe to Future Money Lab. Next up: custom GPTs, Gems and Projects, and how to build your own AI assistant."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "YOUR AI CHATS",
+   "line2": "WHO KEEPS THEM?",
+   "tag": "30 days vs 5 years"
+  },
+  "b": {
+   "big": "CHECK THIS SETTING",
+   "line2": "AI CHAT PRIVACY",
+   "tag": "ChatGPT, Claude, Gemini"
+  }
+ },
+ "youtube": {
+  "title": "Is Your Data Safe? What AI Chatbots Do With Your Chats (2026)",
+  "summary": "What really happens to what you type into ChatGPT, Claude and Gemini? I researched each company's own privacy pages (checked December 2026): whether your chats train AI models by default, how long they are kept (30 days, 18 months, up to 5 years), human review, Gemini's new 2-month retention with history off, what never to paste into a chatbot, and a 5-minute privacy checkup you can run today.",
+  "details": "Facts mentioned (checked December 2026):\n- DuckDuckGo survey (commissioned and run by DuckDuckGo, which sells its own AI chat product), 1,944 U.S. adults, June 17-27, 2026: 32% of AI users told an AI something they kept from close friends, parents or medical professionals (56% of self-described AI enthusiasts; 43% of parents who use AI); 53% did not know or were not sure most chatbots train on conversations by default; 25% knew AI chats can be subpoenaed; 58% uncomfortable with chats used for training.\n- Stanford HAI (Oct 15, 2025): study of privacy policies from Amazon, Anthropic, Google, Meta, Microsoft and OpenAI found all six used chat data by default to train models.\n- OpenAI: training choice under Settings > Data controls; Temporary Chats not used to improve models, a copy may be kept up to 30 days for safety; deleted chats deleted within 30 days unless kept for security or legal reasons; ChatGPT Business, Enterprise, Edu and API content not used for training by default.\n- Anthropic (consumer terms update, Aug 2025): Claude Free, Pro and Max users choose; if training is allowed, data kept up to five years; otherwise the existing 30-day retention; commercial plans and API not covered; data already used stays in models already trained.\n- Google Gemini Apps Privacy Hub (Dec 2026): auto-delete default 18 months (options 3, 36 months or indefinite); human-reviewed chats disconnected from the account and kept up to three years, not deleted with history; quote: \"Please don't enter confidential information that you wouldn't want a reviewer to see.\"\n- TechCrunch (Nov 17, 2026): Google extending retention of temporary chats and chats with history off from 72 hours to around two months, rolling out over the coming weeks; Google says it is for safety and security only and not used for AI model training; Keep Activity split into separate history and training controls.\n- The 'four places' breakdown and 5-minute checkup are our own framework built from these policies, not a test or personal experience.",
+  "sources": [
+   {
+    "name": "DuckDuckGo (Spread Privacy): AI privacy survey (Aug 2026)",
+    "url": "https://spreadprivacy.com/ai-privacy-survey-aug26/"
+   },
+   {
+    "name": "Stanford HAI: Be careful what you tell your AI chatbot (Oct 2025)",
+    "url": "https://hai.stanford.edu/news/be-careful-what-you-tell-your-ai-chatbot"
+   },
+   {
+    "name": "OpenAI: Temporary Chat FAQ",
+    "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq"
+   },
+   {
+    "name": "OpenAI: Data usage FAQ",
+    "url": "https://help.openai.com/en/articles/7039943-data-usage-faq"
+   },
+   {
+    "name": "Anthropic: Updates to consumer terms and privacy policy",
+    "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms"
+   },
+   {
+    "name": "Google: Gemini Apps Privacy Hub (Dec 2026)",
+    "url": "https://support.google.com/gemini/answer/13594961?hl=en"
+   },
+   {
+    "name": "TechCrunch: Google to keep Gemini chats for two months (Nov 2026)",
+    "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/"
+   }
+  ],
+  "tags": [
+   "ai chatbot privacy",
+   "is chatgpt safe",
+   "chatgpt privacy settings",
+   "claude data retention",
+   "gemini privacy",
+   "does chatgpt train on my data",
+   "temporary chat",
+   "ai data privacy 2026",
+   "how to delete chatgpt history",
+   "ai tools for beginners",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#AIprivacy",
+   "#AItools",
+   "#ChatGPT"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s05"
+   ],
+   "headline": "One Claude setting: 5 years vs 30 days",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s07"
+   ],
+   "headline": "Gemini now keeps 'history off' chats longer",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s10"
+   ],
+   "headline": "A 5-minute AI privacy checkup",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 464904791,
+  "publishAt": "2026-12-19T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 464904958,
+   "publishAt": "2026-12-19T02:45:00+05:00",
+   "title": "One Claude setting: 5 years vs 30 days #Shorts"
+  },
+  {
+   "postId": 464904967,
+   "publishAt": "2026-12-19T06:45:00+05:00",
+   "title": "Gemini now keeps 'history off' chats longer #Shorts"
+  },
+  {
+   "postId": 464904980,
+   "publishAt": "2026-12-19T21:15:00+05:00",
+   "title": "A 5-minute AI privacy checkup #Shorts"
+  }
+ ]
+}
