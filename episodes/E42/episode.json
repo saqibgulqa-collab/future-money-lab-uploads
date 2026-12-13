@@ -1,0 +1,569 @@
+{
+ "id": "E42",
+ "num": 46,
+ "status": "scheduled",
+ "pillar": "A",
+ "title": "Custom GPTs and Gems Are Retiring: What to Use Instead",
+ "music": "music_744.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "hero",
+   "chapter": "Two dates",
+   "chapterTitle": "Intro: GPTs and Gems are retiring",
+   "broll": [
+    "4907",
+    "221"
+   ],
+   "badge": "Checked December 2026",
+   "title": "Custom GPTs and Gems are retiring",
+   "sub": "Here's the new way to build your own AI assistant",
+   "accent": [
+    5
+   ],
+   "text": "Two dates just changed how millions of people build their own AI assistants. OpenAI scheduled custom GPTs to stop running on December eleventh, twenty twenty six, starting with Enterprise workspaces, and new GPTs can no longer be created on personal ChatGPT accounts. Google's schedule made Gemini Gems read only on November seventeenth and removes them from personal accounts on December seventeenth. So if you built a helper bot, or planned to, what do you use now? In this video, I researched the official help pages from OpenAI, Google and Anthropic, and I'll show you the new way to build your own AI assistant, step by step."
+  },
+  {
+   "id": "s02",
+   "kind": "cards",
+   "chapter": "What changed",
+   "chapterTitle": "What changed on ChatGPT, Gemini and Claude",
+   "broll": [
+    "1730",
+    "4915"
+   ],
+   "items": [
+    {
+     "title": "ChatGPT",
+     "value": "No new GPTs",
+     "sub": "on Free, Go, Plus and Pro",
+     "at": "chatgpt"
+    },
+    {
+     "title": "Gemini",
+     "value": "Now skills",
+     "sub": "Gems became skills",
+     "at": "gemini"
+    },
+    {
+     "title": "Claude",
+     "value": "Skills",
+     "sub": "on every plan, Free included",
+     "at": "claude"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Same idea everywhere: skills",
+     "at": "same"
+    }
+   ],
+   "text": "Here's the short version. On ChatGPT, OpenAI's help page says new GPT creation and publishing are not available on personal accounts, including Free, Go, Plus and Pro. Business, Enterprise and Edu workspaces could still build them where admins allow it. On Gemini, Gems were converted into something called skills. And on Claude, skills are available on every plan, Free included, alongside Projects. Notice the pattern. The same idea now shows up everywhere: instead of one closed chatbot you have to open, you get reusable instructions you can pull into any chat."
+  },
+  {
+   "id": "s03",
+   "kind": "rows",
+   "chapter": "Building blocks",
+   "chapterTitle": "The four new building blocks",
+   "broll": [
+    "4806",
+    "46768"
+   ],
+   "items": [
+    {
+     "name": "Project",
+     "desc": "A workspace with your files and instructions",
+     "at": "project"
+    },
+    {
+     "name": "Skill",
+     "desc": "Reusable instructions you call into any chat",
+     "at": "skill"
+    },
+    {
+     "name": "Plugin",
+     "desc": "ChatGPT's bundle of skills and connected apps",
+     "at": "plugin"
+    },
+    {
+     "name": "Knowledge files",
+     "desc": "Documents the AI reads before it answers",
+     "at": "knowledge"
+    }
+   ],
+   "footer": {
+    "text": "Projects hold context, skills hold know-how",
+    "at": "projects",
+    "tone": "accent"
+   },
+   "text": "Before we build anything, let's learn the four new building blocks. A project is a workspace: your chats, files and instructions for one topic, kept together. A skill is a set of reusable instructions, like a recipe, that you can call into any chat. A plugin is ChatGPT's new bundle, which can hold skills plus connected apps. And knowledge files are the documents the AI reads before it answers. The easy way to remember it: projects hold your context, and skills hold your know-how. Most people need both."
+  },
+  {
+   "id": "s04",
+   "kind": "compare",
+   "chapter": "Gem vs skill",
+   "chapterTitle": "Gemini: Gems vs the new skills",
+   "broll": [
+    "221",
+    "4908"
+   ],
+   "cards": [
+    {
+     "title": "Old Gem",
+     "sub": "open it to use it",
+     "at": "separate"
+    },
+    {
+     "title": "New skill",
+     "sub": "type / in any chat",
+     "at": "skill"
+    }
+   ],
+   "big": {
+    "value": "100",
+    "sub": "skills active at one time",
+    "at": "hundred"
+   },
+   "bars": [
+    {
+     "label": "Skills you can create",
+     "value": "Unlimited",
+     "fill": 1.0,
+     "tone": "good",
+     "at": "many"
+    },
+    {
+     "label": "Active at one time",
+     "value": "100",
+     "fill": 0.55,
+     "at": "active"
+    }
+   ],
+   "footer": {
+    "text": "Files: 100 MB total per skill",
+    "at": "megabyte"
+   },
+   "text": "Here's what changed on Gemini. A Gem was a separate chatbot: you had to open it, then talk to it. A skill works inside any chat. Google's help page says you type a slash, soon an at sign, then the skill's name, or Gemini can apply a relevant skill automatically. You can even stack several skills in one chat. Google says you can create as many skills as you want, but only one hundred can be active at a time, with a one hundred megabyte total limit for files. Converted Gems keep their names, instructions and knowledge files."
+  },
+  {
+   "id": "s05",
+   "kind": "rows",
+   "chapter": "Skill limits",
+   "chapterTitle": "What Gemini skills can't do yet",
+   "broll": [
+    "45923",
+    "4907"
+   ],
+   "items": [
+    {
+     "name": "Old Office",
+     "desc": "Legacy .doc, .xls and .ppt aren't supported",
+     "at": "old"
+    },
+    {
+     "name": "Archives",
+     "desc": "Zip files, audio and video aren't supported",
+     "at": "archives"
+    },
+    {
+     "name": "Gem tools",
+     "desc": "No Canvas, Deep Research or Guided Learning",
+     "at": "canvas"
+    },
+    {
+     "name": "Timing",
+     "desc": "Under 18, work and school accounts move later",
+     "at": "younger"
+    }
+   ],
+   "footer": {
+    "text": "Tip: re-save old files in a newer format",
+    "at": "tip",
+    "tone": "good"
+   },
+   "text": "Skills also have limits worth knowing before you build. Google's page lists file types that skills don't support: old Word, Excel and PowerPoint formats like dot doc, archives like zip files, audio and video, and GitHub files. Most of the old Gem tools, like Canvas, Deep Research and Guided Learning, don't work with skills either. And the change came first to personal accounts for people over eighteen; younger users move later, and work and school accounts follow in twenty twenty seven. Tip: if you have an old file, re-save it in a newer format before you add it."
+  },
+  {
+   "id": "s06",
+   "kind": "steps",
+   "chapter": "Build a skill",
+   "chapterTitle": "How to build a Gemini skill in 5 steps",
+   "broll": [
+    "4907",
+    "42653"
+   ],
+   "items": [
+    {
+     "text": "Open Customize, then Skills",
+     "at": "customize"
+    },
+    {
+     "text": "Create, then Create manually",
+     "at": "manually"
+    },
+    {
+     "text": "Paste name, description, instructions",
+     "at": "paste"
+    },
+    {
+     "text": "Add files with Replace skill",
+     "at": "replace"
+    },
+    {
+     "text": "Type / and the skill name in chat",
+     "at": "slash"
+    }
+   ],
+   "footer": {
+    "text": "Test it on 3 real tasks",
+    "at": "test",
+    "tone": "good"
+   },
+   "text": "Here's how to build a skill in the Gemini app, using Google's own steps. One: open Customize, then Skills. Two: click Create, then choose Create manually. Three: paste a name, a short description, and your instructions, then click Create. Four: to add files, download the skill's folder, put your files inside, and upload it again with Replace skill. Five: in any chat, type a slash and the skill's name. Then test it on three real tasks you actually do, and fix the instructions wherever the answer misses."
+  },
+  {
+   "id": "s07",
+   "kind": "cards",
+   "chapter": "Custom GPTs",
+   "chapterTitle": "ChatGPT: custom GPTs become plugins",
+   "broll": [
+    "4915",
+    "1730"
+   ],
+   "items": [
+    {
+     "title": "New GPTs",
+     "value": "Work plans",
+     "sub": "not on Free, Go, Plus or Pro",
+     "at": "creation"
+    },
+    {
+     "title": "Retirement",
+     "value": "Dec 11",
+     "sub": "scheduled for Enterprise first",
+     "at": "december"
+    },
+    {
+     "title": "Replacement",
+     "value": "Plugins",
+     "sub": "instructions become a skill",
+     "at": "plugins"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Custom actions don't transfer",
+     "at": "actions"
+    },
+    {
+     "text": "Migrated plugins start private",
+     "at": "private"
+    }
+   ],
+   "text": "Now ChatGPT. OpenAI's FAQ says the transition affects all ChatGPT plans. For Enterprise workspaces, the scheduled retirement date was December eleventh, twenty twenty six, when custom GPTs stop running, and OpenAI says other plans may follow the same timeline. New GPT creation is already off on personal accounts. The replacement is plugins. When a GPT is migrated, its instructions become a skill inside the plugin, connected apps come along, and knowledge files are copied in. But custom actions do not transfer, and a migrated plugin starts private, so you have to share it again."
+  },
+  {
+   "id": "s08",
+   "kind": "cards",
+   "chapter": "ChatGPT Projects",
+   "chapterTitle": "ChatGPT Projects: file limits by plan",
+   "broll": [
+    "42664",
+    "4907"
+   ],
+   "items": [
+    {
+     "title": "Free",
+     "value": "5 files",
+     "sub": "per project",
+     "at": "free",
+     "nth": 1
+    },
+    {
+     "title": "Go and Plus",
+     "value": "25 files",
+     "sub": "per project",
+     "at": "twenty"
+    },
+    {
+     "title": "Pro and work plans",
+     "value": "40 files",
+     "sub": "per project",
+     "at": "forty"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Unlimited projects",
+     "at": "unlimited"
+    },
+    {
+     "text": "Project instructions override global ones",
+     "at": "override"
+    }
+   ],
+   "text": "For most personal users, ChatGPT Projects are the practical way to build an assistant today. OpenAI says projects are available on all free and paid plans, and you can create an unlimited number. Each one has its own instructions, which override your global custom instructions inside that project, plus built-in memory. The file limit depends on your plan: five files per project on Free, twenty five on Go and Plus, and forty on Pro, Business, Enterprise and Edu. Limits like these change often, so check the help page for your plan before you upload."
+  },
+  {
+   "id": "s09",
+   "kind": "cards",
+   "chapter": "Claude",
+   "chapterTitle": "Claude: Projects and skills",
+   "broll": [
+    "46768",
+    "221"
+   ],
+   "items": [
+    {
+     "title": "Projects",
+     "value": "5 on Free",
+     "sub": "maximum for free accounts",
+     "at": "five"
+    },
+    {
+     "title": "Skills",
+     "value": "All plans",
+     "sub": "Free included",
+     "at": "skills"
+    },
+    {
+     "title": "Description",
+     "value": "200 chars",
+     "sub": "tells Claude when to use it",
+     "at": "description"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Turn on code execution first",
+     "at": "code"
+    }
+   ],
+   "text": "Claude has both pieces too. Anthropic's help page says Projects are available to all users, and free accounts can create up to five projects, each with its own knowledge files and instructions. Skills are available on Free, Pro, Max, Ultra, Team and Enterprise, but they need code execution turned on in Settings, under Capabilities. A custom skill is a folder with a skill dot md file inside. It needs a name, up to sixty four characters, and a description, up to two hundred characters. That description matters most, because it's how Claude decides when to use your skill."
+  },
+  {
+   "id": "s10",
+   "kind": "questions",
+   "chapterTitle": "Write instructions that work anywhere",
+   "broll": [
+    "4806",
+    "45923"
+   ],
+   "items": [
+    {
+     "text": "Persona: who should the AI be?",
+     "at": "persona"
+    },
+    {
+     "text": "Task: what exactly should it do?",
+     "at": "task",
+     "nth": 1
+    },
+    {
+     "text": "Context: who is it for?",
+     "at": "context"
+    },
+    {
+     "text": "Format: how should the answer look?",
+     "at": "format"
+    },
+    {
+     "text": "When to use: the trigger for a skill",
+     "at": "when"
+    }
+   ],
+   "footer": {
+    "text": "Clear triggers make skills fire on time",
+    "at": "clear",
+    "tone": "good"
+   },
+   "text": "Whatever app you use, the instructions decide how good your assistant is. Google's tips page for custom Gems recommends four parts, and they work everywhere. Persona: who should the AI act as? Task: what exactly should it do? Context: who is it for, and what does it need to know? Format: how should the answer look, like a table, bullet points or a short email? For skills, add a fifth line: when to use it. For example, use this skill when I paste a customer email and ask for a reply. Clear triggers make skills fire at the right time."
+  },
+  {
+   "id": "s11",
+   "kind": "steps",
+   "chapter": "Move it",
+   "chapterTitle": "Move your GPT or Gem in 5 steps",
+   "broll": [
+    "42653",
+    "4907"
+   ],
+   "items": [
+    {
+     "text": "Copy your instructions into a text file",
+     "at": "copy"
+    },
+    {
+     "text": "Download your knowledge files",
+     "at": "download"
+    },
+    {
+     "text": "Rebuild as a project or a skill",
+     "at": "rebuild"
+    },
+    {
+     "text": "Test with three real prompts",
+     "at": "test"
+    },
+    {
+     "text": "Share it again if others used it",
+     "at": "share"
+    }
+   ],
+   "footer": {
+    "text": "Skills use an open SKILL.md format",
+    "at": "open",
+    "tone": "accent"
+   },
+   "text": "If you already built a GPT or a Gem, here's a simple five step move. One: copy your instructions into a plain text file you own. Two: download your knowledge files, because unsupported files can be dropped during conversion. Three: rebuild it as a project or a skill, depending on whether it needs your files or your know-how. Four: test it with three real prompts and compare the answers. Five: share it again, because sharing settings may not carry over. Bonus: Google says its skills use the open, Markdown based skill dot md format, the same idea Claude uses."
+  },
+  {
+   "id": "s12",
+   "kind": "verdict",
+   "chapter": "The rule",
+   "chapterTitle": "The one rule to remember",
+   "broll": [
+    "26923",
+    "13218"
+   ],
+   "badge": "One rule",
+   "title": "Own your instructions",
+   "sub": "The app can change. Your recipe shouldn't.",
+   "text": "If you remember one thing, make it this: own your instructions. In just a few months, custom GPTs and Gems went from the main way to build an AI assistant to features being retired. The apps will keep changing. Your instructions, your examples and your files are the real asset. Keep them in a document you control, and rebuilding takes minutes instead of a weekend. And since skills now follow a similar format across apps, a well written skill is easier to move than a chatbot ever was."
+  },
+  {
+   "id": "s13",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "31407",
+    "50759"
+   ],
+   "title": "What will you build first?",
+   "accent": [
+    3,
+    4
+   ],
+   "next": "AI Study Tools That Actually Help Students Learn",
+   "text": "So that's the new way to build your own AI assistant: projects for your context, skills for your know-how, and instructions you own. Did you use a custom GPT or a Gem, and what will you rebuild first? Tell me in the comments. If you want clear, researched guides to AI tools and smart money, subscribe to Future Money Lab. Next up: AI study tools that actually help students learn."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "GPTs & GEMS",
+   "line2": "ARE RETIRING",
+   "tag": "What to use instead"
+  },
+  "b": {
+   "big": "BUILD YOUR AI",
+   "line2": "THE NEW WAY",
+   "tag": "Skills + Projects, 2026"
+  }
+ },
+ "youtube": {
+  "title": "Custom GPTs and Gems Are Retiring: What to Use Instead (2026)",
+  "summary": "OpenAI is retiring custom GPTs and Google has turned Gemini Gems into skills. I researched the official help pages from OpenAI, Google and Anthropic (checked December 2026) to explain what changed, the four new building blocks (projects, skills, plugins, knowledge files), how to build a Gemini skill step by step, ChatGPT Projects file limits by plan, Claude Projects and skills, how to write instructions that work in any app, and a 5-step plan to move an existing GPT or Gem.",
+  "details": "Facts mentioned (checked December 2026):\n- OpenAI, What are custom GPTs: new GPT creation and publishing not available on personal accounts (Free, Go, Plus, Pro); Business, Enterprise and Edu workspaces can create where settings allow; GPTs could hold up to 20 files of up to 512 MB each.\n- OpenAI, Custom GPT retirement and migration FAQ: transition affects all ChatGPT plans; for affected Enterprise workspaces, scheduled retirement Dec 11, 2026 (custom GPTs stop running); other plans may follow the same timeline; on migration, instructions become a skill within a plugin and connected apps are added as apps; custom actions do not transfer; the replacement plugin starts private.\n- Campus Technology (Oct 5, 2026): knowledge files are copied into plugin reference files; sharing settings do not carry over.\n- OpenAI, Projects in ChatGPT: available on all free and paid plans; unlimited projects; project instructions override global custom instructions; built-in memory; files per project: Free 5, Go/Plus 25, Pro/Business/Enterprise/Edu 40.\n- Google, Gems moving to skills (support.google.com/gemini/answer/18560919): personal accounts 18+: Nov 17, 2026 Gems became read only; Dec 17, 2026 Gems removed from Gemini Apps; under-18 accounts later; Workspace business March 2027, education June 2027; create unlimited skills, 100 active at a time; 100 MB total file limit; unsupported: legacy .doc/.xls/.ppt, archives, audio, video, GitHub files; Canvas, Deep Research, Guided Learning and most Gem tools don't work with skills; use a skill with / (soon @) or let Gemini apply it automatically; steps: Customize > Skills > Create > Create manually.\n- Google Workspace help: skills use the open, Markdown-based SKILL.md format; converted Gems keep names, instructions and knowledge files.\n- Google, Tips for creating custom Gems: instructions in four parts: Persona, Task, Context, Format.\n- Anthropic, What are projects: Projects available to all users; free accounts can create up to five projects.\n- Anthropic, Use skills in Claude / How to create custom skills: skills on Free, Pro, Max, Ultra, Team and Enterprise; require code execution (Settings > Capabilities); skill folder with a skill.md file; name up to 64 characters, description up to 200 characters; the description tells Claude when to use the skill.\n- The 'four building blocks' and 5-step move are our own framework built from these help pages, not a test or personal experience. Plans and limits change often; check the linked pages.",
+  "sources": [
+   {
+    "name": "OpenAI: What are custom GPTs",
+    "url": "https://help.openai.com/en/articles/8554397-what-are-custom-gpts"
+   },
+   {
+    "name": "OpenAI: Custom GPT retirement and migration FAQ",
+    "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+   },
+   {
+    "name": "OpenAI: Projects in ChatGPT",
+    "url": "https://intercom.help/openai/en/articles/10169521-projects-in-chatgpt"
+   },
+   {
+    "name": "Campus Technology: OpenAI discontinuing custom GPTs (Oct 2026)",
+    "url": "https://campustechnology.com/articles/2026/10/05/openai-discontinuing-custom-gpts-and-moving-to-plugin-architecture.aspx"
+   },
+   {
+    "name": "Google: Gems are moving to skills",
+    "url": "https://support.google.com/gemini/answer/18560919"
+   },
+   {
+    "name": "Google Workspace: About the transition from Gems to skills",
+    "url": "https://knowledge.workspace.google.com/p/gems-migration"
+   },
+   {
+    "name": "Google: Tips for creating custom Gems",
+    "url": "https://support.google.com/gemini/answer/15235603?hl=en"
+   },
+   {
+    "name": "Anthropic: What are projects",
+    "url": "https://support.claude.com/en/articles/9517075-what-are-projects"
+   },
+   {
+    "name": "Anthropic: Use skills in Claude",
+    "url": "https://support.claude.com/en/articles/12512180-use-skills-in-claude"
+   },
+   {
+    "name": "Anthropic: How to create custom skills",
+    "url": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
+   }
+  ],
+  "tags": [
+   "custom gpts",
+   "custom gpt retirement",
+   "gemini gems",
+   "gemini skills",
+   "chatgpt projects",
+   "claude skills",
+   "claude projects",
+   "build your own ai assistant",
+   "chatgpt plugins",
+   "ai tools for beginners",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#ChatGPT",
+   "#Gemini",
+   "#AItools"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s04"
+   ],
+   "headline": "Gemini Gems are now skills: what changed",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s07"
+   ],
+   "headline": "Custom GPTs are retiring: what replaces them",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s08"
+   ],
+   "headline": "ChatGPT Projects: the file limit by plan",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 465956190,
+  "publishAt": "2026-12-20T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 465956323,
+   "publishAt": "2026-12-20T02:45:00+05:00"
+  },
+  {
+   "postId": 465956338,
+   "publishAt": "2026-12-20T06:45:00+05:00"
+  },
+  {
+   "postId": 465956358,
+   "publishAt": "2026-12-20T21:15:00+05:00"
+  }
+ ]
+}
