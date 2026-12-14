@@ -1,0 +1,578 @@
+{
+ "id": "E43",
+ "num": 38,
+ "status": "scheduled",
+ "pillar": "B",
+ "title": "What Is the S&P 500? Everything a Beginner Needs to Know",
+ "music": "music_744.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "10 stocks, 39%",
+   "chapterTitle": "Intro: 10 companies, 39% of the index",
+   "broll": [
+    "47796",
+    "41541"
+   ],
+   "badge": "Share of the S&P 500 in its 10 biggest companies",
+   "numberValue": 39,
+   "unit": "%",
+   "sub": "As of Nov 23, 2026 (Chase, LSEG data)",
+   "big": {
+    "at": "thirty"
+   },
+   "chips": [
+    {
+     "text": "About double 2015",
+     "at": "double"
+    },
+    {
+     "text": "Near early-1930s levels",
+     "at": "early"
+    }
+   ],
+   "text": "Just ten companies now make up about thirty nine percent of the S&P 500. That's roughly double their share in twenty fifteen, according to Chase, and close to concentration levels last seen in the early nineteen thirties. If you have a retirement account or an index fund, there's a good chance you already own a slice of this index. So what is the S&P 500, really? In this video, I researched S&P Dow Jones Indices, Fidelity, Chase and other sources to explain how it works, who decides what's in it, what it has returned, and how beginners actually invest in it."
+  },
+  {
+   "id": "s02",
+   "kind": "cards",
+   "chapter": "What it is",
+   "chapterTitle": "What the S&P 500 actually is",
+   "broll": [
+    "9607",
+    "42648"
+   ],
+   "items": [
+    {
+     "title": "Companies",
+     "value": "About 500",
+     "sub": "leading U.S. companies",
+     "at": "five"
+    },
+    {
+     "title": "Launched",
+     "value": "1957",
+     "sub": "per Fidelity",
+     "at": "launched"
+    },
+    {
+     "title": "Coverage",
+     "value": "About 80%",
+     "sub": "of available U.S. market value",
+     "at": "eighty"
+    }
+   ],
+   "chips": [
+    {
+     "text": "The market's scoreboard",
+     "at": "scoreboard"
+    },
+    {
+     "text": "You buy a fund that copies it",
+     "at": "fund"
+    }
+   ],
+   "text": "Let's start simple. The S&P 500 is a stock market index: a list of about five hundred leading U.S. companies, tracked as one number. It's run by S&P Dow Jones Indices, and Fidelity notes it launched in nineteen fifty seven. Chase says it covers roughly eighty percent of the available value of the U.S. stock market. That's why people use it as a scoreboard. When the news says the market was up one percent today, they usually mean this index. One key point: you can't buy an index directly. You buy a fund that copies it."
+  },
+  {
+   "id": "s03",
+   "kind": "rows",
+   "chapter": "Who gets in",
+   "chapterTitle": "The rules: who gets into the S&P 500",
+   "broll": [
+    "13218",
+    "42664"
+   ],
+   "items": [
+    {
+     "name": "Size",
+     "desc": "Market value of about $22.7 billion or more",
+     "at": "size"
+    },
+    {
+     "name": "Profits",
+     "desc": "Positive earnings: last quarter and last 4",
+     "at": "profits"
+    },
+    {
+     "name": "Public shares",
+     "desc": "A big enough part must trade freely",
+     "at": "public"
+    },
+    {
+     "name": "Listing",
+     "desc": "Trades on a U.S. stock exchange",
+     "at": "listing"
+    },
+    {
+     "name": "Wait",
+     "desc": "New IPOs trade 12 months first",
+     "at": "wait"
+    }
+   ],
+   "footer": {
+    "text": "Not simply the 500 biggest companies",
+    "at": "twelve",
+    "tone": "accent"
+   },
+   "text": "It's not simply the five hundred biggest companies. A committee at S&P Dow Jones Indices picks members using rules. Size: as of twenty twenty six, a new member needs a market value of about twenty two point seven billion dollars or more. Profits: positive earnings in the latest quarter, and across the last four quarters added together. Public shares: a big enough part of the company must trade freely. Listing: it has to trade on a U.S. stock exchange. And new companies wait: after an IPO, a stock must trade for at least twelve months first."
+  },
+  {
+   "id": "s04",
+   "kind": "cards",
+   "chapter": "No fast track",
+   "chapterTitle": "Why giant IPOs don't get in fast",
+   "broll": [
+    "47793",
+    "4907"
+   ],
+   "items": [
+    {
+     "title": "Decision",
+     "value": "June 4, 2026",
+     "sub": "S&P consultation results",
+     "at": "june"
+    },
+    {
+     "title": "Waiting period",
+     "value": "12 months",
+     "sub": "stays the same",
+     "at": "twelve"
+    },
+    {
+     "title": "Size exception",
+     "value": "None",
+     "sub": "not based on size alone",
+     "at": "exceptions"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Nasdaq-100 chose a faster path",
+     "at": "nasdaq"
+    }
+   ],
+   "text": "That waiting rule made headlines this year. With giant companies like SpaceX, OpenAI and Anthropic preparing to go public, S&P ran a consultation on whether huge new stocks should get a fast track into the index. On June fourth, twenty twenty six, it said no. The twelve month waiting period stays, and S&P said exceptions should not be granted based on size alone. For you, that means an S&P 500 fund won't buy a hot new IPO on day one. Nasdaq took a different path: in March, it changed its guidelines to add large new listings to the Nasdaq one hundred faster."
+  },
+  {
+   "id": "s05",
+   "kind": "compare",
+   "chapter": "Weighting",
+   "chapterTitle": "How the index is weighted",
+   "broll": [
+    "46990",
+    "26758"
+   ],
+   "cards": [
+    {
+     "title": "Bigger company",
+     "sub": "bigger slice",
+     "at": "bigger"
+    },
+    {
+     "title": "Top 10 together",
+     "sub": "about 39%",
+     "at": "largest"
+    }
+   ],
+   "big": {
+    "value": "6.4%",
+    "sub": "Nvidia alone, Nov 23, 2026",
+    "at": "six"
+   },
+   "bars": [
+    {
+     "label": "10 largest companies",
+     "value": "39%",
+     "fill": 0.39,
+     "tone": "bad",
+     "at": "largest"
+    },
+    {
+     "label": "The other ~490",
+     "value": "61%",
+     "fill": 0.61,
+     "tone": "good",
+     "at": "remaining"
+    }
+   ],
+   "footer": {
+    "text": "A few giants move the whole index",
+    "at": "whole"
+   },
+   "text": "Here's the part many beginners miss. The S&P 500 is weighted by company size, measured by market value. Bigger companies count for more. As of November twenty third, Chase reports that Nvidia alone was about six point four percent of the index, down from almost nine percent at its May peak. And the ten largest companies together were about thirty nine percent. The other four hundred ninety or so share the remaining sixty one percent. So when a few giant tech stocks have a great or terrible week, the whole index feels it."
+  },
+  {
+   "id": "s06",
+   "kind": "rows",
+   "chapter": "The giants",
+   "chapterTitle": "The top 10 today vs 2001",
+   "broll": [
+    "47214",
+    "9330"
+   ],
+   "items": [
+    {
+     "name": "Apple",
+     "desc": "About $5.1 trillion",
+     "at": "apple"
+    },
+    {
+     "name": "Nvidia",
+     "desc": "About $4.0 trillion",
+     "at": "nvidia"
+    },
+    {
+     "name": "Microsoft",
+     "desc": "About $3.7 trillion",
+     "at": "microsoft"
+    },
+    {
+     "name": "Alphabet",
+     "desc": "About $3.0 trillion",
+     "at": "alphabet"
+    },
+    {
+     "name": "Amazon",
+     "desc": "About $2.5 trillion",
+     "at": "amazon"
+    }
+   ],
+   "footer": {
+    "text": "Of 2001's top 10, only Microsoft is still there",
+    "at": "only",
+    "tone": "accent"
+   },
+   "text": "Who are the giants? By market value on November twenty third, Chase lists Apple first at about five point one trillion dollars, then Nvidia near four trillion, Microsoft at three point seven, Alphabet near three trillion, and Amazon at two point five. Broadcom, Meta, Eli Lilly, Tesla and Berkshire Hathaway complete the top ten. Now compare that with September two thousand one. The top ten then included General Electric, Exxon Mobil, Pfizer and Citigroup. Of that whole list, only Microsoft is still in the top ten today. The index refreshes itself as winners rise and others shrink."
+  },
+  {
+   "id": "s07",
+   "kind": "cards",
+   "chapter": "Changes",
+   "chapterTitle": "How companies join and leave",
+   "broll": [
+    "42648",
+    "45923"
+   ],
+   "items": [
+    {
+     "title": "Rebalance",
+     "value": "Quarterly",
+     "sub": "3rd Friday: Mar, Jun, Sep, Dec",
+     "at": "quarter"
+    },
+    {
+     "title": "Feb 2026",
+     "value": "Ciena in",
+     "sub": "replaced Dayforce",
+     "at": "february"
+    },
+    {
+     "title": "Jun 2026",
+     "value": "2 joined",
+     "sub": "Marvell, Flex replaced Pool, Campbell's",
+     "at": "marvell"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Your fund adjusts automatically",
+     "at": "automatically"
+    }
+   ],
+   "text": "Membership changes all the time. The committee rebalances the index every quarter, on the third Friday of March, June, September and December, and it can also make changes after events like a merger or buyout. Some real examples from this year: in February, Ciena replaced Dayforce. And effective June twenty second, Marvell and Flex joined, replacing Pool Corporation and The Campbell's Company. If you own an S&P 500 fund, you don't have to do anything. The fund sells the stocks that leave and buys the ones that join, automatically."
+  },
+  {
+   "id": "s08",
+   "kind": "stat",
+   "chapter": "Returns",
+   "chapterTitle": "What the S&P 500 has returned",
+   "broll": [
+    "5461",
+    "30873"
+   ],
+   "badge": "Average yearly return since 1957",
+   "numberValue": 10,
+   "prefix": "~",
+   "unit": "%",
+   "sub": "Fidelity, March 2026 (dividends reinvested)",
+   "big": {
+    "at": "ten"
+   },
+   "chips": [
+    {
+     "text": "10 years to 2025: 14.8% a year",
+     "at": "fourteen"
+    },
+    {
+     "text": "30 years to 2025: 10.4% a year",
+     "at": "thirty"
+    },
+    {
+     "text": "Past returns don't predict the future",
+     "at": "past"
+    }
+   ],
+   "text": "So what has it actually returned? Fidelity says the S&P 500's average annual return has been about ten percent since its launch in nineteen fifty seven. Recent stretches have been better and worse. Fidelity's numbers through December twenty twenty five show about fourteen point eight percent a year over ten years, and ten point four percent a year over thirty years, counting reinvested dividends. But an average hides a lot. Past returns don't predict future ones, and the next part shows why the ride is never smooth."
+  },
+  {
+   "id": "s09",
+   "kind": "cards",
+   "chapter": "Bad years",
+   "chapterTitle": "The honest side: bad years",
+   "broll": [
+    "47796",
+    "4908"
+   ],
+   "items": [
+    {
+     "title": "2008",
+     "value": "-38.5%",
+     "sub": "price return",
+     "at": "thirty"
+    },
+    {
+     "title": "2022",
+     "value": "-18%",
+     "sub": "with dividends",
+     "at": "eighteen"
+    },
+    {
+     "title": "Losing year",
+     "value": "~1 in 3",
+     "sub": "odds in any single year",
+     "at": "chance"
+    }
+   ],
+   "chips": [
+    {
+     "text": "2023 and 2024: both +20% or more",
+     "at": "gained"
+    }
+   ],
+   "text": "Here's the honest side. The S&P 500 can fall hard. Using Motley Fool's yearly data, the index dropped about thirty eight and a half percent in two thousand eight on price alone, and about eighteen percent in twenty twenty two, even with dividends. Their data puts the chance of a losing year at roughly one in three. Then twenty twenty three and twenty twenty four both gained more than twenty percent. That's the deal: long run growth comes with short run drops. It's why many guides say money you need within a few years doesn't belong in stocks."
+  },
+  {
+   "id": "s10",
+   "kind": "rows",
+   "chapter": "Fees",
+   "chapterTitle": "How to invest: S&P 500 fund fees compared",
+   "broll": [
+    "4907",
+    "18296"
+   ],
+   "text": "To invest in the S&P 500, you buy an index fund or ETF that tracks it, through a brokerage or a retirement account. Fees are where these funds differ. NerdWallet's December list shows State Street's S P Y M at zero point zero two percent a year, Vanguard's V O O and iShares' I V V at zero point zero three, and the original S P Y at about zero point zero nine four five. On ten thousand dollars, that's about two dollars, three dollars, or nine dollars forty five a year. Fidelity says its own five hundred index fund charges zero point zero one five percent: a dollar fifty. These are examples, not recommendations.",
+   "items": [
+    {
+     "name": "SPYM",
+     "desc": "State Street: 0.02%, about $2 a year",
+     "at": "state"
+    },
+    {
+     "name": "VOO",
+     "desc": "Vanguard: 0.03%, about $3 a year",
+     "at": "vanguard"
+    },
+    {
+     "name": "IVV",
+     "desc": "iShares: 0.03%, about $3 a year",
+     "at": "ishares"
+    },
+    {
+     "name": "SPY",
+     "desc": "State Street: 0.0945%, about $9.45 a year",
+     "at": "original"
+    },
+    {
+     "name": "Fidelity 500",
+     "desc": "Index fund: 0.015%, about $1.50 a year",
+     "at": "fidelity"
+    }
+   ],
+   "footer": {
+    "text": "Yearly fee per $10,000 (Dec 2026). Examples, not advice",
+    "at": "examples",
+    "tone": "accent"
+   }
+  },
+  {
+   "id": "s11",
+   "kind": "steps",
+   "chapter": "Checklist",
+   "chapterTitle": "A simple beginner checklist",
+   "broll": [
+    "4806",
+    "46768"
+   ],
+   "items": [
+    {
+     "text": "Pick the account: 401(k), IRA or brokerage",
+     "at": "pick"
+    },
+    {
+     "text": "Compare expense ratios",
+     "at": "compare"
+    },
+    {
+     "text": "Choose a monthly amount you can keep up",
+     "at": "choose"
+    },
+    {
+     "text": "Turn on dividend reinvestment",
+     "at": "turn"
+    },
+    {
+     "text": "Know what you own: large U.S. companies",
+     "at": "remember"
+    }
+   ],
+   "footer": {
+    "text": "Education, not financial advice",
+    "at": "whole",
+    "tone": "accent"
+   },
+   "text": "If you're a beginner, here's a simple checklist many guides agree on. One: pick the account, like a workplace retirement plan, an IRA or a regular brokerage account. Two: compare expense ratios, because these funds track the same index. Three: choose an amount you can keep investing every month, through good years and bad ones. Four: turn on dividend reinvestment, since Fidelity's return figures count reinvested dividends. Five: remember what the index is: one big basket of large U.S. companies, with heavy tech exposure right now. It isn't the whole world, and it isn't small companies."
+  },
+  {
+   "id": "s12",
+   "kind": "verdict",
+   "chapter": "Bottom line",
+   "chapterTitle": "The bottom line",
+   "broll": [
+    "26923",
+    "41541"
+   ],
+   "badge": "Bottom line",
+   "title": "Simple, not risk-free",
+   "sub": "Know what you own, keep fees low, give it time",
+   "text": "So here's the bottom line. The S&P 500 is a rules based list of about five hundred large U.S. companies, chosen by a committee and weighted by size. It has averaged about ten percent a year since nineteen fifty seven, with painful drops along the way. Today it's more concentrated in a few giants than it has been in decades. That makes it simple, cheap and widely used, but not risk free. Know what you own, keep fees low, and give it time."
+  },
+  {
+   "id": "s13",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "31407",
+    "50759"
+   ],
+   "title": "Do you own an S&P 500 fund?",
+   "accent": [
+    4,
+    5
+   ],
+   "next": "Subscription Creep: What Americans Really Spend on Subscriptions",
+   "text": "That's the S&P 500, explained from zero. Do you already own an S&P 500 fund, or are you still deciding? Tell me in the comments. If you want clear, researched guides to smart money and AI tools, subscribe to Future Money Lab. Next up: subscription creep, and what Americans really spend on subscriptions. Remember, this video is education, not financial advice."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "S&P 500",
+   "line2": "EXPLAINED",
+   "tag": "From zero, 2026"
+  },
+  "b": {
+   "big": "10 STOCKS",
+   "line2": "= 39%",
+   "tag": "What you really own"
+  }
+ },
+ "youtube": {
+  "title": "What Is the S&P 500? Everything a Beginner Needs to Know (2026)",
+  "summary": "What is the S&P 500, who decides which companies get in, and how do beginners invest in it? I researched S&P Dow Jones Indices, Fidelity, Chase, NerdWallet and Motley Fool (checked December 2026) to explain the index from zero: the entry rules ($22.7B market cap, profits, 12-month IPO wait), why S&P said no to fast-tracking giant IPOs in June 2026, how size weighting means 10 companies are about 39% of the index, how members change, what it has returned since 1957, its worst years, and what S&P 500 funds cost per $10,000.",
+  "details": "Facts mentioned (checked December 2026):\n- Chase, S&P 500's biggest stocks over time (Dec 1, 2026; data as of Nov 23, 2026): 10 largest companies about 39% of the index, roughly double 2015, near early-1930s concentration levels; Nvidia about 6.4% (8.9% at May peak); top 10 by market cap: Apple $5.09T, Nvidia $3.99T, Microsoft $3.66T, Alphabet $2.98T, Amazon $2.51T, Broadcom, Meta, Eli Lilly, Tesla, Berkshire Hathaway; of the Sept 2001 top 10 only Microsoft remains.\n- Chase, Why do companies move in and out of the S&P 500 (Jul 2026): committee at S&P Dow Jones Indices; U.S. exchange listing; market cap $22.7B or more as of June 2026; positive GAAP earnings in the latest quarter and over the last four quarters; public float; quarterly rebalancing on the third Friday of March, June, September and December; Ciena replaced Dayforce (Feb 2026); Marvell and Flex replaced Pool Corp and The Campbell's Company (effective June 22, 2026); about 80% coverage of available market cap.\n- S&P Dow Jones Indices (Jul 1, 2025): S&P 500 addition threshold US$22.7B, reviewed quarterly.\n- S&P Dow Jones Indices consultation results (Jun 4, 2026) and AP (Jun 5, 2026): no fast entry for megacap IPOs; 12-month IPO seasoning stays; no exceptions based solely on market cap; Nasdaq changed Nasdaq-100 guidelines in March 2026 to add large IPOs faster.\n- Fidelity (Mar 2026): average annual return about 10% since 1957; through Dec 2025: 10-year 14.8%, 30-year 10.4% a year (total return); Fidelity 500 Index Fund expense ratio 0.015% ($1.50 per $10,000).\n- Motley Fool annual returns: 2008 -38.49% (price), 2022 -18.04% (total return), 2023 +26.06%, 2024 +24.88% (total return); about a one-in-three chance of a losing year.\n- NerdWallet (Dec 1, 2026): expense ratios SPYM 0.02%, VOO 0.03%, IVV 0.03%, SPY 0.0945%.\n- Funds named are examples, not recommendations. Past returns do not predict future returns. Education only, not financial advice.",
+  "sources": [
+   {
+    "name": "Chase: S&P 500's biggest stocks over time (Dec 2026)",
+    "url": "https://www.chase.com/personal/investments/learning-and-insights/article/sp-500-biggest-stocks-over-time"
+   },
+   {
+    "name": "Chase: Why do companies move in and out of the S&P 500",
+    "url": "https://www.chase.com/personal/investments/learning-and-insights/article/why-do-companies-move-in-and-out-of-sp-500"
+   },
+   {
+    "name": "S&P DJI: S&P Composite 1500 market cap guidelines (Jul 2025)",
+    "url": "https://press.spglobal.com/2025-07-01-S-P-Dow-Jones-Indices-Announces-Update-to-S-P-Composite-1500-Market-Cap-Guidelines"
+   },
+   {
+    "name": "S&P DJI: Consultation on MegaCap companies, results (Jun 2026)",
+    "url": "https://press.spglobal.com/2026-06-04-S-P-Dow-Jones-Indices-Consultation-on-Treatment-of-MegaCap-Companies-Results"
+   },
+   {
+    "name": "AP via KSAT: S&P decides against fast-tracking megacap IPOs",
+    "url": "https://www.ksat.com/business/2026/06/05/operator-of-sp-500-decides-against-fast-tracking-megacap-ipos-into-its-stock-indexes/"
+   },
+   {
+    "name": "Fidelity: S&P 500 average return",
+    "url": "https://www.fidelity.com/learning-center/trading-investing/sp-500-average-return"
+   },
+   {
+    "name": "Motley Fool: S&P 500 annual returns",
+    "url": "https://www.fool.com/investing/stock-market/indexes/sp-500/annual-returns"
+   },
+   {
+    "name": "NerdWallet: The top S&P 500 ETFs (Dec 2026)",
+    "url": "https://www.nerdwallet.com/investing/learn/sp-500-etfs"
+   }
+  ],
+  "tags": [
+   "what is the s&p 500",
+   "s&p 500 explained",
+   "s&p 500 for beginners",
+   "s&p 500 index fund",
+   "index funds",
+   "VOO vs IVV",
+   "s&p 500 returns",
+   "investing for beginners",
+   "stock market for beginners",
+   "personal finance",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#Investing",
+   "#SP500",
+   "#PersonalFinance"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s03"
+   ],
+   "headline": "Not just the 500 biggest companies",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s06"
+   ],
+   "headline": "Only 1 of 2001's top 10 is still there",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s05"
+   ],
+   "headline": "10 stocks = 39% of the S&P 500",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 467193103,
+  "publishAt": "2026-12-21T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 467193290,
+   "publishAt": "2026-12-21T02:45:00+05:00"
+  },
+  {
+   "postId": 467193304,
+   "publishAt": "2026-12-21T06:45:00+05:00"
+  },
+  {
+   "postId": 467193328,
+   "publishAt": "2026-12-21T21:15:00+05:00"
+  }
+ ]
+}
