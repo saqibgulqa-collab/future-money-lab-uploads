@@ -1,0 +1,588 @@
+{
+ "id": "E44",
+ "num": 39,
+ "status": "scheduled",
+ "pillar": "B",
+ "title": "Subscription Creep: What Americans Really Spend on Subscriptions",
+ "music": "music_759.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "The $133 gap",
+   "chapterTitle": "Intro: the $133 a month gap",
+   "broll": [
+    "4908",
+    "18296"
+   ],
+   "badge": "Monthly subscription spend people didn't realize",
+   "numberValue": 133,
+   "prefix": "$",
+   "unit": "/mo",
+   "sub": "C+R Research survey of 1,000 U.S. consumers",
+   "big": {
+    "at": "gap"
+   },
+   "chips": [
+    {
+     "text": "Guess: $86 a month",
+     "at": "eighty"
+    },
+    {
+     "text": "Real total: $219",
+     "at": "real"
+    }
+   ],
+   "text": "When researchers asked one thousand Americans to guess what they spend on subscriptions each month, the average guess was eighty six dollars. When those same people listed every subscription line by line, the real number was two hundred nineteen dollars. That's a gap of one hundred thirty three dollars a month, or almost sixteen hundred dollars a year. This is subscription creep: small charges that pile up quietly. In this video, I researched four recent surveys and the current cancellation rules to show what Americans really spend, which subscriptions go unused most, why we don't cancel, and a thirty minute audit to fix it."
+  },
+  {
+   "id": "s02",
+   "kind": "cards",
+   "chapter": "Three numbers",
+   "chapterTitle": "Why the surveys disagree",
+   "broll": [
+    "4915",
+    "46990"
+   ],
+   "items": [
+    {
+     "title": "CNET 2026",
+     "value": "$111/mo",
+     "sub": "subscriptions people use",
+     "at": "cnet"
+    },
+    {
+     "title": "C+R Research",
+     "value": "$219/mo",
+     "sub": "itemized, line by line",
+     "at": "itemize"
+    },
+    {
+     "title": "DepositAccounts",
+     "value": "$84/mo",
+     "sub": "4.5 digital apps",
+     "at": "deposit"
+    }
+   ],
+   "chips": [
+    {
+     "text": "CNET: up 23% in a year",
+     "at": "percent"
+    },
+    {
+     "text": "Different lists, same trend",
+     "at": "trend"
+    }
+   ],
+   "text": "First, why do the numbers disagree? Each survey counts different things. CNET's twenty twenty six survey found the average American spends about one hundred eleven dollars a month on subscriptions they use, up twenty three percent from last year. C and R Research asked people to itemize everything, and landed at two hundred nineteen dollars. A DepositAccounts analysis of digital apps found four and a half services at about eighty four dollars a month. Some lists include memberships, some only apps. But every source shows the same trend: it's more than people think, and it's rising."
+  },
+  {
+   "id": "s03",
+   "kind": "compare",
+   "chapter": "Guess vs real",
+   "chapterTitle": "What people guess vs what they pay",
+   "broll": [
+    "4806",
+    "18302"
+   ],
+   "cards": [
+    {
+     "title": "What people guessed",
+     "sub": "$86 a month",
+     "at": "guessed"
+    },
+    {
+     "title": "What they listed",
+     "sub": "$219 a month",
+     "at": "listed"
+    }
+   ],
+   "big": {
+    "value": "2.5x",
+    "sub": "real total vs the guess",
+    "at": "half"
+   },
+   "bars": [
+    {
+     "label": "Off by $100 to $199",
+     "value": "~1 in 3",
+     "fill": 0.33,
+     "tone": "bad",
+     "at": "third"
+    },
+    {
+     "label": "Off by $200 or more",
+     "value": "~1 in 4",
+     "fill": 0.24,
+     "tone": "bad",
+     "at": "quarter"
+    }
+   ],
+   "footer": {
+    "text": "74% say recurring costs are easy to forget",
+    "at": "seventy",
+    "tone": "accent"
+   },
+   "text": "In one study by C and R Research, people guessed their monthly subscription spending with only ten seconds to answer, then listed what they actually pay. The guess averaged eighty six dollars. The real total was two hundred nineteen, about two and a half times higher. Almost one third of people were off by one hundred to one hundred ninety nine dollars a month. Nearly a quarter were off by two hundred dollars or more. And seventy four percent said recurring costs are easy to forget. A charge you never see is a charge you never question."
+  },
+  {
+   "id": "s04",
+   "kind": "stat",
+   "chapter": "Unused",
+   "chapterTitle": "How many subscriptions go unused",
+   "broll": [
+    "4908",
+    "221"
+   ],
+   "badge": "Adults with at least one unused paid subscription",
+   "numberValue": 60,
+   "unit": "%",
+   "sub": "Self Financial survey, 1,272 U.S. adults, March 2026",
+   "big": {
+    "at": "sixty"
+   },
+   "chips": [
+    {
+     "text": "2.6 unused per person",
+     "at": "point"
+    },
+    {
+     "text": "$26.79 a month wasted",
+     "at": "cents"
+    },
+    {
+     "text": "CNET: ~$252 a year forgotten",
+     "at": "fifty"
+    }
+   ],
+   "text": "Next: how much of it goes unused? A survey of one thousand two hundred seventy two U.S. adults, run for the credit building company Self Financial in March twenty twenty six, defined unused as paid for, but not touched in thirty days. About sixty percent had at least one unused paid subscription. The average was two point six unused subscriptions per person, worth about twenty six dollars and seventy nine cents a month. CNET's survey points the same way: roughly two hundred fifty two dollars a year goes to subscriptions people forget about."
+  },
+  {
+   "id": "s05",
+   "kind": "rows",
+   "chapter": "Most unused",
+   "chapterTitle": "The most unused subscriptions",
+   "broll": [
+    "4907",
+    "4915"
+   ],
+   "items": [
+    {
+     "name": "ChatGPT",
+     "desc": "50.4% of subscribers unused for 30+ days",
+     "at": "chatgpt"
+    },
+    {
+     "name": "DoorDash",
+     "desc": "48.2% unused for 30+ days",
+     "at": "doordash"
+    },
+    {
+     "name": "Disney+",
+     "desc": "44.4% unused for 30+ days",
+     "at": "disney"
+    },
+    {
+     "name": "Netflix",
+     "desc": "38.1% unused for 30+ days",
+     "at": "netflix"
+    },
+    {
+     "name": "Claude",
+     "desc": "27.2%: lowest of the AI tools listed",
+     "at": "claude"
+    }
+   ],
+   "footer": {
+    "text": "Self Financial survey, March 2026",
+    "at": "lesson",
+    "tone": "accent"
+   },
+   "text": "A Self Financial survey from March twenty twenty six broke unused rates down by service, and some names may surprise you. Among people paying for ChatGPT, about fifty percent hadn't used it in thirty days. DoorDash: forty eight percent. Disney Plus: forty four percent. Netflix: thirty eight percent. Even the lowest AI tool on the list, Claude, sat at twenty seven percent. The lesson isn't that these services are bad. It's that a subscription you started in one busy month can keep billing long after the need is gone. AI tools are the newest place for creep to hide."
+  },
+  {
+   "id": "s06",
+   "kind": "questions",
+   "chapter": "Why we stay",
+   "chapterTitle": "Why people don't cancel",
+   "broll": [
+    "46768",
+    "4908"
+   ],
+   "items": [
+    {
+     "text": "Fear of missing out: 52%",
+     "at": "fear"
+    },
+    {
+     "text": "Simply forgetting: 52%",
+     "at": "forgetting"
+    },
+    {
+     "text": "Convenience or habit: 44%",
+     "at": "convenience"
+    },
+    {
+     "text": "Cancelling is too complicated: 24%",
+     "at": "complicated"
+    }
+   ],
+   "footer": {
+    "text": "70% forgot to cancel a free trial",
+    "at": "seventy",
+    "tone": "bad"
+   },
+   "text": "So why don't we just cancel? In the Self Financial survey, sixty seven percent said they had wanted to cancel a subscription but didn't. The top reasons: fear of missing out, at fifty two percent. Simply forgetting, also about fifty two percent. Convenience or habit, forty four percent. And about twenty four percent said the cancellation process was too complicated. Free trials make it worse: seventy percent said they had forgotten to cancel a free trial at some point. A trial that quietly turns paid is the classic first step of subscription creep."
+  },
+  {
+   "id": "s07",
+   "kind": "cards",
+   "chapter": "Price creep",
+   "chapterTitle": "Prices keep rising too",
+   "broll": [
+    "9607",
+    "18263"
+   ],
+   "items": [
+    {
+     "title": "Digital apps vs 2020",
+     "value": "+19%",
+     "sub": "15 services (DepositAccounts)",
+     "at": "nineteen"
+    },
+    {
+     "title": "Disney+ ad-free",
+     "value": "$18.99",
+     "sub": "more than double 6 years ago",
+     "at": "disney"
+    },
+    {
+     "title": "Apple TV standard",
+     "value": "+108%",
+     "sub": "since 2020",
+     "at": "apple"
+    }
+   ],
+   "chips": [
+    {
+     "text": "iCloud storage got cheaper",
+     "at": "icloud"
+    },
+    {
+     "text": "8 streaming price hikes in 2026",
+     "at": "eight"
+    }
+   ],
+   "text": "Creep isn't only new sign ups. Prices on the services you keep also go up. A DepositAccounts analysis of fifteen popular apps, reported by CBS News, found Americans pay nineteen percent more for digital subscriptions than in twenty twenty. The Disney Plus ad free plan is now eighteen ninety nine a month, more than double its price six years earlier. Apple TV's standard plan is up one hundred eight percent since twenty twenty. Not everything rose: iCloud storage got cheaper. But CNET counted eight video and music platforms that raised prices since the start of twenty twenty six."
+  },
+  {
+   "id": "s08",
+   "kind": "pricelist",
+   "chapter": "Creep math",
+   "chapterTitle": "How small charges add up",
+   "broll": [
+    "18302",
+    "46990"
+   ],
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Netflix standard price hike, 2026",
+     "value": "+$2",
+     "num": 2,
+     "at": "netflix"
+    },
+    {
+     "label": "YouTube Premium price hike, 2026",
+     "value": "+$2",
+     "num": 2,
+     "at": "youtube"
+    },
+    {
+     "label": "Average unused subscriptions",
+     "value": "$26.79",
+     "num": 26.79,
+     "at": "unused"
+    }
+   ],
+   "total": {
+    "label": "Creep per month (example)",
+    "yearly": {
+     "text": "About $370 a year",
+     "at": "three",
+     "tone": "bad"
+    },
+    "callout": {
+     "text": "Guess gap: ~$1,596 a year",
+     "at": "sixteen"
+    }
+   },
+   "text": "Here's how small numbers add up. Take two price hikes CNET reported this year: two dollars more a month for standard Netflix, and two dollars more for YouTube Premium. Add the average unused subscriptions from the Self Financial survey, about twenty six dollars and seventy nine cents a month. That's roughly thirty one dollars a month, or about three hundred seventy dollars a year, for nothing new. And remember the guessing gap from the start: one hundred thirty three dollars a month adds up to almost sixteen hundred dollars a year. Monthly pricing makes everything look small."
+  },
+  {
+   "id": "s09",
+   "kind": "rows",
+   "chapter": "Your rights",
+   "chapterTitle": "Cancellation rules in 2026",
+   "broll": [
+    "45923",
+    "42648"
+   ],
+   "items": [
+    {
+     "name": "ROSCA",
+     "desc": "Online: clear terms, consent, simple way to stop",
+     "at": "restore"
+    },
+    {
+     "name": "FTC rule",
+     "desc": "FTC rule thrown out by an appeals court in 2025",
+     "at": "click"
+    },
+    {
+     "name": "FTC 2026",
+     "desc": "New rulemaking started in March 2026",
+     "at": "march"
+    },
+    {
+     "name": "State laws",
+     "desc": "About 30 states have auto-renewal laws",
+     "at": "thirty"
+    },
+    {
+     "name": "California",
+     "desc": "Requires yearly renewal reminders",
+     "at": "california"
+    }
+   ],
+   "footer": {
+    "text": "Rules change: check ftc.gov",
+    "at": "check",
+    "tone": "accent"
+   },
+   "text": "What about the law? In the U.S., the Restore Online Shoppers' Confidence Act, from twenty ten, still requires online sellers to clearly show the terms, get your consent before charging, and give you a simple way to stop recurring charges. The FTC's broader click to cancel rule was thrown out by a federal appeals court in twenty twenty five, on procedural grounds. In March twenty twenty six, the FTC started a new rulemaking process. Meanwhile, about thirty states have their own automatic renewal laws, and California requires yearly renewal reminders. Rules keep changing, so check the FTC's site for updates."
+  },
+  {
+   "id": "s10",
+   "kind": "steps",
+   "chapter": "30-minute audit",
+   "chapterTitle": "The 30-minute subscription audit",
+   "broll": [
+    "4806",
+    "4907"
+   ],
+   "items": [
+    {
+     "text": "Pull 12 months of bank and card statements",
+     "at": "pull"
+    },
+    {
+     "text": "Check your Apple or Google app store subscriptions",
+     "at": "check"
+    },
+    {
+     "text": "List each one with its last-used date",
+     "at": "list"
+    },
+    {
+     "text": "Keep, cancel, downgrade or pause",
+     "at": "decide"
+    },
+    {
+     "text": "Set a reminder before every free trial ends",
+     "at": "whenever"
+    }
+   ],
+   "footer": {
+    "text": "Repeat once a quarter",
+    "at": "quarter",
+    "tone": "good"
+   },
+   "text": "Here's a thirty minute subscription audit. One: pull the last twelve months of bank and card statements, so yearly renewals show up too. Two: check the subscriptions page in your Apple or Google app store account, since many charges run through there. Three: list every subscription with the last date you actually used it. Four: for each one, decide: keep, cancel, downgrade, or pause. Five: whenever you start a free trial, set a reminder two days before it ends. Repeat the audit once a quarter. It's a small habit that catches creep early."
+  },
+  {
+   "id": "s11",
+   "kind": "cards",
+   "chapter": "Pay less",
+   "chapterTitle": "Keep the service, pay less",
+   "broll": [
+    "42653",
+    "4915"
+   ],
+   "items": [
+    {
+     "title": "Rotate and pause",
+     "value": "One at a time",
+     "sub": "watch, then cancel before renewal",
+     "at": "rotate"
+    },
+    {
+     "title": "Ad-supported tier",
+     "value": "Lower price",
+     "sub": "if ads don't bother you",
+     "at": "ad"
+    },
+    {
+     "title": "Annual billing",
+     "value": "Keepers only",
+     "sub": "only if you'll use it all year",
+     "at": "annual"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Student and military discounts",
+     "at": "student"
+    },
+    {
+     "text": "Bundles you'd buy anyway",
+     "at": "bundles"
+    }
+   ],
+   "text": "Cutting doesn't always mean losing the service. One popular approach, the rotate and pause method mentioned in CNET's coverage, means keeping one streaming service at a time: watch what you want, then cancel before the next billing date and switch. Another is an ad supported tier, if ads don't bother you. Annual billing can cost less, but only for services you're sure you'll use all year, or it becomes creep paid in advance. Also check student and military discounts, and bundles, but only bundles of things you'd pay for anyway."
+  },
+  {
+   "id": "s12",
+   "kind": "verdict",
+   "chapter": "Bottom line",
+   "chapterTitle": "The bottom line",
+   "broll": [
+    "26923",
+    "41541"
+   ],
+   "badge": "Bottom line",
+   "title": "Audit beats willpower",
+   "sub": "Know the real number, then make every charge earn its place",
+   "text": "So here's the bottom line. Depending on the survey, Americans spend somewhere between about eighty and two hundred twenty dollars a month on subscriptions, and most of us guess far too low. Around six in ten people pay for at least one subscription they haven't used in a month, and prices keep rising. You don't need to cancel everything. You need the real number. Do the audit, keep what you truly use, and make every charge earn its place."
+  },
+  {
+   "id": "s13",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "31407",
+    "50759"
+   ],
+   "title": "What's your most forgotten subscription?",
+   "accent": [
+    3,
+    4
+   ],
+   "next": "AI Study Tools That Actually Help Students Learn",
+   "text": "That's subscription creep, explained with real data. What's the one subscription you forgot you were paying for? Tell me in the comments, and how much it cost you. If you want clear, researched guides to smart money and AI tools, subscribe to Future Money Lab. Next up: AI study tools that actually help students learn. Remember, this video is education, not financial advice."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "$219",
+   "line2": "NOT $86",
+   "tag": "What subscriptions really cost"
+  },
+  "b": {
+   "big": "SUBSCRIPTION",
+   "line2": "CREEP",
+   "tag": "60% pay for unused ones"
+  }
+ },
+ "youtube": {
+  "title": "Subscription Creep: What Americans Really Spend (2026 Data)",
+  "summary": "How much do Americans really spend on subscriptions? I researched four recent surveys (CNET, C+R Research, Self Financial, DepositAccounts via CBS News) and the current cancellation rules (checked December 2026) to show the gap between what people guess ($86 a month) and what they actually pay ($219), which subscriptions go unused most, why people don't cancel, how prices keep rising, and a simple 30-minute subscription audit.",
+  "details": "Facts mentioned (checked December 2026):\n- C+R Research survey of 1,000 U.S. consumers (via GCN, Aug 2026, and The Motley Fool): estimated $86 a month, itemized $219 a month, a $133 gap ($1,596 a year); almost one-third underestimated by $100-$199, nearly a quarter by $200+; respondents had 10 seconds to estimate; 74% said recurring costs are easy to forget.\n- CNET 2026 subscription survey (via WFSB, Jul 16 2026, and BGR, Jun 27 2026): about $111 a month ($1,332 a year) on subscriptions people use, up 23% from last year; about $252 a year on unused/forgotten subscriptions; eight video and music streaming platforms raised prices since the start of 2026, incl. +$2/month for standard Netflix and +$2/month for YouTube Premium; rotate-and-pause tip.\n- Self Financial survey (March 2026, 1,272 U.S. adults; Self Financial is a credit-builder company): 59.9% have at least one unused paid subscription (unused = not used in 30 days); 2.6 unused per person; $26.79 a month; 70% forgot to cancel a free trial at some point; 66.9% wanted to cancel but didn't (fear of missing out 52.3%, forgetfulness 51.7%, convenience/habit 44.2%, cancellation too complicated 23.8%); unused rates: ChatGPT 50.4%, DoorDash 48.2%, Disney+ 44.4%, Netflix 38.1%, Claude 27.2%.\n- CBS News (Feb 2026) on DepositAccounts analyses: 19% more for 15 digital services than in 2020; 4.5 services at about $84 a month; Disney+ ad-free $18.99, more than double six years ago; Apple TV standard up 108% since 2020; iCloud storage cheaper.\n- Jones Day (May 2026) and Covington (Mar 2026): the FTC's 2024 click-to-cancel rule was vacated by the Eighth Circuit in 2025 on procedural grounds; the FTC announced a new rulemaking (ANPRM) on March 11, 2026; ROSCA (2010) requires clear disclosure, express consent and simple cancellation for online subscriptions; about 30 states have automatic-renewal laws; California requires annual reminders.\n- Example math in the video ($30.79 a month, about $370 a year) combines figures from different sources for illustration.\n- Education only, not financial or legal advice.",
+  "sources": [
+   {
+    "name": "GCN: Most Americans guess what they spend a month on subscriptions (Aug 2026)",
+    "url": "https://gcn.com/most-americans-guess-spend-month-subscriptions/21150/"
+   },
+   {
+    "name": "The Motley Fool: Americans spend $133 more than they realize on subscriptions",
+    "url": "https://fool.com/the-ascent/personal-finance/articles/survey-finds-americans-spend-133-more-than-they-realize-on-monthly-subscription-fees/"
+   },
+   {
+    "name": "WFSB: Average American now spending $111 a month on subscriptions (Jul 2026)",
+    "url": "https://www.wfsb.com/2026/07/16/average-american-now-spending-111-month-subscriptions-study-finds/"
+   },
+   {
+    "name": "BGR: How much subscriptions cost the average American (Jun 2026)",
+    "url": "https://bgr.com/2201990/how-much-subscriptions-cost-average-american/"
+   },
+   {
+    "name": "Self Financial: The cost of unused paid subscriptions 2026",
+    "url": "https://www.self.inc/info/cost-of-unused-paid-subscriptions/"
+   },
+   {
+    "name": "CBS News: Subscribing to digital apps has gotten a lot more expensive (Feb 2026)",
+    "url": "https://www.cbsnews.com/news/digital-subscription-prices-rising-disney-apple"
+   },
+   {
+    "name": "Jones Day: FTC revives click-to-cancel rule (May 2026)",
+    "url": "https://www.jonesday.com/en/insights/2026/05/ftc-revives-clicktocancel-rule-new-risks-for-subscription-businesses"
+   },
+   {
+    "name": "Covington: FTC launches new rulemaking on the Negative Option Rule (Mar 2026)",
+    "url": "https://www.cov.com/en/news-and-insights/insights/2026/03/ftc-launches-new-rulemaking-on-the-negative-option-rule"
+   }
+  ],
+  "tags": [
+   "subscription creep",
+   "how much do Americans spend on subscriptions",
+   "unused subscriptions",
+   "cancel subscriptions",
+   "subscription audit",
+   "save money",
+   "budgeting tips",
+   "streaming price increases",
+   "click to cancel",
+   "personal finance",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#PersonalFinance",
+   "#Budgeting",
+   "#SaveMoney"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s03"
+   ],
+   "headline": "People guess $86. The real number: $219",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s05"
+   ],
+   "headline": "Half of ChatGPT payers skipped it 30 days",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s07"
+   ],
+   "headline": "Disney+ ad-free more than doubled in 6 years",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 470692609,
+  "publishAt": "2026-12-22T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 470692780,
+   "publishAt": "2026-12-22T02:45:00+05:00",
+   "title": "People guess $86. The real number: $219"
+  },
+  {
+   "postId": 470692795,
+   "publishAt": "2026-12-22T06:45:00+05:00",
+   "title": "Half of ChatGPT payers skipped it 30 days"
+  },
+  {
+   "postId": 470692809,
+   "publishAt": "2026-12-22T21:15:00+05:00",
+   "title": "Disney+ ad-free more than doubled in 6 years"
+  }
+ ]
+}
