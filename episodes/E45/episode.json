@@ -1,0 +1,560 @@
+{
+ "id": "E45",
+ "num": 47,
+ "status": "scheduled",
+ "pillar": "A",
+ "title": "AI Study Tools That Actually Help Students Learn",
+ "music": "music_744.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "Same tech, opposite results",
+   "chapterTitle": "Intro: AI can help or hurt learning",
+   "broll": [
+    "50109",
+    "4907"
+   ],
+   "badge": "U.S. teens who use AI chatbots for schoolwork",
+   "numberValue": 54,
+   "unit": "%",
+   "sub": "Pew Research Center, 1,458 teens, fall 2025",
+   "big": {
+    "at": "fifty"
+   },
+   "chips": [
+    {
+     "text": "Study 1: exam scores 17% worse",
+     "at": "seventeen"
+    },
+    {
+     "text": "Study 2: learning gains more than doubled",
+     "at": "double"
+    }
+   ],
+   "text": "More than half of American teens, fifty four percent, now use AI chatbots to help with schoolwork, according to a Pew Research survey of one thousand four hundred fifty eight teens. But here's the tension. In one large study, students who practiced with a plain chatbot scored seventeen percent worse on the final exam. In another, students with a well designed AI tutor saw learning gains more than double a normal class. Same technology, opposite results. In this video, I researched both studies and the official study modes in ChatGPT, Gemini and Claude, to show which setup actually helps you learn, and how to use it."
+  },
+  {
+   "id": "s02",
+   "kind": "compare",
+   "chapter": "The crutch effect",
+   "chapterTitle": "Study 1: when a chatbot hurt exam scores",
+   "broll": [
+    "45923",
+    "4907"
+   ],
+   "cards": [
+    {
+     "title": "Plain chatbot",
+     "sub": "answers anything",
+     "at": "plain"
+    },
+    {
+     "title": "AI tutor",
+     "sub": "hints, not answers",
+     "at": "tutor"
+    }
+   ],
+   "big": {
+    "value": "-17%",
+    "sub": "exam score, plain chatbot group",
+    "at": "exam"
+   },
+   "bars": [
+    {
+     "label": "Practice: AI tutor group",
+     "value": "+127%",
+     "fill": 1,
+     "tone": "good",
+     "at": "hundred"
+    },
+    {
+     "label": "Exam: plain chatbot group",
+     "value": "-17%",
+     "fill": 0.17,
+     "tone": "bad",
+     "at": "seventeen"
+    },
+    {
+     "label": "Exam: AI tutor group",
+     "value": "about the same",
+     "fill": 0.5,
+     "tone": "accent",
+     "at": "same"
+    }
+   ],
+   "footer": {
+    "text": "Nearly 1,000 high school students, Turkey (Wharton)",
+    "at": "crutch",
+    "tone": "accent"
+   },
+   "text": "One study comes from researchers at Wharton, with nearly one thousand high school math students in Turkey. One group practiced with a plain chatbot similar to ChatGPT. A second group used a tutor version, built with teachers, that gave hints instead of answers. A third group only had textbooks and notes. During practice, the plain chatbot group performed forty eight percent better, and the tutor group one hundred twenty seven percent better. Then came the exam, with no AI allowed. The plain chatbot group scored seventeen percent worse than students who never had AI. The tutor group scored about the same. The researchers' explanation: many students used the chatbot as a crutch."
+  },
+  {
+   "id": "s03",
+   "kind": "cards",
+   "chapter": "The Harvard tutor",
+   "chapterTitle": "Study 2: an AI tutor that doubled learning",
+   "broll": [
+    "50109",
+    "221"
+   ],
+   "items": [
+    {
+     "title": "Students",
+     "value": "194",
+     "sub": "Harvard physics, fall 2023",
+     "at": "hundred"
+    },
+    {
+     "title": "Learning gains",
+     "value": "2x+",
+     "sub": "vs active-learning class",
+     "at": "double"
+    },
+    {
+     "title": "Median time",
+     "value": "49 min",
+     "sub": "vs ~60 min in class",
+     "at": "forty"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Scientific Reports, June 2025",
+     "at": "published"
+    },
+    {
+     "text": "Engagement: 4.1 vs 3.6",
+     "at": "engaged"
+    }
+   ],
+   "text": "Now for a study with the opposite result. At Harvard, physicist Greg Kestin and his colleagues ran a randomized trial with one hundred ninety four students in an introductory physics course. Each student learned some lessons in a strong in class active learning session, and other lessons with a custom AI tutor. The results were published in Scientific Reports in June twenty twenty five. Learning gains with the AI tutor were more than double the gains from class. And it was faster: the median student finished in forty nine minutes, compared with about sixty minutes of class time. Students also said they felt more engaged."
+  },
+  {
+   "id": "s04",
+   "kind": "rows",
+   "chapter": "What worked",
+   "chapterTitle": "What the good AI tutor did differently",
+   "broll": [
+    "42664",
+    "46768"
+   ],
+   "items": [
+    {
+     "name": "Guided, step by step",
+     "desc": "Walked through each part of each problem",
+     "at": "guided"
+    },
+    {
+     "name": "Small pieces",
+     "desc": "Kept the load low so students weren't overwhelmed",
+     "at": "small"
+    },
+    {
+     "name": "Quick feedback",
+     "desc": "Specific feedback right after each attempt",
+     "at": "feedback"
+    },
+    {
+     "name": "Own pace",
+     "desc": "Students moved at their own speed",
+     "at": "pace"
+    },
+    {
+     "name": "Checked accuracy",
+     "desc": "Teacher-written solutions in the instructions",
+     "at": "accuracy"
+    }
+   ],
+   "footer": {
+    "text": "Design matters more than the brand of AI",
+    "at": "matters",
+    "tone": "accent"
+   },
+   "text": "So what made the Harvard tutor work, when the plain chatbot didn't? The paper lists the design choices. It guided students through each part of each problem in order, instead of handing over a full answer. It kept things in small pieces, so students weren't overloaded. It gave timely, specific feedback after each attempt. Students could set their own pace. And to protect accuracy, the team wrote step by step solutions into the instructions, so the AI wasn't guessing. The lesson is that design matters more than the brand of AI. And the big three chatbots have now built modes that copy this idea."
+  },
+  {
+   "id": "s05",
+   "kind": "cards",
+   "chapter": "ChatGPT",
+   "chapterTitle": "ChatGPT study mode",
+   "broll": [
+    "4907",
+    "1730"
+   ],
+   "items": [
+    {
+     "title": "Launched",
+     "value": "July 2025",
+     "sub": "study mode in ChatGPT",
+     "at": "july"
+    },
+    {
+     "title": "Plans",
+     "value": "Free and up",
+     "sub": "Free, Plus, Pro, Team",
+     "at": "free"
+    },
+    {
+     "title": "Turn it on",
+     "value": "Tools menu",
+     "sub": "pick 'Study and learn'",
+     "at": "tools"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Socratic questions and hints",
+     "at": "socratic"
+    },
+    {
+     "text": "Quick quizzes with feedback",
+     "at": "quizzes"
+    },
+    {
+     "text": "Can be toggled off mid-chat",
+     "at": "toggle"
+    }
+   ],
+   "text": "Start with ChatGPT. OpenAI launched study mode in July twenty twenty five, for logged in users on the Free, Plus, Pro and Team plans. To use it, open the tools menu, choose study and learn, and ask your question. Instead of a finished answer, it asks guiding questions, uses Socratic prompts and hints, breaks the topic into sections, and adjusts to your level. It also runs knowledge checks, like quick quizzes with feedback. OpenAI says it was built with teachers, scientists and learning experts. One catch: you can toggle it off in the middle of a chat, so the answer is always one click away."
+  },
+  {
+   "id": "s06",
+   "kind": "cards",
+   "chapter": "Gemini",
+   "chapterTitle": "Gemini Guided Learning",
+   "broll": [
+    "4915",
+    "46990"
+   ],
+   "items": [
+    {
+     "title": "Launched",
+     "value": "Aug 2025",
+     "sub": "Guided Learning",
+     "at": "august"
+    },
+    {
+     "title": "Built on",
+     "value": "LearnLM",
+     "sub": "models tuned for learning",
+     "at": "tuned"
+    },
+    {
+     "title": "Turn it on",
+     "value": "Tools",
+     "sub": "pick 'Guided Learning'",
+     "at": "tools"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Images and diagrams",
+     "at": "diagrams"
+    },
+    {
+     "text": "YouTube videos",
+     "at": "youtube"
+    },
+    {
+     "text": "Interactive quizzes",
+     "at": "interactive"
+    }
+   ],
+   "text": "Google's version is called Guided Learning, and it arrived in Gemini in August twenty twenty five. On the Gemini website, you open the tools menu and pick Guided Learning, then type your question or attach your notes or a photo of the problem. Google says it's powered by models it tuned specifically for learning and grounded in educational research. Like ChatGPT, it asks open ended questions and breaks problems into steps. Its strength is visuals: answers can include images, diagrams, YouTube videos and interactive quizzes. Google says the features are still rolling out in the mobile app, so the menu may look different on your phone."
+  },
+  {
+   "id": "s07",
+   "kind": "cards",
+   "chapter": "Claude",
+   "chapterTitle": "Claude learning style",
+   "broll": [
+    "1730",
+    "42653"
+   ],
+   "items": [
+    {
+     "title": "Universities",
+     "value": "Apr 2025",
+     "sub": "Claude for Education",
+     "at": "april"
+    },
+    {
+     "title": "Everyone",
+     "value": "Aug 2025",
+     "sub": "'Learning' style",
+     "at": "august"
+    },
+    {
+     "title": "Turn it on",
+     "value": "Style menu",
+     "sub": "pick 'Learning'",
+     "at": "style"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Socratic coaching",
+     "at": "socratic"
+    },
+    {
+     "text": "Coding: you write the key lines",
+     "at": "coding"
+    }
+   ],
+   "text": "Anthropic's Claude added a learning mode in April twenty twenty five, first for universities through Claude for Education. In August twenty twenty five it opened to everyone. In the Claude app, open the style menu and choose Learning. It takes a Socratic approach: it asks how you would approach the problem, what evidence supports your answer, and points you back to the core concepts. There's also a version for coding: in Claude Code, the learning style sometimes stops and leaves a to do note, asking you to write a few lines of the code yourself. And like the others, you can switch it off at any time."
+  },
+  {
+   "id": "s08",
+   "kind": "rows",
+   "chapter": "Which one?",
+   "chapterTitle": "Which study mode fits you",
+   "broll": [
+    "46768",
+    "4806"
+   ],
+   "items": [
+    {
+     "name": "ChatGPT study mode",
+     "desc": "Structure, steps and quick quizzes",
+     "at": "chatgpt"
+    },
+    {
+     "name": "Gemini Guided Learning",
+     "desc": "Visual learners: diagrams and videos",
+     "at": "gemini"
+    },
+    {
+     "name": "Claude learning style",
+     "desc": "Keeps asking why; also a coding mode",
+     "at": "claude"
+    },
+    {
+     "name": "Your course's own AI tutor",
+     "desc": "Built on your course material",
+     "at": "course"
+    }
+   ],
+   "footer": {
+    "text": "Pick the one you'll actually open",
+    "at": "pick",
+    "tone": "good"
+   },
+   "text": "So which one fits you? If you want structure and quick quizzes, ChatGPT's study mode is a solid starting point. If you learn best from pictures, diagrams and videos, try Gemini's Guided Learning. If you want a coach that keeps asking why, or you're learning to code, Claude's learning style fits well. And if your school or course offers its own AI tutor, built with your teachers and your course material, that's often the closest to what worked at Harvard. From what I compared, the differences between the big three are smaller than the difference between using a study mode and not using one. Pick the one you'll actually open."
+  },
+  {
+   "id": "s09",
+   "kind": "questions",
+   "chapter": "The catch",
+   "chapterTitle": "The catch: you can switch it off",
+   "broll": [
+    "4908",
+    "221"
+   ],
+   "items": [
+    {
+     "text": "Every mode turns off in one click",
+     "at": "click"
+    },
+    {
+     "text": "OpenAI: it can be inconsistent and make mistakes",
+     "at": "inconsistent"
+    },
+    {
+     "text": "Practice scores can hide weak exam scores",
+     "at": "practice"
+    }
+   ],
+   "footer": {
+    "text": "59% of teens: AI cheating happens at their school at least somewhat often",
+    "at": "fifty",
+    "tone": "bad"
+   },
+   "text": "Now the catch. Every one of these modes can be switched off with one click, so the tool can't protect you from yourself. OpenAI also says study mode runs on custom instructions, which can cause inconsistent behavior and mistakes, so check facts against your textbook. And habits matter. In Pew's survey, fifty nine percent of teens said AI cheating happens at their school at least somewhat often. Remember the Wharton result: practice scores went up while exam scores went down. Feeling productive with AI is not the same as learning. The real test is what you can do without it."
+  },
+  {
+   "id": "s10",
+   "kind": "steps",
+   "chapter": "5-step routine",
+   "chapterTitle": "A 5-step AI study routine",
+   "broll": [
+    "50109",
+    "4806"
+   ],
+   "items": [
+    {
+     "text": "Try the problem alone first",
+     "at": "try"
+    },
+    {
+     "text": "Study mode on: ask for a hint",
+     "at": "hint"
+    },
+    {
+     "text": "Explain it back in your own words",
+     "at": "explain"
+    },
+    {
+     "text": "Ask for a short quiz",
+     "at": "quiz"
+    },
+    {
+     "text": "Final check with AI off",
+     "at": "final"
+    }
+   ],
+   "footer": {
+    "text": "Hints, not answers",
+    "at": "solve",
+    "tone": "good"
+   },
+   "text": "Here's a simple routine based on what the research found. Step one: try the problem on your own for a few minutes first, even if you get stuck. Step two: turn on a study mode and ask for a hint, not the answer. Step three: explain the idea back in your own words, and ask the AI to point out the gaps. Step four: ask for a short quiz on what you just learned. Step five: do a final check with the AI turned off, like a mini exam. If you can solve it alone, you've learned it. If not, go back a step and try again."
+  },
+  {
+   "id": "s11",
+   "kind": "verdict",
+   "chapter": "The rule",
+   "chapterTitle": "The rule to remember",
+   "broll": [
+    "26923",
+    "42653"
+   ],
+   "badge": "One rule",
+   "title": "Hints, not answers",
+   "sub": "Use AI as a tutor, never as a crutch",
+   "text": "So, do AI study tools actually help students learn? The research says yes, but only when they act like a tutor. A plain chatbot that hands over answers can make you feel faster while you learn less. A tool built to give hints, ask questions and check your understanding can help you learn more, in less time. The rule to remember is simple: hints, not answers. Use AI as a tutor, never as a crutch."
+  },
+  {
+   "id": "s12",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "31407",
+    "50759"
+   ],
+   "title": "Which one will you try first?",
+   "accent": [
+    1
+   ],
+   "next": "AI Video Generators Compared: What You Can Make for Free",
+   "text": "That's what the research says about AI study tools. Which study mode will you try first: ChatGPT, Gemini or Claude? Tell me in the comments, along with the subject you're studying. If you want clear, researched guides to AI tools and smart money, subscribe to Future Money Lab. Next up: AI video generators compared, and what you can make for free."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "HINTS",
+   "line2": "NOT ANSWERS",
+   "tag": "AI study modes compared"
+  },
+  "b": {
+   "big": "-17%",
+   "line2": "EXAM SCORES",
+   "tag": "When AI hurts learning"
+  }
+ },
+ "youtube": {
+  "title": "AI Study Tools That Actually Help Students Learn (2026)",
+  "summary": "Do AI study tools help students learn, or just hand over answers? I researched two major studies (Wharton's high school math trial and Harvard's AI physics tutor) and the official study modes in ChatGPT, Gemini and Claude (checked December 2026) to show why the same technology can lower exam scores or more than double learning gains, what the good AI tutor did differently, how to turn on each study mode, and a simple 5-step routine for studying with AI.",
+  "details": "Facts mentioned (checked December 2026):\n- Pew Research Center, How Teens Use and View AI (Feb 24, 2026): survey of 1,458 U.S. teens ages 13-17, Sept 25 - Oct 9, 2025; 54% have used AI chatbots to get help with schoolwork; 59% say AI cheating happens at their school at least somewhat often.\n- Wharton (Bastani et al., 'Generative AI Can Harm Learning'): nearly 1,000 high school math students in Turkey; plain chatbot (GPT Base) vs a tutor version with safeguards that gave hints (GPT Tutor) vs textbook only; practice: +48% (Base) and +127% (Tutor); exam without AI: Base 17% worse than control, Tutor about the same.\n- Kestin et al., 'AI tutoring outperforms in-class active learning', Scientific Reports, June 2025: randomized crossover trial with 194 Harvard physics students (fall 2023); learning gains more than double those from in-class active learning; median time on task 49 minutes vs about 60 minutes of class time; engagement 4.1 vs 3.6; design used step-by-step guidance, cognitive load management, timely feedback, self-pacing and teacher-written solutions in the prompts.\n- OpenAI (July 29, 2025): ChatGPT study mode for logged-in Free, Plus, Pro and Team users; turn on via Tools > Study and learn; Socratic questions, hints, scaffolded responses, knowledge checks; built with teachers, scientists and pedagogy experts; OpenAI notes custom instructions can cause inconsistent behavior and mistakes.\n- Google (Aug 6, 2025) and Gemini Help: Guided Learning in Gemini, powered by LearnLM learning models; images, diagrams, YouTube videos and quizzes; on the web, open the tools menu and choose Guided Learning; still rolling out in the mobile app.\n- Anthropic (Apr 2, 2025) and Engadget (Aug 14, 2025): Claude Learning mode launched with Claude for Education, then opened to all users as the 'Learning' style; Socratic approach; Claude Code learning style asks you to write parts of the code.\n- The 5-step routine is a summary of these research findings, not a separate study.",
+  "sources": [
+   {
+    "name": "Pew Research Center: How Teens Use and View AI (Feb 2026)",
+    "url": "https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/"
+   },
+   {
+    "name": "Knowledge at Wharton: Without guardrails, generative AI can harm education",
+    "url": "https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education"
+   },
+   {
+    "name": "Scientific Reports (Kestin et al., 2025): AI tutoring outperforms in-class active learning",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/"
+   },
+   {
+    "name": "Harvard Gazette: Professor tailored AI tutor to physics course",
+    "url": "https://news.harvard.edu/gazette/story/2024/09/professor-tailored-ai-tutor-to-physics-course-engagement-doubled/"
+   },
+   {
+    "name": "OpenAI: Introducing study mode",
+    "url": "https://openai.com/index/chatgpt-study-mode/"
+   },
+   {
+    "name": "Google: Guided Learning in Gemini",
+    "url": "https://blog.google/outreach-initiatives/education/guided-learning/"
+   },
+   {
+    "name": "Gemini Apps Help: Use learning tools in Gemini Apps",
+    "url": "https://support.google.com/gemini/answer/16448384"
+   },
+   {
+    "name": "Anthropic: Introducing Claude for Education",
+    "url": "https://www.anthropic.com/news/introducing-claude-for-education"
+   },
+   {
+    "name": "Engadget: Anthropic brings Claude's learning mode to regular users",
+    "url": "https://www.engadget.com/ai/anthropic-brings-claudes-learning-mode-to-regular-users-and-devs-170018471.html"
+   }
+  ],
+  "tags": [
+   "ai study tools",
+   "chatgpt study mode",
+   "gemini guided learning",
+   "claude learning mode",
+   "ai for students",
+   "how to study with ai",
+   "ai tutor",
+   "study tips",
+   "ai tools for beginners",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#AITools",
+   "#StudyTips",
+   "#ChatGPT"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s02"
+   ],
+   "headline": "A chatbot made exam scores 17% worse",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s03"
+   ],
+   "headline": "AI tutor: 2x the learning in 49 minutes",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s10"
+   ],
+   "headline": "The 5-step way to study with AI",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 474006046,
+  "publishAt": "2026-12-23T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 474006192,
+   "publishAt": "2026-12-23T02:45:00+05:00",
+   "title": "A chatbot made exam scores 17% worse"
+  },
+  {
+   "postId": 474006213,
+   "publishAt": "2026-12-23T06:45:00+05:00",
+   "title": "AI tutor: 2x the learning in 49 minutes"
+  },
+  {
+   "postId": 474006230,
+   "publishAt": "2026-12-23T21:15:00+05:00",
+   "title": "The 5-step way to study with AI"
+  }
+ ]
+}
