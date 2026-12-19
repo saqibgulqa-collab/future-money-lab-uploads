@@ -1,0 +1,557 @@
+{
+ "id": "E46",
+ "num": 40,
+ "status": "scheduled",
+ "pillar": "B",
+ "title": "How Bonds Work, and Why Interest Rates Move Their Prices",
+ "music": "music_744.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "The $925 bond",
+   "chapterTitle": "Intro: a safe bond that lost value",
+   "broll": [
+    "47214",
+    "18296"
+   ],
+   "badge": "What a $1,000 bond sold for after rates rose",
+   "numberValue": 925,
+   "prefix": "$",
+   "sub": "Example from the SEC's investor bulletin",
+   "big": {
+    "at": "nine"
+   },
+   "chips": [
+    {
+     "text": "3% coupon, rates rise to 4%",
+     "at": "three"
+    },
+    {
+     "text": "No missed payments",
+     "at": "never"
+    }
+   ],
+   "text": "Imagine you buy a one thousand dollar bond. It pays three percent a year, and the borrower never misses a payment. One year later, you try to sell it, and buyers offer you about nine hundred twenty five dollars. Nothing went wrong with the bond. Interest rates simply went up. That example comes straight from the SEC's investor bulletin, and it explains why so many bond investors lost money in twenty twenty two. In this video, I researched guides from the SEC, FINRA and Fidelity to explain how bonds work, why interest rates move their prices, and how to check any bond in five steps."
+  },
+  {
+   "id": "s02",
+   "kind": "cards",
+   "chapter": "What a bond is",
+   "chapterTitle": "What a bond actually is",
+   "broll": [
+    "45923",
+    "18302"
+   ],
+   "items": [
+    {
+     "title": "Face value",
+     "value": "$1,000",
+     "sub": "repaid at maturity",
+     "at": "face"
+    },
+    {
+     "title": "Coupon",
+     "value": "3%",
+     "sub": "= $30 a year",
+     "at": "coupon"
+    },
+    {
+     "title": "Maturity",
+     "value": "10 years",
+     "sub": "the repayment date",
+     "at": "maturity"
+    }
+   ],
+   "chips": [
+    {
+     "text": "A bond = an IOU",
+     "at": "loan"
+    },
+    {
+     "text": "$30 a year, then $1,000 back",
+     "at": "thirty"
+    }
+   ],
+   "text": "So what is a bond? A bond is a loan, like an IOU. When you buy one, you lend money to a government or a company, and they promise two things. First, regular interest payments, called coupon payments. The interest rate is the coupon rate. Second, your money back on a set date, called the maturity date. The amount they repay is the face value, also called par value, often one thousand dollars per bond. So a ten year, one thousand dollar bond with a three percent coupon pays thirty dollars a year for ten years, then returns your one thousand dollars."
+  },
+  {
+   "id": "s03",
+   "kind": "rows",
+   "chapter": "Who borrows",
+   "chapterTitle": "Who issues bonds",
+   "broll": [
+    "41541",
+    "13218"
+   ],
+   "items": [
+    {
+     "name": "U.S. Treasury",
+     "desc": "Lending to the federal government",
+     "at": "treasury"
+    },
+    {
+     "name": "Government agencies",
+     "desc": "Other U.S. government bonds",
+     "at": "agencies"
+    },
+    {
+     "name": "Municipal",
+     "desc": "States, cities and local projects",
+     "at": "municipal"
+    },
+    {
+     "name": "Corporate",
+     "desc": "Companies: one of the largest parts",
+     "at": "corporate"
+    }
+   ],
+   "footer": {
+    "text": "Short: under 3 yrs · Medium: 4 to 10 · Long: 10+",
+    "at": "short",
+    "tone": "accent"
+   },
+   "text": "Who borrows this way? The SEC's guide lists the main parts of the U.S. bond market: Treasury bonds from the federal government, bonds from other government agencies, municipal bonds from states and cities, and corporate bonds from companies, one of the largest parts of the market. Bonds also come in different lengths. Short term usually means under three years, medium term about four to ten years, and long term more than ten years. As you'll see in a moment, that length matters a lot when interest rates change."
+  },
+  {
+   "id": "s04",
+   "kind": "compare",
+   "chapter": "The seesaw",
+   "chapterTitle": "The rate seesaw: $925 vs $1,082",
+   "broll": [
+    "9607",
+    "46990"
+   ],
+   "cards": [
+    {
+     "title": "Rates → 4%",
+     "sub": "$1,000 bond → ~$925",
+     "at": "later"
+    },
+    {
+     "title": "Rates → 2%",
+     "sub": "$1,000 bond → ~$1,082",
+     "at": "flip"
+    }
+   ],
+   "big": {
+    "value": "Seesaw",
+    "sub": "rates up = prices down",
+    "at": "rates"
+   },
+   "bars": [
+    {
+     "label": "Price if rates rise",
+     "value": "$925",
+     "fill": 0.84,
+     "tone": "bad",
+     "at": "nine"
+    },
+    {
+     "label": "Price if rates fall",
+     "value": "$1,082",
+     "fill": 0.98,
+     "tone": "good",
+     "at": "eighty"
+    }
+   ],
+   "footer": {
+    "text": "Example from the SEC investor bulletin",
+    "at": "prices",
+    "nth": 1,
+    "tone": "accent"
+   },
+   "text": "Here's the seesaw that confuses most beginners. The SEC uses this example. You buy a new ten year bond for one thousand dollars, paying three percent. One year later, new bonds pay four percent. Your old bond still pays only three, so to sell it, you have to cut the price to about nine hundred twenty five dollars. Now flip it. If new bonds pay only two percent, your three percent bond becomes the better deal, and its price rises to about one thousand eighty two dollars. Rates up, prices down. Rates down, prices up."
+  },
+  {
+   "id": "s05",
+   "kind": "steps",
+   "chapter": "Why",
+   "chapterTitle": "Why prices move opposite to rates",
+   "broll": [
+    "42648",
+    "4806"
+   ],
+   "items": [
+    {
+     "text": "New bonds now pay 4%",
+     "at": "now"
+    },
+    {
+     "text": "Buyers can get 4% anywhere",
+     "at": "anywhere"
+    },
+    {
+     "text": "Your bond pays only $30 a year",
+     "at": "thirty"
+    },
+    {
+     "text": "Your price drops until the return is about 4%",
+     "at": "lower"
+    }
+   ],
+   "footer": {
+    "text": "The coupon is fixed. The price adjusts.",
+    "at": "coupon",
+    "tone": "accent"
+   },
+   "text": "Why does this happen? Think about it from the buyer's side. Step one: new bonds now pay four percent. Step two: a buyer can get that four percent anywhere. Step three: your bond only pays thirty dollars a year on one thousand dollars. Step four: the only way to make your bond as attractive is a lower price, so the buyer's total return works out close to four percent. The coupon never changes. The price does the adjusting. That's why the yield, the return you'd get buying at today's price, moves opposite to the price."
+  },
+  {
+   "id": "s06",
+   "kind": "stat",
+   "chapter": "Duration",
+   "chapterTitle": "Duration: the 1% rule of thumb",
+   "broll": [
+    "221",
+    "47793"
+   ],
+   "badge": "Price drop if rates rise 1 point (duration 10)",
+   "numberValue": 10,
+   "prefix": "-",
+   "unit": "%",
+   "sub": "FINRA rule of thumb",
+   "big": {
+    "at": "roughly"
+   },
+   "chips": [
+    {
+     "text": "Longer maturity = higher duration",
+     "at": "longer"
+    },
+    {
+     "text": "Higher coupon = lower duration",
+     "at": "lower"
+    }
+   ],
+   "text": "Want a quick way to estimate the damage? Use duration. FINRA defines duration as a measure of how much a bond's value is likely to change when interest rates rise or fall. The rule of thumb: for every one percentage point change in rates, the price moves the opposite way by about its duration number. A bond with a duration of ten would drop roughly ten percent if rates rise one point. Duration is measured in years, but it isn't the same as maturity. The longer the maturity, and the lower the coupon, the higher the duration."
+  },
+  {
+   "id": "s07",
+   "kind": "cards",
+   "chapter": "Short vs long",
+   "chapterTitle": "Short vs long bonds and bond funds",
+   "broll": [
+    "46990",
+    "4907"
+   ],
+   "items": [
+    {
+     "title": "6-month bond",
+     "value": "0.38",
+     "sub": "duration",
+     "at": "six"
+    },
+    {
+     "title": "10-year bond, 5% coupon",
+     "value": "8.87",
+     "sub": "duration",
+     "at": "eight"
+    },
+    {
+     "title": "Fund, 5-yr duration",
+     "value": "about -5%",
+     "sub": "if rates rise 1 point",
+     "at": "fund"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Find it under Portfolio Data",
+     "at": "portfolio"
+    }
+   ],
+   "text": "Fidelity's guide shows how big that difference can be. In its example, a six month bond has a duration of just zero point three eight. A ten year bond with a five percent coupon has a duration of eight point eight seven. So a one point rate move barely touches the short bond, but moves the ten year bond by around nine percent. The same idea works for funds: Fidelity says a bond fund with a five year average duration would likely lose about five percent if rates rose one point. You'll usually find a fund's duration in its profile, under portfolio data."
+  },
+  {
+   "id": "s08",
+   "kind": "stat",
+   "chapter": "2022",
+   "chapterTitle": "2022: the worst year for bonds",
+   "broll": [
+    "47796",
+    "26758"
+   ],
+   "badge": "Total U.S. bond index return in 2022",
+   "numberValue": 13.7,
+   "prefix": "-",
+   "unit": "%",
+   "sub": "Vanguard Total Bond Index (via Nasdaq)",
+   "big": {
+    "at": "thirteen"
+   },
+   "chips": [
+    {
+     "text": "-20.3% after inflation",
+     "at": "inflation"
+    },
+    {
+     "text": "Worst in 97 years of data",
+     "at": "worst"
+    }
+   ],
+   "text": "This isn't just theory. In twenty twenty two, the Federal Reserve raised rates aggressively, and bonds took the hit. The Vanguard Total Bond Index lost thirteen point seven percent that year. After inflation, the loss was about twenty point three percent, which one investment researcher called the worst annual bond return in ninety seven years of data. Historian Edward McQuarrie told CNBC it was the worst year on record for bonds. Many people thought bonds were the safe part of their portfolio. The bonds didn't default. Rising rates pushed their prices down, exactly like the seesaw."
+  },
+  {
+   "id": "s09",
+   "kind": "cards",
+   "chapter": "Today's yields",
+   "chapterTitle": "What bonds pay today (Dec 2026)",
+   "broll": [
+    "5461",
+    "47214"
+   ],
+   "items": [
+    {
+     "title": "3-month",
+     "value": "4.28%",
+     "at": "three"
+    },
+    {
+     "title": "2-year",
+     "value": "4.72%",
+     "at": "years"
+    },
+    {
+     "title": "10-year",
+     "value": "4.87%",
+     "at": "ten"
+    },
+    {
+     "title": "30-year",
+     "value": "5.25%",
+     "at": "thirty"
+    }
+   ],
+   "chips": [
+    {
+     "text": "Fed target: 4% to 4.25% (Dec 9)",
+     "at": "federal"
+    },
+    {
+     "text": "Treasury yields, Dec 15, 2026",
+     "at": "snapshot"
+    }
+   ],
+   "text": "So what do bonds pay today? On December fifteenth, Treasury yields were about four point two eight percent for three months, four point seven two percent for two years, four point eight seven percent for ten years, and five point two five percent for thirty years. The Federal Reserve raised its target range to four to four and a quarter percent on December ninth. For comparison, the ten year yield was around four percent in early twenty twenty three. These numbers change every day, so treat them as a snapshot, checked in December twenty twenty six."
+  },
+  {
+   "id": "s10",
+   "kind": "rows",
+   "chapter": "Risks",
+   "chapterTitle": "The risks beyond price swings",
+   "broll": [
+    "42664",
+    "9330"
+   ],
+   "items": [
+    {
+     "name": "Interest rate risk",
+     "desc": "Rates up, prices down",
+     "at": "interest"
+    },
+    {
+     "name": "Credit risk",
+     "desc": "The borrower may miss payments or default",
+     "at": "credit"
+    },
+    {
+     "name": "High yield",
+     "desc": "Pays more because the risk is higher",
+     "at": "high"
+    },
+    {
+     "name": "Inflation risk",
+     "desc": "Fixed payments buy less over time",
+     "at": "inflation"
+    },
+    {
+     "name": "Selling early",
+     "desc": "The market price isn't guaranteed",
+     "at": "selling"
+    }
+   ],
+   "text": "Price swings aren't the only risk. Here are the big ones. Interest rate risk: the seesaw we just covered. Credit risk: the chance the borrower fails to pay interest or principal on time and defaults. Bonds are rated investment grade or non investment grade, also called high yield or speculative, which pay more because the risk is higher. Inflation risk: fixed payments buy less when prices rise, as twenty twenty two showed. And selling early: the SEC notes the U.S. government doesn't guarantee a bond's market price if you sell before maturity."
+  },
+  {
+   "id": "s11",
+   "kind": "steps",
+   "chapter": "5 checks",
+   "chapterTitle": "5 checks before you buy a bond",
+   "broll": [
+    "46768",
+    "4806"
+   ],
+   "items": [
+    {
+     "text": "Who's the borrower? Credit quality",
+     "at": "who"
+    },
+    {
+     "text": "Coupon vs yield at today's price",
+     "at": "coupon"
+    },
+    {
+     "text": "When does it mature?",
+     "at": "mature"
+    },
+    {
+     "text": "Duration: how much a rate move swings it",
+     "at": "duration"
+    },
+    {
+     "text": "Hold to maturity or sell early?",
+     "at": "hold"
+    }
+   ],
+   "footer": {
+    "text": "Held to maturity, daily price moves matter less",
+    "at": "daily",
+    "tone": "good"
+   },
+   "text": "Before you buy any bond or bond fund, run five checks. One: who is the borrower, and how strong is its credit? Two: what's the coupon, and what's the yield at today's price? Three: when does it mature? Four: what's the duration, so you know how much a one point rate move could swing the price? Five: will you hold it to maturity, or might you need to sell? The SEC notes that if you hold to maturity, daily price moves matter less, because you still get the interest and the face value back, as long as the issuer pays."
+  },
+  {
+   "id": "s12",
+   "kind": "verdict",
+   "chapter": "Bottom line",
+   "chapterTitle": "The bottom line",
+   "broll": [
+    "26923",
+    "41541"
+   ],
+   "badge": "Bottom line",
+   "title": "Know the duration",
+   "sub": "Rates up, prices down: match bond length to your timeline",
+   "text": "Here's the bottom line. A bond is a loan with fixed payments, and its price sits on a seesaw against interest rates. When rates rise, existing bonds fall, and long durations fall the most. When rates fall, they rise. Neither direction means the bond is broken. Match the bond's length to when you'll need the money, check its credit quality, and know the duration before you buy."
+  },
+  {
+   "id": "s13",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "31407",
+    "50759"
+   ],
+   "title": "Did the seesaw make it click?",
+   "accent": [
+    3
+   ],
+   "next": "AI Video Generators Compared: What You Can Make for Free",
+   "text": "That's how bonds work, and why interest rates move their prices. Did the seesaw example make it click, or is something still confusing? Tell me in the comments. If you want clear, researched guides to smart money and AI tools, subscribe to Future Money Lab. Next up: AI video generators compared, and what you can make for free. Remember, this video is education, not financial advice."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "RATES UP",
+   "line2": "BONDS DOWN",
+   "tag": "Why a $1,000 bond sells for $925"
+  },
+  "b": {
+   "big": "BONDS",
+   "line2": "EXPLAINED",
+   "tag": "The interest rate seesaw"
+  }
+ },
+ "youtube": {
+  "title": "How Bonds Work: Why Rising Rates Push Bond Prices Down (2026)",
+  "summary": "How do bonds work, and why do bond prices fall when interest rates rise? I researched the SEC's investor bulletins, FINRA and Fidelity (checked December 2026) to explain bonds from zero: face value, coupon and maturity, who issues bonds, the rate seesaw ($1,000 bond worth about $925 when rates rise from 3% to 4%), duration and the 1% rule of thumb, why 2022 was the worst bond year in decades, what Treasury bonds yield today, the main risks, and five checks before you buy any bond or bond fund.",
+  "details": "Facts mentioned (checked December 2026):\n- SEC Investor Bulletin, 'When interest rates go up, prices of fixed-rate bonds fall': $1,000 10-year bond with a 3% coupon; a year later, at a 4% market rate, price about $925; at 2%, about $1,082. If you hold to maturity, day-to-day price moves may matter less; the U.S. government does not guarantee a bond's market price if sold before maturity.\n- SEC Investor Bulletin, 'What are corporate bonds': a bond is a debt obligation like an IOU; coupon payments and coupon rate; face (par) value; short term under 3 years, medium 4-10, long more than 10; credit/default risk; investment grade vs non-investment grade (high-yield or speculative); U.S. bond market includes Treasury, other government, municipal and corporate bonds.\n- FINRA, 'Brush Up on Bonds: Interest Rate Changes and Duration': duration definition; a 1 percentage-point rate change moves price by about the duration number; duration 10 + 1 point rise = about 10% decline; longer maturity raises duration, higher coupon lowers it.\n- Fidelity, 'Duration': a fund with a 5-year average duration would likely lose about 5% if rates rose 1%; example durations 0.38 (6-month bond) and 8.87 (10-year bond).\n- Nasdaq (Ron Surz, Jan 2023): Vanguard Total Bond Index lost 13.7% in 2022, -20.3% after inflation, the worst annual bond return in 97 years of data. CNBC (Jan 2023): Edward McQuarrie called 2022 the worst year on record for bonds.\n- JournalArta (Dec 15, 2026): Treasury yields 3-month 4.280%, 2-year 4.724%, 10-year 4.867%, 30-year 5.254%; the Fed raised its target range to 4%-4.25% on Dec 9, 2026. Advisor Perspectives (Dec 11, 2026): 10-year 4.88%.\n- Rates change daily; figures are a snapshot.\n- Education only, not financial advice. No specific bond or fund is recommended.",
+  "sources": [
+   {
+    "name": "SEC Investor.gov: When interest rates go up, prices of fixed-rate bonds fall",
+    "url": "https://www.investor.gov/introduction-investing/General-resources/news-alerts/alerts-bulletins/investor-bulletins-86"
+   },
+   {
+    "name": "SEC Investor.gov: What are corporate bonds?",
+    "url": "https://www.investor.gov/news-alerts/investor-bulletins/what-are-corporate-bonds"
+   },
+   {
+    "name": "FINRA: Brush Up on Bonds: Interest Rate Changes and Duration",
+    "url": "https://www.finra.org/investors/insights/bonds-interest-rate-changes-duration"
+   },
+   {
+    "name": "Fidelity: Duration",
+    "url": "https://fidelity.com/learning-center/investment-products/fixed-income-bonds/duration"
+   },
+   {
+    "name": "Nasdaq: 2022 stock and bond returns in a 97-year perspective",
+    "url": "https://www.nasdaq.com/articles/2022-stock-and-bond-returns-in-a-97-year-perspective"
+   },
+   {
+    "name": "CNBC: 2022 was the worst-ever year for U.S. bonds",
+    "url": "https://www.cnbc.com/amp/2023/01/07/2022-was-the-worst-ever-year-for-us-bonds-how-to-position-for-2023.html"
+   },
+   {
+    "name": "JournalArta: US 10-year Treasury yield retreats from 4.899% (Dec 15, 2026)",
+    "url": "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+   },
+   {
+    "name": "Advisor Perspectives: Treasury yields snapshot, Dec 11, 2026",
+    "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026"
+   }
+  ],
+  "tags": [
+   "how bonds work",
+   "bonds explained",
+   "why bond prices fall when interest rates rise",
+   "bond duration",
+   "bonds for beginners",
+   "treasury yields",
+   "interest rates and bonds",
+   "bond funds",
+   "investing for beginners",
+   "personal finance",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#Bonds",
+   "#Investing",
+   "#PersonalFinance"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s04"
+   ],
+   "headline": "Why a $1,000 bond can sell for $925",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s06"
+   ],
+   "headline": "The 1% rule that predicts bond losses",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s08"
+   ],
+   "headline": "2022: the worst bond year in 97 years",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 475555051,
+  "publishAt": "2026-12-24T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 475555255,
+   "publishAt": "2026-12-24T02:45:00+05:00",
+   "title": "Why a $1,000 bond can sell for $925"
+  },
+  {
+   "postId": 475555283,
+   "publishAt": "2026-12-24T06:45:00+05:00",
+   "title": "The 1% rule that predicts bond losses"
+  },
+  {
+   "postId": 475555305,
+   "publishAt": "2026-12-24T21:15:00+05:00",
+   "title": "2022: the worst bond year in 97 years"
+  }
+ ]
+}
