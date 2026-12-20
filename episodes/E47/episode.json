@@ -1,0 +1,578 @@
+{
+ "id": "E47",
+ "num": 51,
+ "status": "scheduled",
+ "pillar": "B",
+ "title": "How Tax Brackets Really Work: Marginal vs Effective Rate",
+ "music": "music_744.mp3",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "stat",
+   "chapter": "The bracket myth",
+   "chapterTitle": "Intro: the raise that 'costs' you money",
+   "broll": [
+    "18296",
+    "45923"
+   ],
+   "badge": "Taxpayers who didn't know how brackets work",
+   "numberValue": 50,
+   "prefix": "Over ",
+   "unit": "%",
+   "sub": "Tax Foundation poll of 2,700+ U.S. taxpayers (2024)",
+   "big": {
+    "at": "half"
+   },
+   "chips": [
+    {
+     "text": "Only 33% knew the top rate",
+     "at": "third"
+    },
+    {
+     "text": "2026 + 2027 IRS brackets inside",
+     "at": "real"
+    }
+   ],
+   "text": "Have you ever heard someone say, don't take that raise, it will push you into a higher tax bracket and you'll take home less? It sounds believable, and it's wrong. In a Tax Foundation poll of more than two thousand seven hundred taxpayers, over half did not know how tax brackets work, and only about a third knew the top federal rate. In this video, I researched the IRS's official numbers to show you how brackets really work, the difference between your marginal and effective rate, and a real calculation you can copy with your own income."
+  },
+  {
+   "id": "s02",
+   "kind": "compare",
+   "chapter": "Myth vs reality",
+   "chapterTitle": "Myth vs reality: buckets, not a switch",
+   "broll": [
+    "46768",
+    "4806"
+   ],
+   "cards": [
+    {
+     "title": "The myth",
+     "sub": "Your top rate hits every dollar",
+     "at": "myth"
+    },
+    {
+     "title": "The reality",
+     "sub": "Each rate taxes only its own layer",
+     "at": "reality"
+    }
+   ],
+   "big": {
+    "value": "Buckets",
+    "sub": "fill one, then the next",
+    "at": "buckets"
+   },
+   "bars": [
+    {
+     "label": "First dollars",
+     "value": "10%",
+     "fill": 0.27,
+     "tone": "good",
+     "at": "first"
+    },
+    {
+     "label": "Next layer",
+     "value": "12%",
+     "fill": 0.32,
+     "tone": "good",
+     "at": "next"
+    },
+    {
+     "label": "Top dollars only",
+     "value": "22%",
+     "fill": 0.6,
+     "tone": "bad",
+     "at": "only"
+    }
+   ],
+   "footer": {
+    "text": "Your top rate applies only to the top slice",
+    "at": "slice",
+    "tone": "accent"
+   },
+   "text": "Here's the myth. Many people picture brackets like a switch: cross a line, and your whole income gets taxed at the higher rate. The reality is buckets. Your income fills the first bucket, which is taxed at ten percent. When that bucket is full, the next dollars spill into the twelve percent bucket, then the twenty two percent bucket, and so on. Each rate applies only to the dollars inside its own bucket. As the Tax Foundation puts it, your top rate applies only to the slice of income that falls into that highest bracket."
+  },
+  {
+   "id": "s03",
+   "kind": "rows",
+   "chapter": "2026 brackets",
+   "chapterTitle": "The 2026 brackets for single filers",
+   "broll": [
+    "5461",
+    "46990"
+   ],
+   "items": [
+    {
+     "name": "10%",
+     "desc": "Taxable income up to $12,400",
+     "at": "ten"
+    },
+    {
+     "name": "12%",
+     "desc": "$12,400 to $50,400",
+     "at": "twelve"
+    },
+    {
+     "name": "22%",
+     "desc": "$50,400 to $105,700",
+     "at": "twenty",
+     "nth": 4
+    },
+    {
+     "name": "24%",
+     "desc": "$105,700 to $201,775",
+     "at": "twenty",
+     "nth": 5
+    },
+    {
+     "name": "32% to 37%",
+     "desc": "Above $201,775 · 37% over $640,600",
+     "at": "then"
+    }
+   ],
+   "footer": {
+    "text": "IRS, tax year 2026 (returns filed in 2027)",
+    "at": "returns",
+    "tone": "accent"
+   },
+   "text": "These are the official twenty twenty six brackets from the IRS, for single filers. They apply to the tax returns you file in twenty twenty seven. Ten percent on taxable income up to twelve thousand four hundred dollars. Twelve percent up to fifty thousand four hundred. Twenty two percent up to one hundred five thousand seven hundred. Twenty four percent up to about two hundred two thousand. Then thirty two, thirty five, and the top rate of thirty seven percent, which only starts above six hundred forty thousand six hundred dollars."
+  },
+  {
+   "id": "s04",
+   "kind": "cards",
+   "chapter": "Taxable income",
+   "chapterTitle": "Step 1: from salary to taxable income",
+   "broll": [
+    "4907",
+    "42653"
+   ],
+   "items": [
+    {
+     "title": "Salary",
+     "value": "$70,000",
+     "sub": "example, single filer",
+     "at": "salary"
+    },
+    {
+     "title": "Standard deduction",
+     "value": "-$16,100",
+     "sub": "2026, single",
+     "at": "standard"
+    },
+    {
+     "title": "Taxable income",
+     "value": "$53,900",
+     "sub": "what the brackets see",
+     "at": "taxable",
+     "nth": 1
+    }
+   ],
+   "chips": [
+    {
+     "text": "Married jointly: $32,200",
+     "at": "married"
+    },
+    {
+     "text": "Head of household: $24,150",
+     "at": "household"
+    }
+   ],
+   "text": "Before the brackets even start, there's a step most people skip. The brackets apply to taxable income, not your salary. Let's use an example: a single filer earning seventy thousand dollars. For twenty twenty six, the IRS standard deduction is sixteen thousand one hundred dollars for single filers. Subtract it, and the taxable income is fifty three thousand nine hundred dollars. For married couples filing jointly, the standard deduction is thirty two thousand two hundred, and for heads of household, twenty four thousand one hundred fifty."
+  },
+  {
+   "id": "s05",
+   "kind": "steps",
+   "chapter": "The math",
+   "chapterTitle": "Step 2: fill the buckets ($6,570 total)",
+   "broll": [
+    "42648",
+    "4806"
+   ],
+   "items": [
+    {
+     "text": "10% of the first $12,400 = $1,240",
+     "at": "first"
+    },
+    {
+     "text": "12% of the next $38,000 = $4,560",
+     "at": "next"
+    },
+    {
+     "text": "22% of the last $3,500 = $770",
+     "at": "last"
+    },
+    {
+     "text": "Total federal income tax: $6,570",
+     "at": "total"
+    }
+   ],
+   "footer": {
+    "text": "Only $3,500 is taxed at 22%",
+    "at": "only",
+    "tone": "good"
+   },
+   "text": "Now fill the buckets with that fifty three thousand nine hundred. The first twelve thousand four hundred dollars is taxed at ten percent: one thousand two hundred forty dollars. The next thirty eight thousand, up to fifty thousand four hundred, is taxed at twelve percent: four thousand five hundred sixty. The last three thousand five hundred dollars lands in the twenty two percent bucket: seven hundred seventy dollars. Add them up, and the total federal income tax is six thousand five hundred seventy dollars. Only three thousand five hundred dollars was ever taxed at twenty two percent."
+  },
+  {
+   "id": "s06",
+   "kind": "compare",
+   "chapter": "Marginal vs effective",
+   "chapterTitle": "Marginal 22% vs effective 9.4%",
+   "broll": [
+    "9607",
+    "47214"
+   ],
+   "cards": [
+    {
+     "title": "Marginal rate",
+     "sub": "22%: the rate on your next dollar",
+     "at": "marginal"
+    },
+    {
+     "title": "Effective rate",
+     "sub": "9.4%: total tax ÷ salary",
+     "at": "effective"
+    }
+   ],
+   "big": {
+    "value": "22% vs 9.4%",
+    "sub": "same person, same income",
+    "at": "same"
+   },
+   "bars": [
+    {
+     "label": "Myth: 22% of everything",
+     "value": "$11,858",
+     "fill": 0.95,
+     "tone": "bad",
+     "at": "myth"
+    },
+    {
+     "label": "Real federal income tax",
+     "value": "$6,570",
+     "fill": 0.53,
+     "tone": "good",
+     "at": "real"
+    }
+   ],
+   "footer": {
+    "text": "Example: single, $70,000 salary, 2026 brackets",
+    "at": "take",
+    "tone": "accent"
+   },
+   "text": "Take a single filer earning seventy thousand dollars in twenty twenty six, with fifty three thousand nine hundred of taxable income. Their marginal rate is twenty two percent. That's the rate on their next dollar of income. Their effective rate is total tax divided by income: six thousand five hundred seventy dollars on a seventy thousand dollar salary is about nine point four percent. Same person, same income. If the myth were true and all fifty three thousand nine hundred were taxed at twenty two percent, the bill would be eleven thousand eight hundred fifty eight dollars. The real bill is about five thousand three hundred dollars lower."
+  },
+  {
+   "id": "s07",
+   "kind": "stat",
+   "chapter": "The raise",
+   "chapterTitle": "Does a raise ever cost you money?",
+   "broll": [
+    "18302",
+    "13218"
+   ],
+   "badge": "Kept from a $5,000 raise in the 22% bracket",
+   "numberValue": 3900,
+   "prefix": "$",
+   "sub": "Before payroll and state taxes",
+   "big": {
+    "at": "keep"
+   },
+   "chips": [
+    {
+     "text": "Extra tax: $1,100",
+     "at": "extra"
+    },
+    {
+     "text": "Earlier dollars: taxed the same",
+     "at": "earlier"
+    }
+   ],
+   "text": "Now the big question: can a raise make you poorer because of a higher bracket? Take a single filer with fifty three thousand nine hundred dollars of taxable income in twenty twenty six, and add a five thousand dollar raise. Taxable income goes to fifty eight thousand nine hundred, still inside the twenty two percent bracket. The extra tax is twenty two percent of five thousand, which is one thousand one hundred dollars. You keep three thousand nine hundred dollars, before payroll and state taxes. The earlier dollars are taxed exactly the same as before. Crossing into a higher bracket only changes the rate on the new dollars, never the old ones."
+  },
+  {
+   "id": "s08",
+   "kind": "cards",
+   "chapter": "Deduction vs credit",
+   "chapterTitle": "Deductions vs credits: $220 vs $1,000",
+   "broll": [
+    "18263",
+    "45923"
+   ],
+   "items": [
+    {
+     "title": "$1,000 deduction",
+     "value": "saves $220",
+     "sub": "at a 22% marginal rate",
+     "at": "deduction"
+    },
+    {
+     "title": "$1,000 credit",
+     "value": "saves $1,000",
+     "sub": "dollar for dollar",
+     "at": "credit"
+    }
+   ],
+   "chips": [
+    {
+     "text": "64% got this wrong or weren't sure",
+     "at": "sixty"
+    },
+    {
+     "text": "Your marginal rate sets a deduction's value",
+     "at": "your"
+    }
+   ],
+   "text": "Your marginal rate also tells you what a deduction is worth. A deduction lowers your taxable income, so it saves money at your marginal rate. A one thousand dollar deduction in the twenty two percent bracket cuts your tax by two hundred twenty dollars. A tax credit is different: it cuts the tax bill itself, dollar for dollar, so a one thousand dollar credit saves one thousand dollars. In the Tax Foundation poll, sixty four percent of respondents got the difference between deductions and credits wrong, or weren't sure. That gap is worth knowing."
+  },
+  {
+   "id": "s09",
+   "kind": "rows",
+   "chapter": "Married couples",
+   "chapterTitle": "Brackets for married couples (2026)",
+   "broll": [
+    "31407",
+    "42897"
+   ],
+   "items": [
+    {
+     "name": "10%",
+     "desc": "Up to $24,800",
+     "at": "the",
+     "nth": 1
+    },
+    {
+     "name": "12%",
+     "desc": "$24,800 to $100,800",
+     "at": "twelve"
+    },
+    {
+     "name": "22%",
+     "desc": "$100,800 to $211,400",
+     "at": "twenty",
+     "nth": 3
+    },
+    {
+     "name": "24%",
+     "desc": "$211,400 to $403,550",
+     "at": "twenty",
+     "nth": 4
+    },
+    {
+     "name": "37% top rate",
+     "desc": "Over $768,700",
+     "at": "top"
+    }
+   ],
+   "footer": {
+    "text": "IRS 2026, married filing jointly",
+    "at": "married",
+    "nth": 1,
+    "tone": "accent"
+   },
+   "text": "If you're married and file jointly, the buckets are bigger. For twenty twenty six, the ten percent bracket goes up to twenty four thousand eight hundred dollars. Twelve percent runs to one hundred thousand eight hundred. Twenty two percent to two hundred eleven thousand four hundred. Twenty four percent to four hundred three thousand five hundred fifty. The top thirty seven percent rate only starts above seven hundred sixty eight thousand seven hundred. Up through the twenty four percent bracket, the thresholds for married couples are exactly double the single ones, so the same math works."
+  },
+  {
+   "id": "s10",
+   "kind": "cards",
+   "chapter": "2027 update",
+   "chapterTitle": "What changes for 2027",
+   "broll": [
+    "41541",
+    "47793"
+   ],
+   "items": [
+    {
+     "title": "10% bracket",
+     "value": "$12,800",
+     "sub": "single, up from $12,400",
+     "at": "the",
+     "nth": 4
+    },
+    {
+     "title": "22% starts at",
+     "value": "$52,025",
+     "sub": "single, up from $50,400",
+     "at": "the",
+     "nth": 5
+    },
+    {
+     "title": "Standard deduction",
+     "value": "$16,600",
+     "sub": "single · $33,200 married",
+     "at": "standard"
+    }
+   ],
+   "chips": [
+    {
+     "text": "IRS release: Nov 5, 2026",
+     "at": "november"
+    },
+    {
+     "text": "Rates stay 10% to 37%",
+     "at": "rates"
+    }
+   ],
+   "text": "The brackets also move every year for inflation. In November twenty twenty six, the IRS released the numbers for tax year twenty twenty seven, the returns you'll file in twenty twenty eight. The ten percent bracket for single filers rises to twelve thousand eight hundred dollars. The twenty two percent bracket now starts at fifty two thousand twenty five. The standard deduction goes up to sixteen thousand six hundred for single filers and thirty three thousand two hundred for married couples. The rates themselves stay the same, ten to thirty seven percent."
+  },
+  {
+   "id": "s11",
+   "kind": "steps",
+   "chapter": "Your numbers",
+   "chapterTitle": "Find your own marginal and effective rate",
+   "broll": [
+    "46768",
+    "1730"
+   ],
+   "items": [
+    {
+     "text": "Find taxable income on your return",
+     "at": "find"
+    },
+    {
+     "text": "Spot the bracket your last dollar lands in",
+     "at": "spot"
+    },
+    {
+     "text": "Effective rate = total tax ÷ income",
+     "at": "divide"
+    },
+    {
+     "text": "Use the marginal rate for decisions",
+     "at": "decisions"
+    }
+   ],
+   "footer": {
+    "text": "Payroll and state taxes are separate",
+    "at": "payroll",
+    "tone": "accent"
+   },
+   "text": "Here's how to find your own numbers in four steps. One: find your taxable income on last year's tax return, not your salary. Two: spot the bracket your last dollar lands in. That's your marginal rate. Three: divide your total federal income tax by your income. That's your effective rate. Four: use the marginal rate for decisions, like valuing a raise, overtime, or a deduction. Keep in mind this video covers federal income tax only. Payroll taxes and any state income tax are calculated separately."
+  },
+  {
+   "id": "s12",
+   "kind": "verdict",
+   "chapter": "Bottom line",
+   "chapterTitle": "The bottom line",
+   "broll": [
+    "26923",
+    "41541"
+   ],
+   "badge": "Bottom line",
+   "title": "Take the raise",
+   "sub": "A higher bracket only taxes the new dollars",
+   "text": "Here's the bottom line. Tax brackets are buckets, not a switch. Your top rate only touches the top slice of your income, so your effective rate is always lower than your bracket. A raise or a higher bracket can never shrink the income you already had. Know both numbers: your marginal rate for decisions, and your effective rate for the full picture."
+  },
+  {
+   "id": "s13",
+   "kind": "outro",
+   "chapterTitle": "Your turn",
+   "broll": [
+    "31407",
+    "50759"
+   ],
+   "title": "Did you believe the bracket myth?",
+   "accent": [
+    4
+   ],
+   "next": "AI Video Generators Compared: What You Can Make for Free",
+   "text": "That's how tax brackets really work. Did you ever believe the bracket myth, or know someone who turned down a raise because of it? Tell me in the comments. If you want clear, researched guides to smart money and AI tools, subscribe to Future Money Lab. Next up: AI video generators compared, and what you can make for free. Remember, this video is education, not tax advice."
+  }
+ ],
+ "thumbnail": {
+  "a": {
+   "big": "22% ≠ 22%",
+   "line2": "BRACKET MYTH",
+   "tag": "Why your real tax rate is lower"
+  },
+  "b": {
+   "big": "TAX BRACKETS",
+   "line2": "EXPLAINED",
+   "tag": "Marginal vs effective rate"
+  }
+ },
+ "youtube": {
+  "title": "How Tax Brackets Really Work: Marginal vs Effective Rate (2026)",
+  "summary": "Can a raise push you into a higher tax bracket and cut your take-home pay? No. I researched the IRS's official 2026 and 2027 tax brackets and a Tax Foundation tax literacy poll (checked December 2026) to explain how federal tax brackets really work: the bucket system, the 2026 brackets for single and married filers, a full worked example ($70,000 salary, $6,570 federal income tax, 22% marginal vs 9.4% effective rate), why a raise never costs you money, deductions vs credits, what changes for 2027, and four steps to find your own rates.",
+  "details": "Facts mentioned (checked December 2026):\n- IRS IR-2025-103 (Oct 9, 2025), tax year 2026: single brackets 10% up to $12,400; 12% over $12,400; 22% over $50,400; 24% over $105,700; 32% over $201,775; 35% over $256,225; 37% over $640,600. Married filing jointly: 10% up to $24,800; 12% over $24,800; 22% over $100,800; 24% over $211,400; 32% over $403,550; 35% over $512,450; 37% over $768,700. Standard deduction $16,100 single, $32,200 married filing jointly, $24,150 head of household. Applies to returns filed in 2027.\n- IRS IR-2026-133 (Nov 5, 2026), tax year 2027: 10% up to $12,800 (single); 22% over $52,025; 37% over $661,375; standard deduction $16,600 single, $33,200 married filing jointly. Applies to returns filed in 2028.\n- Tax Foundation National Tax Literacy Poll (2024, 2,700+ U.S. taxpayers): over half did not know how tax brackets work; 33% knew the top federal rate; 64% answered the deduction vs credit question incorrectly or were unsure.\n- Worked example (our calculation from the IRS 2026 figures): single filer, $70,000 salary, standard deduction only, no credits: taxable income $53,900; tax $1,240 + $4,560 + $770 = $6,570; marginal rate 22%; effective rate about 9.4% of salary. A $5,000 raise adds $1,100 of federal income tax. Simplified: federal income tax only; payroll and state taxes are separate.\n- Money Crashers (Nov 2026) on the marginal tax rate myth: each rate applies only to the dollars inside its own layer.\n- Education only, not tax advice. Check your own situation with the IRS or a tax professional.",
+  "sources": [
+   {
+    "name": "IRS: Tax inflation adjustments for tax year 2026",
+    "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+   },
+   {
+    "name": "IRS: Tax inflation adjustments for tax year 2027",
+    "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts"
+   },
+   {
+    "name": "Tax Foundation: National Tax Literacy Poll",
+    "url": "https://taxfoundation.org/blog/national-tax-poll-understanding-taxes/"
+   },
+   {
+    "name": "Money Crashers: Your marginal tax rate is not what you pay on all your income",
+    "url": "https://www.moneycrashers.com/marginal-tax-rate-myth/"
+   }
+  ],
+  "tags": [
+   "tax brackets explained",
+   "how tax brackets work",
+   "marginal vs effective tax rate",
+   "2026 tax brackets",
+   "2027 tax brackets",
+   "marginal tax rate",
+   "effective tax rate",
+   "higher tax bracket myth",
+   "standard deduction 2026",
+   "personal finance",
+   "Future Money Lab"
+  ],
+  "hashtags": [
+   "#Taxes",
+   "#TaxBrackets",
+   "#PersonalFinance"
+  ]
+ },
+ "shorts": [
+  {
+   "scenes": [
+    "s06"
+   ],
+   "headline": "22% bracket, but only 9.4% in tax",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s07"
+   ],
+   "headline": "Can a raise make you poorer? The math",
+   "cta": "Full video on our channel"
+  },
+  {
+   "scenes": [
+    "s08"
+   ],
+   "headline": "$1,000 deduction vs $1,000 credit",
+   "cta": "Full video on our channel"
+  }
+ ],
+ "metricool": {
+  "postId": 476691659,
+  "publishAt": "2026-12-25T00:15:00+05:00"
+ },
+ "shortPosts": [
+  {
+   "postId": 476691785,
+   "publishAt": "2026-12-25T02:45:00+05:00",
+   "title": "22% bracket, but only 9.4% in tax"
+  },
+  {
+   "postId": 476691806,
+   "publishAt": "2026-12-25T06:45:00+05:00",
+   "title": "Can a raise make you poorer? The math"
+  },
+  {
+   "postId": 476691826,
+   "publishAt": "2026-12-25T21:15:00+05:00",
+   "title": "$1,000 deduction vs $1,000 credit"
+  }
+ ]
+}
